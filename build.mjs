@@ -40,7 +40,7 @@ const slugify = (s) => s.toLowerCase().replace(/<[^>]+>|&[a-z#0-9]+;/g, "").repl
 function article(c, a) {
   const { t, l } = c, { data: f, content } = matter(rd(c.en ? `content/articles/${a.slug}.md` : `content/i18n/${l}/${a.slug}.md`)), used = [], toc = [], where = `${l}/${a.slug}`;
   const cite = (h) => h.replace(/\s*\[\[([\w.-]+)\]\]/g, (_, id) => { if (!SRC[id]) throw Error(`${where}: source ${id}`); let i = used.indexOf(id); if (i < 0) i = used.push(id) - 1; return `<a class="cite" href="#s${i + 1}" aria-label="${fill(t.art.source, { n: i + 1 })}">${i + 1}</a>`; });
-  const ids = new Set(), M = new Marked({ gfm: true, renderer: { heading({ tokens, depth }) { const x = this.parser.parseInline(tokens); let id = slugify(x); while (ids.has(id)) id += "-2"; ids.add(id); if (depth === 2) toc.push([id, x]); return `<h${depth} id="${id}">${x}</h${depth}>\n`; } } });
+  const ids = new Set(), M = new Marked({ gfm: true, tokenizer: { del() {} }, renderer: { heading({ tokens, depth }) { const x = this.parser.parseInline(tokens); let id = slugify(x); while (ids.has(id)) id += "-2"; ids.add(id); if (depth === 2) toc.push([id, x]); return `<h${depth} id="${id}">${x}</h${depth}>\n`; } } });
   const len = (s) => { const x = s.replace(/<[^>]+>|\[\[.*?\]\]/g, ""); return [...x].reduce((n, q) => n + (q.codePointAt(0) > 0x2e80 ? 1.8 : 1), 0); };
   let h = M.parse(content).replace(/<table>([\s\S]*?)<\/table>/g, (_, b) => { // long tables become cards on a phone
     const heads = [...b.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((x) => x[1].replace(/<[^>]+>|\[\[.*?\]\]/g, "").trim()), rows = [...b.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((x) => [...x[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((q) => len(q[1]))).filter((r) => r.length);

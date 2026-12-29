@@ -1,0 +1,548 @@
+{
+ "paths": {
+  "weather": "meteo",
+  "triggers": "fattori-scatenanti",
+  "diary": "diario",
+  "symptoms": "sintomi",
+  "relief": "rimedi",
+  "printables": "da-stampare",
+  "about": "chi-siamo"
+ },
+ "app_name": "Emicrania e Cefalea - MigraCue",
+ "tagline": "Diario dell'emicrania",
+ "price": "Gratis per 5 giorni, poi {month} al mese o {year} all'anno.",
+ "bar": "5 giorni gratis, poi abbonamento",
+ "view": "Vedi",
+ "close": "Chiudi",
+ "skip": "Vai al testo",
+ "guides": "Guide",
+ "printables": "Da stampare",
+ "dim": "Abbassa le luci",
+ "lights_on": "Riaccendi",
+ "get_app": "Scarica l'app",
+ "get_long": "Scarica MigraCue per iPhone",
+ "ios": "iOS 18 o successivo.",
+ "foot_app": "{app} è un diario dell'emicrania per iPhone, pensato per le giornate no.",
+ "foot_med": "MigraCue serve al benessere e all'informazione. Non è un dispositivo medico e non diagnostica, non tratta, non cura e non previene alcuna malattia.",
+ "foot_print": "Gratis da stampare",
+ "foot_about": "Chi siamo e come scriviamo",
+ "foot_privacy": "Informativa sulla privacy (in inglese)",
+ "foot_terms": "Condizioni d'uso (in inglese)",
+ "foot_contact": "Contatti",
+ "language": "Lingua",
+ "hubs": {
+  "weather": {
+   "name": "Meteo",
+   "title": "Emicrania e meteo",
+   "h1": "Emicrania e tempo che cambia",
+   "desc": "Pressione atmosferica, temporali, caldo e altitudine: cosa hanno trovato davvero gli studi su meteo ed emicrania, e come verificarlo sulle tue giornate.",
+   "intro": "Metà di internet giura sul barometro, l'altra metà parla di leggenda. Gli studi stanno nel mezzo. Queste guide spiegano cosa si sa, cosa no e come scoprire se la tua testa reagisce al tempo."
+  },
+  "triggers": {
+   "name": "Fattori scatenanti",
+   "title": "Fattori scatenanti dell'emicrania",
+   "h1": "I fattori scatenanti dell'emicrania",
+   "desc": "Cibo, sonno, stress, ormoni, luce e altro: quali fattori scatenanti dell'emicrania hanno prove solide e come verificare i tuoi senza rinunciare a tutto.",
+   "intro": "Quasi tutti gli elenchi di fattori scatenanti sono così lunghi da vietare la vita stessa. Parti da qui per trovare i due o tre che contano per te e scagionare gli innocenti."
+  },
+  "diary": {
+   "name": "Diario",
+   "title": "Diario dell'emicrania",
+   "h1": "Tenere un diario dell'emicrania",
+   "desc": "Come tenere un diario dell'emicrania utile anche al medico: cosa scrivere, un modello gratuito da stampare, un mese d'esempio e come scegliere un'app.",
+   "intro": "Un diario serve solo se riesci a tenerlo anche nelle giornate no. Queste guide lo riducono a quello che vale la pena scrivere, su carta o sul telefono."
+  },
+  "symptoms": {
+   "name": "Sintomi",
+   "title": "Sintomi dell'emicrania",
+   "h1": "Sintomi e fasi dell'emicrania",
+   "desc": "Cosa succede prima, durante e dopo un attacco di emicrania, quanto dura, in cosa è diverso dagli altri mal di testa e quali segnali sono da pronto soccorso.",
+   "intro": "Un attacco comincia prima del dolore e finisce dopo. Conoscerne l'ordine ti aiuta a muoverti presto e a riconoscere i pochi segnali che non sono emicrania."
+  },
+  "relief": {
+   "name": "Rimedi",
+   "title": "Emicrania: rimedi e aiuto",
+   "h1": "Superare l'attacco e farsi aiutare",
+   "desc": "Cosa fare durante un attacco di emicrania, come capire se un farmaco funziona, come preparare la visita dal medico e cosa chiedere sul lavoro.",
+   "intro": "Cosa fare nei primi dieci minuti, come capire se un farmaco funziona e come avere dalla tua parte il medico, il capo o l'ufficio del personale."
+  }
+ },
+ "home": {
+  "title": "{app}: il diario per iPhone",
+  "desc": "Diario dell'emicrania per iPhone: registra un attacco con un gesto o a voce, vedi i cali di pressione, trova i fattori scatenanti e porta una pagina al medico.",
+  "ld": "Diario dell'emicrania per iPhone: si registra con un gesto o a voce, con la pressione atmosferica delle prossime ore, i fattori scatenanti ricavati dal tuo diario e una pagina per il medico.",
+  "h1": "Resta un passo [avanti] all'emicrania.",
+  "lead": "{app} è il diario dell'emicrania per iPhone che riesci a usare anche in una giornata no. Scorri il dito e l'attacco è salvato. I dettagli possono aspettare che la testa si calmi.",
+  "qr": "Sei al computer? Inquadra qui con la fotocamera dell'iPhone.",
+  "qr_alt": "Codice QR di MigraCue sull'App Store",
+  "art_alt": "Una donna dai capelli rossi e la nuvoletta Nimbus siedono sui cuscini, a occhi chiusi, tranquille",
+  "try_h": "Come va la testa oggi?",
+  "try_p": "In MigraCue si registra così. Provalo qui: a sinistra se stai bene, a destra se hai l'emicrania.",
+  "clear": "Bene",
+  "migraine": "Emicrania",
+  "try_aria": "Scorri a sinistra se stai bene, a destra se hai l'emicrania",
+  "demo": "È solo una prova. Questa pagina non salva nulla.",
+  "severe": "Grave",
+  "moderate": "Moderata",
+  "mild": "Lieve",
+  "clearday": "Giorno senza emicrania",
+  "letgo": "Lascia per salvare",
+  "saved": "Salvato. Ora puoi riposare.",
+  "whole": "Non serve altro.",
+  "back": "Riaccendi le luci",
+  "clear1": "Niente emicrania. Contano anche questi giorni.",
+  "clear2": "I giorni buoni mostrano com'è la tua normalità.",
+  "made": "Fatto per quando la testa fa male",
+  "t1": [
+   "Gioca d'anticipo sul tempo",
+   "La pressione atmosferica delle prossime ore, proprio dove sei. Vedi quando scende e quando si assesta.",
+   "MigraCue mostra come scende la pressione atmosferica nelle prossime ore"
+  ],
+  "t2": [
+   "Poi sdraiati",
+   "Scorri una volta e l'attacco è salvato. Lo schermo diventa scuro e fermo, con scritto quello che ti aiuta.",
+   "La schermata scura di riposo di MigraCue: Salvato. Ora puoi riposare."
+  ],
+  "t3": [
+   "Fa troppo male per scrivere? Dillo a voce",
+   "Basta una frase. Controlli quello che ha capito e poi salvi.",
+   "MigraCue mostra quello che ha capito da una frase detta a voce"
+  ],
+  "t4": [
+   "I tuoi fattori scatenanti, finalmente chiari",
+   "Contati sulle tue giornate, non presi da un elenco su internet.",
+   "La schermata Analisi di MigraCue con i principali fattori scatenanti"
+  ],
+  "t5": [
+   "Il medico, subito aggiornato",
+   "Giorni di emicrania, farmaci, cosa ha aiutato e le tue domande, in una pagina.",
+   "Il riepilogo dell'emicrania in una pagina per il medico"
+  ],
+  "t6": [
+   "Niente pubblicità, niente account, niente complicazioni.",
+   "Il diario resta sul tuo iPhone. La voce diventa testo sul telefono e la registrazione non viene mai conservata. Nei giorni gratuiti o con l'abbonamento puoi esportare o cancellare tutto dalle impostazioni."
+  ],
+  "guides_h": "Guide che rispettano una testa dolorante",
+  "guides_p": "Prima la risposta, le fonti in fondo, e puoi abbassare le luci della pagina. {n} guide, scritte per chi vive in Italia.",
+  "print_h": "Preferisci la carta? Stampa questi",
+  "faq_h": "Prima di installarla",
+  "faq": [
+   [
+    "Quanto costa MigraCue?",
+    "Puoi usare tutto gratis per 5 giorni, senza inserire dati di pagamento. Poi serve un abbonamento: in Italia {month} al mese o {year} all'anno. Si rinnova finché non lo disdici dal tuo account App Store, almeno 24 ore prima della scadenza."
+   ],
+   [
+    "Prevede la mia prossima emicrania?",
+    "No, e diffida di chi dice di saperlo fare. MigraCue mostra la pressione atmosferica delle prossime ore e cosa hanno in comune, nel tuo diario, gli attacchi passati. C'è anche una previsione della giornata con l'IA, facoltativa. Resta spenta finché non la attivi tu, ed è una stima, non una previsione medica."
+   ],
+   [
+    "Dove resta il mio diario?",
+    "Sul tuo iPhone. Non ci sono account né accessi, e noi non abbiamo nessuna copia del tuo diario. L'app raccoglie dati anonimi sull'uso, mai i dettagli di quello che scrivi, e puoi disattivare anche questo."
+   ],
+   [
+    "Posso portare il mio vecchio diario?",
+    "Sì, se l'altra app esporta un file CSV. MigraCue legge l'esportazione di Migraine Buddy e altri file di diario con una riga di intestazione, e mostra cosa ha trovato prima di aggiungere qualsiasi cosa."
+   ],
+   [
+    "C'è una versione per Android o Apple Watch?",
+    "No. MigraCue funziona su iPhone con iOS 18 o successivo. Se ti serve altro, la nostra [lista per scegliere un'app](/diary/choose-a-migraine-tracker-app/) e i [fogli gratuiti da stampare](/printables/) funzionano anche senza."
+   ]
+  ]
+ },
+ "art": {
+  "here": "Sei qui",
+  "updated": "Aggiornato il {date}",
+  "min": "{n} minuti di lettura",
+  "sources_n": "{n} fonti",
+  "toc": "In questa pagina",
+  "questions": "Domande frequenti",
+  "short": "In breve",
+  "sources": "Fonti",
+  "source": "Fonte {n}",
+  "end": "Questa guida offre informazioni generali, non è un parere medico e non può dirti che cosa hai. Per il tuo caso parla con il medico o il farmacista. Se hai un mal di testa improvviso e fortissimo, oppure debolezza, confusione o difficoltà a parlare comparse da poco, chiama il 112.",
+  "how": "Come scriviamo e controlliamo le guide",
+  "next": "Leggi anche",
+  "all": "Tutte le guide: {topic}",
+  "print_t": "{name}, gratis da stampare",
+  "print_1": "Formato A4, una pagina, senza iscrizione.",
+  "print_n": "Formato A4, {n} pagine, senza iscrizione.",
+  "open_pdf": "Apri il PDF",
+  "hub_title": "{topic}: {n} guide chiare | MigraCue",
+  "preview": "Anteprima del foglio da stampare: {name}"
+ },
+ "prints": {
+  "title": "Diario, registro e schede per l'emicrania, PDF gratis",
+  "desc": "Cinque fogli gratuiti in A4 per l'emicrania: diario mensile, registro degli attacchi, prova dei fattori scatenanti, piano e pagina per il medico.",
+  "h1": "Fogli gratuiti da stampare per l'emicrania",
+  "lead": "Cinque fogli in formato A4. Niente iscrizione, niente email. Stampane quanti ne vuoi e passali a chi ne ha bisogno.",
+  "which": "Quale fa per me?",
+  "which_p": "Se non hai mai tenuto un diario, comincia dal [diario dell'emicrania](/diary/migraine-diary-printable/). Il registro degli attacchi è per lo specialista, un'assicurazione o il lavoro, perché annota cosa ti ha impedito di fare ogni attacco. La [prova dei fattori scatenanti](/triggers/find-your-migraine-triggers/) viene dopo, quando hai già un mese o due su carta. Compila il [piano per gli attacchi](/relief/migraine-action-plan/) in una giornata buona e la [pagina per il medico](/relief/migraine-doctor-appointment/) la sera prima della visita.",
+  "items": {
+   "migraine-diary": [
+    "Diario dell'emicrania",
+    "La griglia del mese e un foglio per annotare gli attacchi."
+   ],
+   "migraine-log": [
+    "Registro degli attacchi",
+    "Cosa ti ha impedito di fare ogni attacco, per lo specialista o il lavoro."
+   ],
+   "migraine-triggers": [
+    "Prova dei fattori scatenanti",
+    "Conta quante volte i tuoi sospetti ci prendono e quante no."
+   ],
+   "migraine-action-plan": [
+    "Piano per gli attacchi",
+    "Scritto in una giornata buona, per quella no."
+   ],
+   "doctor-visit": [
+    "Pagina per il medico",
+    "Tre mesi in una pagina, con le domande."
+   ]
+  }
+ },
+ "about": {
+  "title": "Chi c'è dietro MigraCue e come scriviamo le guide",
+  "desc": "Chi fa MigraCue, come vengono scritte e controllate le guide sull'emicrania di questo sito, cosa non possono fare e come segnalare un errore.",
+  "crumb": "Chi siamo",
+  "h1": "Chi c'è dietro MigraCue",
+  "p1": "{app} è un diario dell'emicrania per iPhone, indipendente. L'idea è semplice: il giorno in cui la testa fa male, un diario deve prenderti un secondo, e il resto può aspettare.",
+  "h_how": "Come nascono le guide",
+  "how_p": "Facciamo app, non siamo medici, e nessun medico ha rivisto queste pagine. Perciò ci atteniamo a ciò che altri hanno già verificato:",
+  "how_li": [
+   "Le affermazioni mediche e meteorologiche hanno un numerino che porta alla fonte in fondo alla pagina: enti sanitari, società mediche e studi pubblicati. La maggior parte delle fonti è in inglese.",
+   "Se gli studi non sono d'accordo, lo diciamo. Se uno studio era piccolo, diciamo anche questo.",
+   "Le guide sono scritte e tradotte con l'aiuto dell'IA. Prima che una pagina vada online, le sue affermazioni vengono confrontate con il testo delle fonti citate.",
+   "Questa versione è un adattamento delle nostre guide in inglese. Nessuna persona di madrelingua con formazione medica l'ha ancora controllata. Se una frase ti suona sbagliata, faccelo sapere.",
+   "Non scriviamo storie di utenti, valutazioni o frasi che nessuno ha detto. Gli esempi li chiamiamo esempi."
+  ],
+  "h_cant": "Cosa non possono fare",
+  "cant_p": "Una pagina web non può visitarti. Le guide possono aiutarti a preparare la visita dal medico, non sostituirla. Se hai un mal di testa improvviso e fortissimo, oppure debolezza, confusione o difficoltà a parlare comparse da poco, chiama il 112.",
+  "h_own": "Il nostro interesse",
+  "own_p": "Guadagniamo quando qualcuno si abbona a MigraCue. Ogni guida è pensata per servire anche senza l'app, e se preferisci la carta ci sono i [fogli gratuiti da stampare](/printables/).",
+  "h_data": "Cosa sa di te questo sito",
+  "data_p": "Nulla che raccogliamo noi. Qui non ci sono cookie, pubblicità o strumenti di analisi. Se scegli di abbassare le luci, a ricordarlo è il tuo browser. Il sito è ospitato da GitHub, che vede i dati tecnici visibili a ogni server web, come il tuo indirizzo IP.",
+  "h_err": "Hai trovato un errore?",
+  "err_p": "Scrivi a {mail}. Per favore, lascia fuori i dettagli sulla tua salute che non vuoi condividere."
+ },
+ "fig": {
+  "days": [
+   "Lun",
+   "Mar",
+   "Mer",
+   "Gio",
+   "Ven",
+   "Sab",
+   "Dom"
+  ],
+  "week_starts": "Mon",
+  "migraine": "emicrania",
+  "headache": "mal di testa",
+  "clear": "bene",
+  "medicine": "farmaco",
+  "h5": "5 h sonno",
+  "ache": "dolore",
+  "foggy": "nebbia",
+  "one_attack": "un attacco",
+  "month_alt": "Calendario del mese d'esempio con 6 giorni di emicrania, 3 altri giorni di mal di testa e 7 giorni con farmaci",
+  "month_cap": "Il mese inventato, in forma di calendario. Quattro attacchi su cinque sono iniziati dopo una notte di 5 ore o 5 ore e mezza.",
+  "count_alt": "Una settimana d'esempio: 4 giorni di mal di testa, 2 giorni di emicrania, 3 giorni con farmaci",
+  "count_cap": "La stessa settimana, contata in quattro modi. La pillolina indica un giorno con farmaci. Venerdì la testa non faceva male, ma non era nemmeno un giorno senza disturbi.",
+  "noon": "mezzogiorno",
+  "midnight": "mezzanotte",
+  "down": "in calo",
+  "pres_alt": "Curva d'esempio: tra mezzogiorno e mezzanotte la pressione scende di circa 9 hPa",
+  "pres_cap": "Una giornata inventata, con una bassa pressione di passaggio. Il valore in sé è normale. Quello che salta all'occhio è il calo tra mezzogiorno e mezzanotte.",
+  "std": "standard al livello del mare",
+  "small": "un piccolo studio",
+  "gauge_alt": "Scala della pressione in hPa: standard al livello del mare 1013, la maggior parte degli attacchi di un piccolo studio tra 1003 e 1007",
+  "gauge_cap": "La pressione di tutti i giorni al livello del mare, su un'unica scala. La fascia arancione è quella in cui 34 pazienti di un piccolo studio giapponese hanno annotato la maggior parte degli attacchi. Non è una zona di pericolo dimostrata.",
+  "late": "Pranzo tardi, {n} giorni",
+  "ontime": "Pranzo in orario, {n} giorni",
+  "followed": "è seguito un attacco",
+  "nothing": "non è successo nulla",
+  "two_alt": "Pranzo tardi: 5 attacchi su 14 giorni, 36 per cento. Pranzo in orario: 6 attacchi su 42 giorni, 14 per cento",
+  "two_cap": "Le otto settimane di Anna. In numero assoluto, gli attacchi dopo un pranzo in orario sono di più, ma quello che conta è la percentuale, ed è molto più alta dopo un pranzo tardi.",
+  "phases": [
+   [
+    "Fase premonitoria",
+    "da ore a qualche giorno prima",
+    "sbadigli, voglie di cibo, collo rigido, stanchezza"
+   ],
+   [
+    "Aura",
+    "da 5 a 60 minuti",
+    "zigzag, macchie cieche, formicolii"
+   ],
+   [
+    "Mal di testa",
+    "da 4 a 72 ore, senza cure",
+    "dolore pulsante, nausea, fastidio per luce e suoni"
+   ],
+   [
+    "Postumi",
+    "fino a 48 ore",
+    "stanchezza, testa annebbiata, indolenzimento"
+   ]
+  ],
+  "ph_alt": "Le quattro fasi di un attacco di emicrania con la loro durata abituale",
+  "ph_cap": "Le proporzioni non sono reali. La maggior parte delle persone non ha l'aura, e le fasi possono sovrapporsi, ripetersi o mancare.",
+  "aura": [
+   "inizio",
+   "10 minuti",
+   "20 minuti",
+   "sparita"
+  ],
+  "aura_alt": "Un'aura visiva che nasce come una macchiolina, cresce in un arco a zigzag e svanisce",
+  "aura_cap": "Un esempio di come può crescere un'aura visiva. Si sviluppa in alcuni minuti e poi sparisce. Un ictus di solito colpisce tutto in una volta.",
+  "med": [
+   "Triptano",
+   "Antidolorifico semplice",
+   "Combinazione",
+   "Un farmaco qualsiasi"
+  ],
+  "n_days": "{n} giorni",
+  "med_line": "La linea nera: da qui in poi si parla di uso eccessivo.",
+  "med_alt": "Triptano 6 giorni, antidolorifico semplice 8 giorni, combinazione 3 giorni, in tutto 15 giorni con farmaci",
+  "med_cap": "Il mese inventato del testo. Ogni farmaco, da solo, resta sotto la propria linea. I giorni con un farmaco qualsiasi, invece, no."
+ },
+ "pdf": {
+  "foot1": "Gratis da {app}, {url}",
+  "foot2": "Per i tuoi appunti. Non è un parere medico.",
+  "name": "Nome",
+  "month": "Mese e anno",
+  "letters": "B M E",
+  "d_h": "Diario dell'emicrania",
+  "d_p": "Ogni sera cerchia una lettera: B sto bene, M mal di testa, E emicrania. Annerisci il cerchietto se hai preso qualcosa per il dolore.",
+  "med": "farm.",
+  "d_sum": [
+   "M + E, giorni di mal di testa",
+   "E, giorni di emicrania",
+   "Giorni con farmaci",
+   "B, giorni senza disturbi"
+  ],
+  "n_h": "Note sugli attacchi",
+  "n_p": "Una riga per ogni attacco. Durante l'attacco scrivi solo l'ora d'inizio e cosa hai preso. Completa la riga il giorno dopo.",
+  "n_th": [
+   "Data",
+   "Inizio e fine",
+   "Punto più forte",
+   "Altro (nausea, luce, suoni, aura)",
+   "Preso, e quando",
+   "Dopo 2 ore",
+   "Diverso quel giorno"
+  ],
+  "n_key": "Punto più forte: lieve, vai avanti. Moderato, rallenti. Grave, devi fermarti. Dopo due ore: meglio, uguale o peggio.",
+  "n_next": "Per la mia prossima visita",
+  "l_h": "Registro degli attacchi di emicrania",
+  "l_p": "Una riga per attacco, scritta il giorno stesso o quello dopo. Orari esatti e fatti semplici valgono più delle parole forti.",
+  "l_th": [
+   "Data",
+   "Inizio, fine",
+   "Tempo che mi ha tolto",
+   "Cosa ho dovuto interrompere o saltare (lavoro, guida, famiglia)",
+   "Sintomi",
+   "Farmaco, risultato",
+   "Visto da"
+  ],
+  "l_cell": [
+   "a letto da ____ a ____",
+   "ore di lavoro perse ____",
+   "scritto il _________"
+  ],
+  "l_sym": [
+   "nausea, vomito",
+   "luce, suoni",
+   "aura"
+  ],
+  "y_h": "L'anno in una pagina",
+  "y_p": "Copia qui i totali alla fine di ogni mese. Meglio lasciare un mese in bianco che tirare a indovinare.",
+  "y_th": [
+   "Mese",
+   "Attacchi di emicrania",
+   "Attacchi in cui ho dovuto sdraiarmi",
+   "Ore perse",
+   "Giorni di lavoro persi o accorciati",
+   "Giorni con farmaci"
+  ],
+  "months": [
+   "gennaio",
+   "febbraio",
+   "marzo",
+   "aprile",
+   "maggio",
+   "giugno",
+   "luglio",
+   "agosto",
+   "settembre",
+   "ottobre",
+   "novembre",
+   "dicembre"
+  ],
+  "y_own": "Con parole mie: cosa fa alla mia giornata un tipico attacco grave",
+  "y_doc": "Visite e cure di quest'anno (data, luogo, cosa è cambiato)",
+  "t_h": "Prova dei fattori scatenanti",
+  "t_p": "Scegli due o tre sospetti, non tutti. Conta per almeno due mesi, nelle giornate buone come in quelle no.",
+  "t_th": [
+   "Sospetto",
+   "Giorni in cui c'era",
+   "… seguiti da emicrania",
+   "Giorni in cui non c'era",
+   "… seguiti da emicrania",
+   "Il mio verdetto"
+  ],
+  "t_rows": [
+   "Notte corta, meno di 6 ore",
+   "Dormito più di 9 ore",
+   "Pasto saltato o in ritardo",
+   "Giornata stressante",
+   "Primo giorno libero dopo lo stress",
+   "Calo di pressione o temporale",
+   "Giornata calda",
+   "Luce forte o riflessi",
+   "Odore forte",
+   "Meno acqua del solito",
+   "Più caffeina del solito",
+   "Meno caffeina del solito",
+   "Alcol",
+   "Ciclo, dal giorno -2 al +3",
+   "Allenamento intenso",
+   "Viaggio o cambio di fuso",
+   "Un cibo che sospetto:",
+   "Altro:"
+  ],
+  "t_read": "Come si legge",
+  "t_r1": "Dividi i numeri di ogni coppia. Se 4 giorni su 10 in cui c'era sono finiti in emicrania (40 per cento), ma solo 5 su 50 in cui non c'era (10 per cento), vale la pena guardarci meglio. Se i due numeri sono più o meno uguali, probabilmente è innocente, anche se ha l'aria colpevole.",
+  "t_r2": "“Seguiti da” vuol dire lo stesso giorno o il giorno dopo. Voglie di cibo, sbadigli e collo rigido possono essere l'attacco che è già cominciato, non la sua causa.",
+  "p_h": "Il mio piano per l'emicrania",
+  "p_p": "Compilalo in una giornata buona, con il medico o il farmacista per la parte sui farmaci. Tienilo dove lo trovi anche con un occhio solo aperto.",
+  "p_on": "Compilato il",
+  "p_box": [
+   "1. I miei primi segnali",
+   "2. La prima cosa che faccio",
+   "3. Farmaci concordati con il medico",
+   "4. Cosa lo rende sopportabile",
+   "5. Chi mi sostituisce",
+   "6. Chiamo il medico se"
+  ],
+  "p_th": [
+   "Nome",
+   "Quando prenderlo",
+   "Se non aiuta",
+   "Massimo di giorni al mese"
+  ],
+  "p_bear": [
+   "stanza buia",
+   "impacco freddo",
+   "acqua",
+   "mascherina",
+   "silenzio",
+   "qualcosa da mangiare"
+  ],
+  "p_who": [
+   "Bambini o animali",
+   "Lavoro",
+   "Chi passa a vedere come sto"
+  ],
+  "p_call": [
+   "dura più di 72 ore",
+   "non riesco a trattenere i liquidi",
+   "gli attacchi aumentano o cambiano"
+  ],
+  "p_phone": "Telefono",
+  "p_911": "112 o pronto soccorso",
+  "p_911p": "Mal di testa improvviso, o il peggiore della mia vita. Debolezza, intorpidimento, confusione, difficoltà a parlare o a vedere mai avuti prima. Febbre con collo rigido, o un forte mal di testa con febbre. Dopo un colpo alla testa. Convulsioni o svenimento.",
+  "v_h": "Per il mio medico",
+  "v_p": "Una pagina sui miei ultimi tre mesi. Portala con te e consegnala all'inizio della visita.",
+  "v_on": "Visita del",
+  "v_3": "I miei ultimi tre mesi",
+  "v_m": "Mese {n}",
+  "v_rows": [
+   "Giorni di emicrania",
+   "Altri giorni di mal di testa",
+   "Giorni con farmaci per il dolore",
+   "Giorni persi o accorciati"
+  ],
+  "v_typ": "Un attacco tipico",
+  "v_typ_l": [
+   "Dove fa male",
+   "Quanto dura",
+   "Cosa lo accompagna",
+   "Cosa non riesco a fare"
+  ],
+  "v_sus": "Cosa sospetto che lo scateni",
+  "v_take": "Cosa prendo o ho provato",
+  "v_th": [
+   "Farmaco o terapia",
+   "Quanto spesso",
+   "Ha aiutato?",
+   "Effetti collaterali"
+  ],
+  "v_q": "Domande da fare",
+  "v_qs": [
+   "I miei attacchi fanno pensare all'emicrania o anche ad altro?",
+   "Quanti giorni di farmaci al mese sono sicuri per me?",
+   "È il momento di una cura preventiva?",
+   "Cosa prendo per primo, e se non funziona?",
+   "Per quali effetti collaterali devo chiamarla?"
+  ],
+  "v_own": "Le mie domande"
+ },
+ "nf": {
+  "title": "Pagina non trovata | MigraCue",
+  "h1": "Questa pagina non c'è",
+  "p": "Prova uno degli argomenti qui sopra o torna alla [pagina iniziale](/)."
+ },
+ "feed": "Guide chiare su emicrania, meteo, fattori scatenanti e diari.",
+ "cta": {
+  "slide": [
+   "Salva un attacco con un gesto",
+   "Scorri a destra e l'emicrania è salvata. Lo schermo diventa scuro e fermo, così puoi riposare. I dettagli possono aspettare domani.",
+   "La schermata iniziale di MigraCue con un cursore: a sinistra se stai bene, a destra se hai l'emicrania"
+  ],
+  "pressure": [
+   "Guarda la pressione delle prossime ore",
+   "MigraCue mostra quando la pressione scende e quando si assesta dove ti trovi, accanto ai tuoi giorni di emicrania.",
+   "La vista della pressione in MigraCue: una curva che scende da 1009 a 1003 hPa entro le 18"
+  ],
+  "triggers": [
+   "Lascia che siano le tue giornate a indicare i sospetti",
+   "MigraCue conta i fattori scatenanti più presenti nel tuo diario, anche per ora del giorno, giorno della settimana e pressione atmosferica.",
+   "La schermata Analisi di MigraCue con stress, sonno di scarsa qualità e meteo tra i principali fattori scatenanti"
+  ],
+  "doctor": [
+   "Una pagina che il medico leggerà",
+   "Giorni di emicrania, farmaci, cosa ha aiutato e le tue domande, pronti da stampare o inviare.",
+   "Il riepilogo dell'emicrania in una pagina di MigraCue, con un calendario giorno per giorno"
+  ],
+  "voice": [
+   "Fa troppo male per scrivere? Dillo a voce",
+   "Racconta in una frase cos'è successo. MigraCue inserisce ora, punto del dolore, sintomi e farmaco. Tu controlli e poi salvi.",
+   "MigraCue mostra quello che ha capito: emicrania, iniziata alle 8, grave, tempia sinistra"
+  ],
+  "rest": [
+   "Salva e metti via il telefono",
+   "Con un gesto salvi l'attacco e lo schermo diventa scuro e fermo. Se ti serve, il tuo piano di sollievo è lì.",
+   "La schermata scura di riposo di MigraCue: Salvato. Ora puoi riposare."
+  ],
+  "import": [
+   "Porta con te il vecchio diario",
+   "MigraCue legge il file CSV esportato da Migraine Buddy e altri file di diario, e mostra cosa ha trovato prima di aggiungere qualsiasi cosa.",
+   "La schermata di importazione di MigraCue: 472 emicranie trovate"
+  ],
+  "where": [
+   "Tocca dove fa male",
+   "Una breve domanda alla volta, e puoi fermarti quando vuoi. L'attacco è già salvato.",
+   "La testa in MigraCue con un punto rosso sulla tempia sinistra"
+  ],
+  "sleep": [
+   "Le tue notti accanto ai giorni di emicrania",
+   "Se lo permetti, MigraCue legge il sonno dall'app Salute di Apple e mostra cosa dice il tuo diario sulle notti corte.",
+   "Una nota in MigraCue: il sonno breve è legato all'intensità"
+  ],
+  "medicine": [
+   "Ha aiutato? Rispondi con un tocco",
+   "Dopo un farmaco MigraCue chiede: meglio, uguale o peggio. Con il tempo vedi quale funziona, e quanto spesso.",
+   "MigraCue chiede com'è andata con un farmaco: meglio, uguale o peggio"
+  ]
+ }
+}

@@ -1,0 +1,548 @@
+{
+ "paths": {
+  "weather": "vader",
+  "triggers": "triggers",
+  "diary": "dagbok",
+  "symptoms": "symtom",
+  "relief": "lindring",
+  "printables": "skriv-ut",
+  "about": "om"
+ },
+ "app_name": "Migränappen - MigraCue",
+ "tagline": "Migränappen",
+ "price": "Gratis i 5 dagar, sedan {month} i månaden eller {year} om året.",
+ "bar": "5 dagar gratis, sedan prenumeration",
+ "view": "Visa",
+ "close": "Stäng",
+ "skip": "Hoppa till texten",
+ "guides": "Guider",
+ "printables": "Skriv ut",
+ "dim": "Dämpa ljuset",
+ "lights_on": "Tänd ljuset",
+ "get_app": "Hämta appen",
+ "get_long": "Hämta MigraCue till iPhone",
+ "ios": "iOS 18 eller senare.",
+ "foot_app": "{app} är en migrändagbok i iPhone för de dåliga dagarna.",
+ "foot_med": "MigraCue är till för välmående och information. Appen är inte en medicinteknisk produkt och varken diagnostiserar, behandlar, botar eller förebygger sjukdom.",
+ "foot_print": "Gratis att skriva ut",
+ "foot_about": "Om oss och hur vi skriver",
+ "foot_privacy": "Integritetspolicy (på engelska)",
+ "foot_terms": "Användarvillkor (på engelska)",
+ "foot_contact": "Kontakt",
+ "language": "Språk",
+ "hubs": {
+  "weather": {
+   "name": "Väder",
+   "title": "Väder och migrän",
+   "h1": "Väder och migrän",
+   "desc": "Lufttryck, åska, värme och hög höjd: vad studierna säger om väder och migrän, och hur du jämför det med dina egna dagar.",
+   "intro": "Halva internet litar blint på barometern, andra halvan kallar det en myt. Studierna hamnar någonstans mitt emellan. Här får du veta vad som är känt, vad som inte är det och hur du tar reda på om just ditt huvud bryr sig om vädret."
+  },
+  "triggers": {
+   "name": "Triggers",
+   "title": "Triggers vid migrän",
+   "h1": "Vad utlöser migrän?",
+   "desc": "Mat, sömn, stress, hormoner, ljus och annat: vilka triggers som har stöd i forskningen, och hur du testar dina egna utan att ge upp allt.",
+   "intro": "De flesta listor över triggers är så långa att de förbjuder själva livet. Börja här och hitta de två eller tre som betyder något för dig. De oskyldiga kan du släppa."
+  },
+  "diary": {
+   "name": "Dagbok",
+   "title": "Migrändagbok",
+   "h1": "Att föra migrändagbok",
+   "desc": "Så för du en migrändagbok som läkaren har nytta av: vad du ska skriva, en gratis mall att skriva ut, en ifylld exempelmånad och hjälp att välja app.",
+   "intro": "En dagbok hjälper bara om du orkar med den även de dåliga dagarna. Guiderna här skalar ner den till det som är värt att skriva, på papper eller i mobilen."
+  },
+  "symptoms": {
+   "name": "Symtom",
+   "title": "Symtom vid migrän",
+   "h1": "Migränens symtom och faser",
+   "desc": "Vad som händer före, under och efter ett migränanfall, hur länge det varar, hur det skiljer sig från annan huvudvärk och vilka tecken som kräver akuten.",
+   "intro": "Anfallet börjar före smärtan och slutar efter den. Kan du ordningen är det lättare att göra något i tid, och att upptäcka de få tecken som inte är migrän."
+  },
+  "relief": {
+   "name": "Lindring",
+   "title": "Lindra migrän",
+   "h1": "Ta dig igenom anfallet och få hjälp",
+   "desc": "Vad du kan göra under ett migränanfall, hur du bedömer om medicinen fungerar, hur du förbereder läkarbesöket och hur du tar upp migränen på jobbet.",
+   "intro": "Vad du gör de första tio minuterna, hur du märker om en medicin fungerar och hur du får läkaren och chefen på din sida."
+  }
+ },
+ "home": {
+  "title": "{app}: dagbok för iPhone",
+  "desc": "Migrändagbok för iPhone: spara ett anfall med ett drag eller med rösten, se när lufttrycket faller, hitta dina triggers och ta med en sida till läkaren.",
+  "ld": "Migrändagbok för iPhone: logga med ett drag eller med rösten, lufttrycket timmarna framåt, triggers ur din egen dagbok, en sida till läkaren.",
+  "h1": "Ligg [steget före] migränen.",
+  "lead": "{app} är migrändagboken i iPhone som du klarar av en dålig dag. Ett drag sparar anfallet. Resten kan vänta tills det är lugnt i huvudet.",
+  "qr": "Sitter du vid datorn? Rikta iPhone-kameran hit.",
+  "qr_alt": "QR-kod till MigraCue i App Store",
+  "art_alt": "En kvinna med rött hår och det lilla molnet Nimbus sitter på kuddar, lugna och med slutna ögon",
+  "try_h": "Hur mår huvudet i dag?",
+  "try_p": "Så här loggar du i MigraCue. Prova här: åt vänster för en bra dag, åt höger för migrän.",
+  "clear": "Bra",
+  "migraine": "Migrän",
+  "try_aria": "Dra åt vänster för en bra dag, åt höger för migrän",
+  "demo": "Bara en demo. Sidan sparar ingenting.",
+  "severe": "Svår",
+  "moderate": "Måttlig",
+  "mild": "Mild",
+  "clearday": "Bra dag",
+  "letgo": "Släpp för att spara",
+  "saved": "Sparat. Nu kan du vila.",
+  "whole": "Det var hela loggen.",
+  "back": "Tänd ljuset igen",
+  "clear1": "En bra dag. De räknas också.",
+  "clear2": "Bra dagar visar hur ditt vanliga läge ser ut.",
+  "made": "Gjord för stunden när huvudet värker",
+  "t1": [
+   "Ha koll på vädret",
+   "Lufttrycket timmarna framåt, precis där du är. Se när det faller och när det lugnar sig.",
+   "MigraCue visar hur lufttrycket faller under timmarna framåt"
+  ],
+  "t2": [
+   "Lägg dig sedan ner",
+   "Ett drag och anfallet är sparat. Skärmen blir mörk och stilla, och där står det som brukar hjälpa dig.",
+   "Den mörka viloskärmen i MigraCue: Sparat. Nu kan du vila."
+  ],
+  "t3": [
+   "För ont för att skriva? Säg det",
+   "En mening räcker. Du kollar vad appen uppfattade och sparar.",
+   "MigraCue visar vad appen uppfattade av en enda mening"
+  ],
+  "t4": [
+   "Dina triggers, äntligen tydliga",
+   "Räknade på dina egna dagar, inte hämtade från en lista på nätet.",
+   "Skärmen Insikter i MigraCue med de vanligaste triggers"
+  ],
+  "t5": [
+   "Läkaren får hela bilden",
+   "Migrändagar, mediciner, vad som hjälpte och dina frågor på en sida.",
+   "Migränöversikten på en sida till läkaren"
+  ],
+  "t6": [
+   "Ingen reklam. Ingen inloggning. Inget krångel.",
+   "Dagboken ligger i din iPhone. Rösten görs om till text i telefonen och inspelningen sparas aldrig. Under gratisdagarna eller med prenumeration kan du exportera eller radera allt i Inställningar."
+  ],
+  "guides_h": "Guider som tar hänsyn till ett ömt huvud",
+  "guides_p": "Svaret kommer först, källorna står sist och du kan dämpa ljuset på sidan. {n} guider, anpassade för Sverige.",
+  "print_h": "Hellre papper? Skriv ut de här",
+  "faq_h": "Innan du installerar",
+  "faq": [
+   [
+    "Vad kostar MigraCue?",
+    "Allt är gratis i 5 dagar och du behöver inte lämna några betalningsuppgifter. Därefter kräver MigraCue en prenumeration: {month} i månaden eller {year} om året i Sverige. Den förnyas tills du säger upp den i ditt App Store-konto, senast 24 timmar innan perioden är slut."
+   ],
+   [
+    "Kan appen förutse mitt nästa migränanfall?",
+    "Nej, och var försiktig med allt som påstår sig kunna det. MigraCue visar lufttrycket timmarna framåt och vad din egen dagbok har gemensamt med tidigare anfall. Det finns också en frivillig AI-prognos för dagen. Den är avstängd tills du slår på den, och den är en uppskattning, inte en medicinsk förutsägelse."
+   ],
+   [
+    "Var sparas min dagbok?",
+    "I din iPhone. Det finns inget konto och ingen inloggning, och vi har ingen kopia av din dagbok. Appen räknar anonym användning, aldrig vad du har skrivit, och det kan du stänga av."
+   ],
+   [
+    "Kan jag ta med min gamla dagbok?",
+    "Ja, om den andra appen kan exportera en CSV-fil. MigraCue läser exporten från Migraine Buddy och andra dagboksfiler med en rubrikrad, och visar vad den hittade innan något läggs till."
+   ],
+   [
+    "Finns appen för Android eller Apple Watch?",
+    "Nej. MigraCue fungerar på iPhone med iOS 18 eller senare. Behöver du något annat klarar sig vår [checklista för att välja migränapp](/diary/choose-a-migraine-tracker-app/) och våra [gratis utskrifter](/printables/) utan den."
+   ]
+  ]
+ },
+ "art": {
+  "here": "Du är här",
+  "updated": "Uppdaterad {date}",
+  "min": "{n} minuters läsning",
+  "sources_n": "{n} källor",
+  "toc": "På den här sidan",
+  "questions": "Vanliga frågor",
+  "short": "Kort svar",
+  "sources": "Källor",
+  "source": "Källa {n}",
+  "end": "Den här guiden är allmän information, inte medicinsk rådgivning, och den kan inte tala om vad just du har. Prata med läkare eller apotek om din egen situation. Vid plötslig, svår huvudvärk eller nytillkommen svaghet, förvirring eller svårighet att tala: ring 112.",
+  "how": "Så skriver och kontrollerar vi våra guider",
+  "next": "Läs vidare",
+  "all": "Alla guider: {topic}",
+  "print_t": "{name}, gratis att skriva ut",
+  "print_1": "A4, en sida, ingen registrering.",
+  "print_n": "A4, {n} sidor, ingen registrering.",
+  "open_pdf": "Öppna pdf-filen",
+  "hub_title": "{topic}: {n} begripliga guider | MigraCue",
+  "preview": "Förhandsvisning av utskriften: {name}"
+ },
+ "prints": {
+  "title": "Huvudvärksdagbok och fler migränblad, gratis pdf",
+  "desc": "Fem gratis migränblad i A4: månadsdagbok, anfallslogg, triggerkoll, behandlingsplan och en sida till läkaren. Ingen registrering.",
+  "h1": "Gratis migränblad att skriva ut",
+  "lead": "Fem blad i A4. Ingen registrering, ingen e-post. Skriv ut så många du vill och ge dem till den som behöver.",
+  "which": "Vilket blad behöver jag?",
+  "which_p": "Börja med [migrändagboken](/diary/migraine-diary-printable/) om du aldrig har fört dagbok förut. Anfallsloggen är till för en specialist, ett försäkringsbolag eller arbetsplatsen, eftersom den visar vad varje anfall hindrade dig från att göra. [Triggerkollen](/triggers/find-your-migraine-triggers/) kommer senare, när du har en eller två månader på papper. Fyll i [behandlingsplanen](/relief/migraine-action-plan/) en bra dag och [läkarbladet](/relief/migraine-doctor-appointment/) kvällen före besöket.",
+  "items": {
+   "migraine-diary": [
+    "Migrändagbok",
+    "En månad i rutor och ett blad för anteckningar om anfallen."
+   ],
+   "migraine-log": [
+    "Anfallslogg",
+    "Vad varje anfall hindrade dig från att göra, för specialisten eller arbetsplatsen."
+   ],
+   "migraine-triggers": [
+    "Triggerkoll",
+    "Räkna träffar och missar för det du misstänker."
+   ],
+   "migraine-action-plan": [
+    "Behandlingsplan",
+    "Skriven en bra dag, till den dåliga."
+   ],
+   "doctor-visit": [
+    "Läkarblad",
+    "Tre månader på en sida, med frågor."
+   ]
+  }
+ },
+ "about": {
+  "title": "Om MigraCue och hur vi skriver våra guider",
+  "desc": "Vilka som gör MigraCue, hur migränguiderna på sajten skrivs och kontrolleras, vad de inte kan göra och hur du rapporterar ett fel.",
+  "crumb": "Om",
+  "h1": "Om MigraCue",
+  "p1": "{app} är en fristående migrändagbok för iPhone. Tanken är enkel: den dag huvudet värker ska dagboken ta en sekund, och resten får vänta.",
+  "h_how": "Så skrivs guiderna",
+  "how_p": "Vi gör appar, vi är inte läkare, och ingen läkare har granskat de här sidorna. Därför håller vi oss till det som andra redan har kontrollerat:",
+  "how_li": [
+   "Uppgifter om medicin och väder har en liten siffra som leder till källan längst ner på sidan: myndigheter, medicinska föreningar och publicerade studier. De flesta källorna är på engelska.",
+   "Om studierna säger emot varandra skriver vi det. Om en studie var liten skriver vi det också.",
+   "Guiderna skrivs och översätts med hjälp av AI. Innan en sida publiceras jämförs uppgifterna med texten i källorna som anges.",
+   "Den svenska versionen bygger på våra engelska guider. Ingen med svenska som modersmål och medicinsk utbildning har kontrollerat den ännu. Låter en mening fel, hör gärna av dig.",
+   "Vi skriver inga användarberättelser, betyg eller citat som ingen har sagt. Exempel kallas exempel."
+  ],
+  "h_cant": "Vad de inte kan",
+  "cant_p": "En webbsida kan inte undersöka dig. Guiderna kan hjälpa dig att förbereda ett läkarbesök, inte ersätta det. Vid plötslig, svår huvudvärk eller nytillkommen svaghet, förvirring eller svårighet att tala: ring 112.",
+  "h_own": "Vårt eget intresse",
+  "own_p": "Vi tjänar pengar när någon prenumererar på MigraCue. Alla guider ska fungera utan appen, och det finns [gratis blad att skriva ut](/printables/) om du hellre använder papper.",
+  "h_data": "Vad sajten vet om dig",
+  "data_p": "Ingenting som vi samlar in. Här finns inga kakor, ingen reklam och ingen besöksstatistik. Om du dämpar ljuset kommer din egen webbläsare ihåg det. Sajten ligger hos GitHub, som ser de tekniska uppgifter som alla webbservrar ser, till exempel din ip-adress.",
+  "h_err": "Har du hittat ett fel?",
+  "err_p": "Skriv till {mail}. Utelämna gärna hälsouppgifter som du inte vill dela."
+ },
+ "fig": {
+  "days": [
+   "mån",
+   "tis",
+   "ons",
+   "tors",
+   "fre",
+   "lör",
+   "sön"
+  ],
+  "week_starts": "Mon",
+  "migraine": "migrän",
+  "headache": "huvudvärk",
+  "clear": "bra dag",
+  "medicine": "medicin",
+  "h5": "5 h sömn",
+  "ache": "molvärk",
+  "foggy": "seg",
+  "one_attack": "ett anfall",
+  "month_alt": "Kalender över exempelmånaden med 6 migrändagar, 3 andra huvudvärksdagar och 7 medicindagar",
+  "month_cap": "Den påhittade månaden som kalender. Fyra av de fem anfallen började efter en natt med 5 till 5½ timmars sömn.",
+  "count_alt": "En exempelvecka: 4 huvudvärksdagar, 2 migrändagar, 3 medicindagar",
+  "count_cap": "Samma vecka, räknad på fyra sätt. Den lilla tabletten visar en dag med medicin. På fredagen gjorde huvudet inte ont, men någon bra dag var det inte heller.",
+  "noon": "kl. 12",
+  "midnight": "midnatt",
+  "down": "ner",
+  "pres_alt": "Exempelkurva: lufttrycket faller med ungefär 9 hPa mellan klockan 12 och midnatt",
+  "pres_cap": "En påhittad dag när ett lågtryck passerar. Själva nivån är helt vanlig. Det som sticker ut är fallet mellan klockan 12 och midnatt.",
+  "std": "normalt vid havsnivå",
+  "small": "en liten studie",
+  "gauge_alt": "Lufttrycksskala i hPa: normalvärdet vid havsnivå är 1013, de flesta anfallen i en liten studie låg mellan 1003 och 1007",
+  "gauge_cap": "Vardagligt lufttryck vid havsnivå på en skala. Det orange fältet visar var 34 patienter i en liten japansk studie noterade de flesta av sina anfall. Det är ingen bevisad riskzon.",
+  "late": "Sen lunch, {n} dagar",
+  "ontime": "Lunch i tid, {n} dagar",
+  "followed": "anfall efteråt",
+  "nothing": "inget hände",
+  "two_alt": "Sen lunch: 5 anfall på 14 dagar, 36 procent. Lunch i tid: 6 anfall på 42 dagar, 14 procent",
+  "two_cap": "Danas åtta veckor. Fler anfall kom efter luncher i tid, men det är andelen som räknas, och den är mycket högre efter en sen lunch.",
+  "phases": [
+   [
+    "Förstadium",
+    "timmar till några dagar före",
+    "gäspningar, sug, stel nacke, trött"
+   ],
+   [
+    "Aura",
+    "5 till 60 minuter",
+    "sicksack, blinda fläckar, stickningar"
+   ],
+   [
+    "Huvudvärk",
+    "4 till 72 timmar utan behandling",
+    "dunkar, illamående, ljus och ljud stör"
+   ],
+   [
+    "Efterfas",
+    "upp till 48 timmar",
+    "trött, seg i huvudet, öm"
+   ]
+  ],
+  "ph_alt": "De fyra faserna i ett migränanfall och hur länge de brukar vara",
+  "ph_cap": "Inte skalenligt. De flesta får ingen aura, och faserna kan överlappa, komma tillbaka eller utebli.",
+  "aura": [
+   "start",
+   "10 minuter",
+   "20 minuter",
+   "borta"
+  ],
+  "aura_alt": "En synaura som börjar som en liten fläck, växer till en sicksackbåge och bleknar",
+  "aura_cap": "Ett exempel på hur en synaura kan växa. Den byggs upp under några minuter och försvinner sedan. En stroke slår oftast till på en gång.",
+  "med": [
+   "Triptan",
+   "Vanlig värktablett",
+   "Kombination",
+   "Oavsett medicin"
+  ],
+  "n_days": "{n} dagar",
+  "med_line": "Den svarta linjen: härifrån räknas det som överanvändning.",
+  "med_alt": "Triptan 6 dagar, vanlig värktablett 8 dagar, kombination 3 dagar, tillsammans 15 dagar med medicin",
+  "med_cap": "Den påhittade månaden från texten. Varje medicin håller sig under sin egen linje. Räknar man alla dagar med någon medicin, oavsett vilken, når man däremot upp till gränsen."
+ },
+ "pdf": {
+  "foot1": "Gratis från {app}, {url}",
+  "foot2": "För dina egna anteckningar. Inte medicinsk rådgivning.",
+  "name": "Namn",
+  "month": "Månad och år",
+  "letters": "B H M",
+  "d_h": "Migrändagbok",
+  "d_p": "Ringa in en bokstav varje kväll: B bra dag, H huvudvärk, M migrän. Fyll i den lilla cirkeln om du tog något mot smärtan.",
+  "med": "med.",
+  "d_sum": [
+   "H + M, huvudvärksdagar",
+   "M, migrändagar",
+   "Medicindagar",
+   "B, bra dagar"
+  ],
+  "n_h": "Anteckningar om anfallen",
+  "n_p": "En rad per anfall. Skriv bara starttiden och vad du tog medan det pågår. Fyll i resten dagen efter.",
+  "n_th": [
+   "Datum",
+   "Start till slut",
+   "Som värst",
+   "Även (illamående, ljus, ljud, aura)",
+   "Tog vad, och när",
+   "2 timmar senare",
+   "Annorlunda den dagen"
+  ],
+  "n_key": "Som värst: mild, du fortsätter som vanligt. Måttlig, du drar ner på takten. Svår, du måste avbryta. Två timmar senare: bättre, samma eller sämre.",
+  "n_next": "Till nästa läkarbesök",
+  "l_h": "Logg över migränanfall",
+  "l_p": "En rad per anfall, skriven samma dag eller dagen efter. Exakta tider och enkla fakta är mer värda än starka ord.",
+  "l_th": [
+   "Datum",
+   "Start, slut",
+   "Tid det tog från mig",
+   "Vad jag fick avbryta eller missade (jobb, bilkörning, omsorg)",
+   "Symtom",
+   "Medicin, resultat",
+   "Vem såg det"
+  ],
+  "l_cell": [
+   "låg ner ____ till ____",
+   "förlorade arbetstimmar ____",
+   "skrivet den _________"
+  ],
+  "l_sym": [
+   "illamående, kräkning",
+   "ljus, ljud",
+   "aura"
+  ],
+  "y_h": "Året på en sida",
+  "y_p": "För över summorna hit i slutet av varje månad. Lämna hellre en månad tom än gissa.",
+  "y_th": [
+   "Månad",
+   "Migränanfall",
+   "Anfall då jag måste ligga ner",
+   "Förlorade timmar",
+   "Arbetsdagar jag missade eller kortade",
+   "Medicindagar"
+  ],
+  "months": [
+   "Januari",
+   "Februari",
+   "Mars",
+   "April",
+   "Maj",
+   "Juni",
+   "Juli",
+   "Augusti",
+   "September",
+   "Oktober",
+   "November",
+   "December"
+  ],
+  "y_own": "Med egna ord: vad ett typiskt svårt anfall gör med min dag",
+  "y_doc": "Läkarbesök och behandlingar i år (datum, plats, vad som ändrades)",
+  "t_h": "Triggerkoll",
+  "t_p": "Välj två eller tre misstänkta, inte alla. Räkna i minst två månader, både bra och dåliga dagar.",
+  "t_th": [
+   "Misstänkt",
+   "Dagar med",
+   "… följda av migrän",
+   "Dagar utan",
+   "… följda av migrän",
+   "Min slutsats"
+  ],
+  "t_rows": [
+   "Kort natt, under 6 timmar",
+   "Sovmorgon, över 9 timmar",
+   "Överhoppad eller sen måltid",
+   "Stressig dag",
+   "Första lediga dagen efter stress",
+   "Tryckfall eller oväder",
+   "Varm dag",
+   "Starkt eller bländande ljus",
+   "Stark doft",
+   "Mindre vatten än vanligt",
+   "Mer koffein än vanligt",
+   "Mindre koffein än vanligt",
+   "Alkohol",
+   "Mens, dag -2 till +3",
+   "Hård träning",
+   "Resa eller tidsomställning",
+   "Mat jag misstänker:",
+   "Något annat:"
+  ],
+  "t_read": "Så läser du siffrorna",
+  "t_r1": "Dela talen i varje par. Säg att 4 av 10 dagar med det misstänkta slutade i migrän (40 procent), men bara 5 av 50 dagar utan (10 procent). Då är det värt en närmare titt. Är siffrorna ungefär lika är den misstänkta troligen oskyldig, hur skyldig den än känns.",
+  "t_r2": "”Följda av” betyder samma dag eller dagen efter. Sug, gäspningar och stel nacke kan vara anfallet som redan har börjat, inte orsaken till det.",
+  "p_h": "Min migränplan",
+  "p_p": "Fyll i den en bra dag. Ta hjälp av läkare eller apotek med medicindelen. Lägg den där du hittar den med ett öga öppet.",
+  "p_on": "Ifylld den",
+  "p_box": [
+   "1. Mina tidiga tecken",
+   "2. Det första jag gör",
+   "3. Medicin enligt överenskommelse med läkaren",
+   "4. Det som gör det uthärdligt",
+   "5. Den som tar över",
+   "6. Kontakta läkaren om"
+  ],
+  "p_th": [
+   "Namn",
+   "Ta den när",
+   "Om den inte hjälper",
+   "Högst antal dagar i månaden"
+  ],
+  "p_bear": [
+   "mörkt rum",
+   "något kallt",
+   "vatten",
+   "ögonmask",
+   "tystnad",
+   "något litet att äta"
+  ],
+  "p_who": [
+   "Barn eller husdjur",
+   "Jobbet",
+   "Någon som tittar till mig"
+  ],
+  "p_call": [
+   "det varar längre än 72 timmar",
+   "jag inte får behålla vätska",
+   "anfallen blir tätare eller förändras"
+  ],
+  "p_phone": "Telefon",
+  "p_911": "112 eller akuten",
+  "p_911p": "Plötslig, explosionsartad huvudvärk eller den värsta i mitt liv. Nytillkommen svaghet, domning, förvirring, svårighet att tala eller se. Feber och stel nacke, eller svår huvudvärk med feber. Efter ett slag mot huvudet. Krampanfall eller svimning.",
+  "v_h": "Till min läkare",
+  "v_p": "En sida om mina senaste tre månader. Ta med den och lämna över den direkt när besöket börjar.",
+  "v_on": "Besök den",
+  "v_3": "Mina senaste tre månader",
+  "v_m": "Månad {n}",
+  "v_rows": [
+   "Migrändagar",
+   "Andra huvudvärksdagar",
+   "Dagar med smärtlindrande medicin",
+   "Dagar jag missade eller kortade"
+  ],
+  "v_typ": "Ett typiskt anfall",
+  "v_typ_l": [
+   "Var det gör ont",
+   "Hur länge det varar",
+   "Vad som kommer med det",
+   "Vad jag inte klarar"
+  ],
+  "v_sus": "Vad jag tror utlöser det",
+  "v_take": "Vad jag tar eller har provat",
+  "v_th": [
+   "Medicin eller behandling",
+   "Hur ofta",
+   "Hjälpte det?",
+   "Biverkningar"
+  ],
+  "v_q": "Frågor att ställa",
+  "v_qs": [
+   "Stämmer mina anfall med migrän, eller finns det något annat också?",
+   "Hur många medicindagar i månaden är säkert för mig?",
+   "Är det dags för förebyggande behandling?",
+   "Vad tar jag först, och vad gör jag om det inte hjälper?",
+   "Vilka biverkningar ska få mig att höra av mig?"
+  ],
+  "v_own": "Mina egna frågor"
+ },
+ "nf": {
+  "title": "Sidan finns inte | MigraCue",
+  "h1": "Den här sidan finns inte",
+  "p": "Prova något av ämnena här ovanför, eller gå till [startsidan](/)."
+ },
+ "feed": "Begripliga guider om migrän, väder, triggers och dagböcker.",
+ "cta": {
+  "slide": [
+   "Spara ett anfall med ett drag",
+   "Dra åt höger så är migränen sparad. Skärmen blir mörk och stilla så att du kan vila. Detaljerna kan vänta till i morgon.",
+   "Hemskärmen i MigraCue med ett reglage: vänster för en bra dag, höger för migrän"
+  ],
+  "pressure": [
+   "Se lufttrycket timmarna framåt",
+   "MigraCue visar när lufttrycket faller och när det lugnar sig där du är, bredvid dina egna migrändagar.",
+   "Tryckvyn i MigraCue: en kurva som faller från 1009 till 1003 hPa fram till kl. 18"
+  ],
+  "triggers": [
+   "Låt dina egna dagar peka ut de misstänkta",
+   "MigraCue räknar vilka triggers som oftast dyker upp i din dagbok, även efter tid på dygnet, veckodag och lufttryck.",
+   "Skärmen Insikter i MigraCue med stress, dålig sömn och väder överst"
+  ],
+  "doctor": [
+   "En sida som läkaren hinner läsa",
+   "Migrändagar, mediciner, vad som hjälpte och dina egna frågor, redo att skriva ut eller skicka.",
+   "Migränöversikten på en sida från MigraCue med en kalender dag för dag"
+  ],
+  "voice": [
+   "För ont för att skriva? Säg det",
+   "Säg vad som hände i en mening. MigraCue fyller i tid, plats, symtom och medicin. Du kollar och sparar.",
+   "MigraCue visar vad appen uppfattade: migrän, började kl. 8, svår, vänster tinning"
+  ],
+  "rest": [
+   "Spara, och lägg sedan ifrån dig mobilen",
+   "Ett drag sparar anfallet och gör skärmen mörk och stilla. Din lindringsplan finns precis där om du behöver den.",
+   "Den mörka viloskärmen i MigraCue: Sparat. Nu kan du vila."
+  ],
+  "import": [
+   "Ta med din gamla dagbok",
+   "MigraCue läser CSV-exporten från Migraine Buddy och andra dagboksfiler, och visar vad den hittade innan något läggs till.",
+   "Importskärmen i MigraCue: 472 migränanfall hittade"
+  ],
+  "where": [
+   "Tryck där det gör ont",
+   "En kort fråga i taget, och du kan sluta när du vill. Anfallet är redan sparat.",
+   "Huvudet i MigraCue med en röd punkt på vänster tinning"
+  ],
+  "sleep": [
+   "Se nätterna bredvid migrändagarna",
+   "Om du tillåter det läser MigraCue din sömn från Apple Hälsa och visar vad dagboken säger om korta nätter.",
+   "En anteckning i MigraCue: kort sömn hänger ihop med svårare anfall"
+  ],
+  "medicine": [
+   "Hjälpte det? Svara med ett tryck",
+   "Efter en medicin frågar MigraCue: bättre, samma eller sämre. Med tiden ser du vilken som fungerar, och hur ofta.",
+   "MigraCue frågar hur en medicin fungerade: bättre, samma eller sämre"
+  ]
+ }
+}
