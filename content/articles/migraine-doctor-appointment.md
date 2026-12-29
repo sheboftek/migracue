@@ -81,4 +81,4 @@ Do this in the parking lot, before the drive home wipes it away:
 2. Turn the medicine part into [your action plan](/relief/migraine-action-plan/).
 3. Keep counting the same four rows, so next time you can compare.
 
-Don't wait for the follow-up if a side effect worries you, if your headaches change, or if a treatment stops helping. And don't wait for anyone if you get a sudden worst headache, weakness, confusion, trouble speaking, or fever with a stiff neck. That is a 911 call. This page covers [when to go to the ER](/symptoms/when-to-go-to-the-er-for-a-migraine/).
+Don't wait for the follow-up if a side effect worries you, if your headaches change, or if a treatment stops helping. And don't wait for anyone if you get a sudden, explosive headache, the worst one of your life, weakness, confusion, trouble speaking, or fever with a stiff neck. That is a 911 call. This page covers [when to go to the ER](/symptoms/when-to-go-to-the-er-for-a-migraine/).

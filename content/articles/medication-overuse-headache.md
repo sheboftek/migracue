@@ -95,4 +95,4 @@ You can read this out loud: "I have migraine. Last month I had a headache on [nu
 
 Include the drugstore products. Many people leave them out, and then get advice that doesn't fit [[amf_medication-overuse-headache-3]]. If you already have a visit booked, bring the calendar page along with [your list of questions](/relief/migraine-doctor-appointment/).
 
-One exception to all this counting: a sudden, worst-ever headache, or one with weakness, confusion, trouble speaking, or fever and a stiff neck, is an emergency and not a rebound headache. Call 911.
+One exception to all this counting: a sudden, explosive headache, the worst one of your life, or one with weakness, confusion, trouble speaking, or fever and a stiff neck, is an emergency and not a rebound headache. Call 911.

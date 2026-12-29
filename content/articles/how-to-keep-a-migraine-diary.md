@@ -85,4 +85,4 @@ That's an example, but yours can be just as short. To see where those numbers co
 
 ## What a diary isn't for
 
-Don't stop to log a headache that frightens you. A sudden, worst-ever headache, or one with weakness, confusion, trouble speaking, fever with a stiff neck, or a recent head injury needs 911 or the emergency room. [[mlp_headache_danger]] The diary can wait.
+Don't stop to log a headache that frightens you. A sudden, explosive headache, the worst one of your life, or one with weakness, confusion, trouble speaking, fever with a stiff neck, or a recent head injury needs 911 or the emergency room. [[mlp_headache_danger]] The diary can wait.

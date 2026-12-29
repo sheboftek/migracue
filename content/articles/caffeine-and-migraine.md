@@ -28,7 +28,7 @@ Caffeine has an odd job in migraine. It's an active ingredient in some pain reli
 
 The first row surprises people. Those who had caffeine every day didn't have more headaches than those who drank none. One caution: only 12 people were in the 3-to-4 group, so the study can't promise that amount is harmless. [[pm_38318677]]
 
-Not every expert is relaxed about it. A doctor quoted by the American Migraine Foundation recommends caffeine no more than twice a week. [[amf_sleep-headache]] And a 2023 expert review counts high caffeine intake among the risk factors for migraine becoming more frequent. [[pm_37615752]] A fair reading: a modest daily habit looks fine for many people, and a large one deserves a second look, more so if your attacks are on the rise.
+Not every expert is relaxed about it. A psychologist quoted by the American Migraine Foundation recommends caffeine no more than twice a week. [[amf_sleep-headache]] And a 2023 expert review counts high caffeine intake among the risk factors for migraine becoming more frequent. [[pm_37615752]] A fair reading: a modest daily habit looks fine for many people, and a large one deserves a second look, more so if your attacks are on the rise.
 
 ## Withdrawal: the headache that shows up late
 

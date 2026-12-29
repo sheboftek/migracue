@@ -46,7 +46,7 @@ This one is invented. It belongs to nobody, and the medicine lines on yours have
 | What makes it bearable | Blinds down, cold pack on the neck, water by the bed, phone on silent |
 | Who takes over | Partner drives. Neighbor gets the kids. My coworker takes the 3 p.m. call. I stay out of the car |
 | Call my doctor if | It's still going on day 3, I can't keep fluids down, or attacks come more often than usual |
-| 911 | Sudden worst headache, weakness, confusion, trouble speaking, fever with a stiff neck, after a head injury |
+| 911 | Sudden, explosive headache, or the worst ever; weakness, confusion, trouble speaking, fever with a stiff neck, after a head injury |
 
 Two of those lines have a reason behind them.
 
