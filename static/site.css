@@ -60,3 +60,5 @@ html:is(:lang(ja),:lang(ko)) :is(body,h1,h2,h3,th,summary,.btn,.nav a,.brand,.li
 /* longer words */
 html:not(:lang(en)) :is(h1,h2,h3){hyphens:manual;overflow-wrap:break-word}html:not(:lang(en)) .hero h1{font-size:clamp(2.5rem,6.2vw,5.1rem)}html:is(:lang(de),:lang(nl),:lang(sv),:lang(da)) td{hyphens:auto}
 @media(max-width:760px){.side{gap:8px}.lang summary{padding:11px}.lang summary span{display:none}html:not(:lang(en)) .lights span{position:absolute;left:-9999px}.top .brand small{display:none}}
+:is(:lang(ja),:lang(ko)):root{font-synthesis:none}html:is(:lang(ja),:lang(ko)) :is(h1,h2,h3,b,strong,th,summary,.btn,.nav a,.brand,.lights,.lang,.toc p,.sl span,.out,.stack td:first-child,.diagram text[font-weight]){font-weight:700!important}html:lang(ja) :is(.try p,.tile p,.hero p,.head p,.topic p,figcaption){word-break:auto-phrase}.try p{text-wrap:balance}
+@media(min-width:761px) and (max-width:1420px){html:not(:lang(en)) .top{gap:14px 14px}html:not(:lang(en)) .nav a{padding:12px 9px;font-size:.98rem}html:not(:lang(en)) .top .lights span{position:absolute;left:-9999px}html:not(:lang(en)) .top .lights{padding:11px}}

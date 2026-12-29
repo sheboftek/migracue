@@ -1183,5 +1183,50 @@
   "url": "https://womenshealth.gov/a-z-topics/migraine",
   "title": "Migraine.",
   "from": "Office on Women's Health, US Department of Health and Human Services."
+ },
+ "br_samu": {
+  "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+  "title": "SAMU 192.",
+  "from": "Ministério da Saúde."
+ },
+ "de_116117": {
+  "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+  "title": "Der ärztliche Bereitschaftsdienst.",
+  "from": "116117.de."
+ },
+ "de_dmkg": {
+  "url": "https://www.dmkg.de/patienten/",
+  "title": "Informationen für Patientinnen und Patienten.",
+  "from": "Deutsche Migräne- und Kopfschmerzgesellschaft (DMKG)."
+ },
+ "de_gesund": {
+  "url": "https://gesund.bund.de/migraene",
+  "title": "Migräne: Symptome, Ursachen und Verlauf.",
+  "from": "gesund.bund.de, Bundesministerium für Gesundheit."
+ },
+ "it_112": {
+  "url": "https://112.gov.it/",
+  "title": "112, Numero unico di emergenza europeo.",
+  "from": "112.gov.it."
+ },
+ "it_iss": {
+  "url": "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/e/emicrania",
+  "title": "Emicrania.",
+  "from": "ISSalute, Istituto Superiore di Sanità."
+ },
+ "ja_119": {
+  "url": "https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate007.html",
+  "title": "救急安心センター事業（#7119）",
+  "from": "総務省消防庁"
+ },
+ "ja_jhs": {
+  "url": "https://www.jhsnet.net/ippan_zutu_kaisetu_02.html",
+  "title": "片頭痛",
+  "from": "日本頭痛学会"
+ },
+ "nl_thuisarts": {
+  "url": "https://www.thuisarts.nl/migraine",
+  "title": "Migraine.",
+  "from": "Thuisarts.nl."
  }
 }
