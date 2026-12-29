@@ -3,7 +3,7 @@ slug: what-to-do-during-a-migraine
 title: "What to do during a migraine, from minute one to the day after"
 seo_title: "What to Do During a Migraine: First Minutes to Next Day"
 description: "In pain now? Start with six short steps. Then what to do in the first two hours, what to skip, how others can help, and when to get medical care."
-short_answer: "Take your migraine medicine early, the way your doctor or the label says. Then make the room dark and quiet, put something cold on your head or neck, sip water, and try to sleep. Don't drive. A sudden worst headache, weakness, confusion, trouble speaking, or fever with a stiff neck means 911, not bed."
+short_answer: "Take your migraine medicine early, the way your doctor or the label says. Then make the room dark and quiet, put something cold on your head or neck, sip water, and try to sleep. Don't drive. A sudden, explosive headache, the worst one of your life, weakness, confusion, trouble speaking, or fever with a stiff neck means 911, not bed."
 related: [migraine-action-plan, migraine-hangover, how-long-does-a-migraine-last]
 faq:
   - q: "Is ice or heat better for a migraine?"
@@ -15,7 +15,7 @@ faq:
 ---
 If you are in pain right now, read this short part and close the page. The rest will still be here tomorrow.
 
-**One check first.** Is this the sudden, worst headache of your life? Do you have trouble speaking, weakness, confusion, loss of balance, a new change in vision, a fever with a stiff neck, or did you hit your head? Then this isn't a job for a dark room. Call 911 or get to an emergency room [[mlp_headache_danger]].
+**One check first.** Is this a sudden, explosive headache, or the worst one of your life? Do you have trouble speaking, weakness, confusion, loss of balance, a new change in vision, a fever with a stiff neck, or did you hit your head? Then this isn't a job for a dark room. Call 911 or get to an emergency room [[mlp_headache_danger]].
 
 **If it's your usual kind of attack:**
 
