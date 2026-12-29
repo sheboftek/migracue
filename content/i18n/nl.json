@@ -1,0 +1,548 @@
+{
+ "paths": {
+  "weather": "weer",
+  "triggers": "triggers",
+  "diary": "dagboek",
+  "symptoms": "symptomen",
+  "relief": "wat-helpt",
+  "printables": "printen",
+  "about": "over-ons"
+ },
+ "app_name": "Migrainedagboek - MigraCue",
+ "tagline": "Migrainedagboek",
+ "price": "5 dagen gratis, daarna {month} per maand of {year} per jaar.",
+ "bar": "5 dagen gratis, daarna een abonnement",
+ "view": "Bekijk",
+ "close": "Sluiten",
+ "skip": "Direct naar de tekst",
+ "guides": "Artikelen",
+ "printables": "Printen",
+ "dim": "Licht dimmen",
+ "lights_on": "Licht aan",
+ "get_app": "Download de app",
+ "get_long": "Download MigraCue voor iPhone",
+ "ios": "Vanaf iOS 18.",
+ "foot_app": "{app} is een migrainedagboek op je iPhone, gemaakt voor de slechte dagen.",
+ "foot_med": "MigraCue is bedoeld voor welzijn en informatie. Het is geen medisch hulpmiddel en stelt geen diagnose. Het behandelt, geneest of voorkomt geen aandoeningen.",
+ "foot_print": "Gratis om te printen",
+ "foot_about": "Over ons en hoe we schrijven",
+ "foot_privacy": "Privacybeleid (in het Engels)",
+ "foot_terms": "Gebruiksvoorwaarden (in het Engels)",
+ "foot_contact": "Contact",
+ "language": "Taal",
+ "hubs": {
+  "weather": {
+   "name": "Weer",
+   "title": "Het weer en migraine",
+   "h1": "Het weer en migraine",
+   "desc": "Luchtdruk, onweer, hitte en hoogte: wat studies echt vonden over het weer en migraine, en hoe je het naast je eigen dagen legt.",
+   "intro": "De ene helft van het internet zweert bij de barometer, de andere helft noemt het onzin. De studies zitten ertussenin. Hier lees je wat bekend is, wat niet, en hoe je uitzoekt of jouw hoofd op het weer reageert."
+  },
+  "triggers": {
+   "name": "Triggers",
+   "title": "Migrainetriggers",
+   "h1": "Triggers van migraine",
+   "desc": "Eten, slaap, stress, hormonen, licht en meer: voor welke triggers van migraine echt bewijs is, en hoe je die van jou test zonder alles te laten staan.",
+   "intro": "De meeste lijsten met triggers zijn zo lang dat je er het hele leven mee kunt verbieden. Begin hier om de twee of drie te vinden die er voor jou toe doen, en laat de onschuldige gaan."
+  },
+  "diary": {
+   "name": "Dagboek",
+   "title": "Migrainedagboek",
+   "h1": "Een migrainedagboek bijhouden",
+   "desc": "Zo hou je een hoofdpijndagboek bij waar je arts iets aan heeft: wat je opschrijft, een gratis pdf, een uitgewerkt voorbeeld en hulp bij het kiezen van een app.",
+   "intro": "Aan een dagboek heb je alleen iets als het op slechte dagen ook lukt. Deze artikelen brengen het terug tot wat de moeite van het opschrijven waard is, op papier of op je telefoon."
+  },
+  "symptoms": {
+   "name": "Symptomen",
+   "title": "Symptomen van migraine",
+   "h1": "Symptomen en fases van migraine",
+   "desc": "Wat er voor, tijdens en na een migraineaanval gebeurt, hoe lang het duurt, het verschil met andere hoofdpijn, en bij welke signalen je meteen hulp nodig hebt.",
+   "intro": "Een aanval begint vóór de pijn en eindigt erna. Als je de volgorde kent, kun je er vroeg bij zijn. En je herkent sneller de paar signalen die niet bij migraine horen."
+  },
+  "relief": {
+   "name": "Wat helpt",
+   "title": "Wat helpt bij migraine",
+   "h1": "De aanval doorkomen en hulp krijgen",
+   "desc": "Wat je doet tijdens een migraineaanval, hoe je beoordeelt of je medicijn werkt, hoe je een afspraak bij de arts voorbereidt en wat er op je werk kan helpen.",
+   "intro": "Wat je doet in de eerste tien minuten, hoe je merkt of een medicijn werkt, en hoe je je arts, je baas of de bedrijfsarts mee krijgt."
+  }
+ },
+ "home": {
+  "title": "{app}: dagboek-app voor iPhone",
+  "desc": "Migrainedagboek voor iPhone: leg een aanval vast met één veeg of met je stem, zie de luchtdruk dalen, vind je triggers en neem één pagina mee naar je arts.",
+  "ld": "Migrainedagboek voor iPhone: vastleggen met één veeg of met je stem, de luchtdruk voor de komende uren, triggers uit je eigen dagboek, één pagina voor de arts.",
+  "h1": "Blijf je migraine [voor].",
+  "lead": "{app} is het migrainedagboek op je iPhone dat je ook op een slechte dag kunt gebruiken. Eén veeg en de aanval is opgeslagen. De details wachten tot het rustig is in je hoofd.",
+  "qr": "Zit je achter een computer? Richt de camera van je iPhone hierop.",
+  "qr_alt": "QR-code naar MigraCue in de App Store",
+  "art_alt": "Een vrouw met rood haar en het wolkje Nimbus zitten op kussens, ogen dicht, rustig",
+  "try_h": "Hoe is het met je hoofd vandaag?",
+  "try_p": "Zo leg je iets vast in MigraCue. Probeer het hier: naar links als het goed gaat, naar rechts bij migraine.",
+  "clear": "Goed",
+  "migraine": "Migraine",
+  "try_aria": "Schuif naar links voor een dag zonder migraine, naar rechts voor migraine",
+  "demo": "Dit is maar een demo. Deze pagina slaat niets op.",
+  "severe": "Heftig",
+  "moderate": "Matig",
+  "mild": "Licht",
+  "clearday": "Dag zonder migraine",
+  "letgo": "Laat los om op te slaan",
+  "saved": "Opgeslagen. Rust maar even uit.",
+  "whole": "Meer hoef je niet te doen.",
+  "back": "Doe het licht weer aan",
+  "clear1": "Een dag zonder migraine. Die telt ook.",
+  "clear2": "Goede dagen laten zien wat voor jou normaal is.",
+  "made": "Gemaakt voor het moment dat je hoofd pijn doet",
+  "t1": [
+   "Wees het weer te slim af",
+   "De luchtdruk voor de komende uren, precies waar jij bent. Je ziet wanneer hij daalt en wanneer hij weer tot rust komt.",
+   "MigraCue laat zien hoe de luchtdruk de komende uren daalt"
+  ],
+  "t2": [
+   "En dan gaan liggen",
+   "Eén veeg en de aanval is opgeslagen. Het scherm wordt donker en stil, met daarop wat jou helpt.",
+   "Het donkere rustscherm van MigraCue: Opgeslagen. Rust maar even uit."
+  ],
+  "t3": [
+   "Te veel pijn om te typen? Zeg het",
+   "Eén zin is genoeg. Je kijkt na wat de app heeft gehoord en slaat het op.",
+   "MigraCue laat zien wat de app uit één gesproken zin heeft gehaald"
+  ],
+  "t4": [
+   "Eindelijk zicht op je triggers",
+   "Geteld op je eigen dagen, niet overgenomen van een lijst op internet.",
+   "Het scherm Inzichten in MigraCue met de meest genoteerde triggers"
+  ],
+  "t5": [
+   "Je arts meteen bijgepraat",
+   "Migrainedagen, medicijnen, wat hielp en je eigen vragen op één pagina.",
+   "De samenvatting van één pagina voor de arts"
+  ],
+  "t6": [
+   "Geen reclame. Geen account. Geen gedoe.",
+   "Je dagboek staat op je iPhone. Wat je inspreekt wordt op het toestel zelf omgezet in tekst en de opname wordt niet bewaard. Tijdens de gratis dagen of met een abonnement kun je bij Instellingen alles exporteren of verwijderen."
+  ],
+  "guides_h": "Artikelen voor een hoofd dat niet veel kan hebben",
+  "guides_p": "Eerst het antwoord, de bronnen onderaan, en je kunt de pagina dimmen. {n} artikelen, geschreven voor lezers in Nederland en Vlaanderen.",
+  "print_h": "Liever papier? Print deze",
+  "faq_h": "Voordat je de app installeert",
+  "faq": [
+   [
+    "Wat kost MigraCue?",
+    "Je kunt alles 5 dagen gratis gebruiken, zonder betaalgegevens in te vullen. Daarna heb je een abonnement nodig: {month} per maand of {year} per jaar in Nederland. Het wordt verlengd tot je opzegt in je App Store-account, uiterlijk 24 uur voordat de periode afloopt."
+   ],
+   [
+    "Voorspelt de app mijn volgende migraine?",
+    "Nee, en wees voorzichtig met alles wat zegt dat het dat wel kan. MigraCue laat de luchtdruk voor de komende uren zien, en wat je eerdere aanvallen volgens je eigen dagboek gemeen hebben. Er is ook een AI-verwachting voor de dag. Die staat uit tot je hem zelf aanzet, en het blijft een schatting, geen medische voorspelling."
+   ],
+   [
+    "Waar wordt mijn dagboek bewaard?",
+    "Op je iPhone. Er is geen account en geen login, en wij hebben geen kopie van je dagboek. De app telt anoniem hoe hij gebruikt wordt, nooit wat je hebt ingevuld, en ook dat kun je uitzetten."
+   ],
+   [
+    "Kan ik mijn oude dagboek meenemen?",
+    "Ja, als de andere app een csv-bestand kan exporteren. MigraCue leest de export van Migraine Buddy en andere dagboekbestanden met een kopregel, en laat zien wat er is gevonden voordat er iets wordt toegevoegd."
+   ],
+   [
+    "Is er een versie voor Android of Apple Watch?",
+    "Nee. MigraCue werkt op iPhones met iOS 18 of nieuwer. Zoek je iets anders, dan heb je ook zonder de app iets aan onze [checklist om een migraine-app te kiezen](/diary/choose-a-migraine-tracker-app/) en de [gratis printbare bladen](/printables/)."
+   ]
+  ]
+ },
+ "art": {
+  "here": "Je bent hier",
+  "updated": "Bijgewerkt op {date}",
+  "min": "{n} minuten lezen",
+  "sources_n": "{n} bronnen",
+  "toc": "Op deze pagina",
+  "questions": "Veelgestelde vragen",
+  "short": "Het korte antwoord",
+  "sources": "Bronnen",
+  "source": "Bron {n}",
+  "end": "Dit artikel is algemene informatie, geen medisch advies, en het kan niet zeggen wat jij hebt. Bespreek je eigen situatie met een arts of apotheker. Bel 112 bij plotselinge, heftige hoofdpijn, of als je opeens krachtsverlies hebt, verward bent of moeite hebt met praten.",
+  "how": "Hoe we onze artikelen schrijven en controleren",
+  "next": "Lees verder",
+  "all": "Alle artikelen: {topic}",
+  "print_t": "{name}, gratis te printen",
+  "print_1": "A4, één pagina, zonder aanmelden.",
+  "print_n": "A4, {n} pagina’s, zonder aanmelden.",
+  "open_pdf": "Open de pdf",
+  "hub_title": "{topic}: {n} heldere artikelen | MigraCue",
+  "preview": "Voorbeeld van het printbare blad: {name}"
+ },
+ "prints": {
+  "title": "Hoofdpijndagboek en meer: gratis pdf’s bij migraine",
+  "desc": "Vijf gratis pdf’s bij migraine op A4: een maanddagboek, een aanvallenlogboek, een triggercheck, een migraineplan en een pagina voor je arts. Zonder aanmelden.",
+  "h1": "Gratis bladen om te printen bij migraine",
+  "lead": "Vijf bladen op A4. Zonder aanmelden, zonder e-mailadres. Print er zoveel als je wilt en geef ze door aan wie er een kan gebruiken.",
+  "which": "Welk blad heb ik nodig?",
+  "which_p": "Heb je nog nooit iets bijgehouden, begin dan met het [migrainedagboek](/diary/migraine-diary-printable/). Het aanvallenlogboek is voor een specialist, een verzekeraar of je werk, want daarin staat wat je door elke aanval niet kon doen. De [triggercheck](/triggers/find-your-migraine-triggers/) komt later, als je een maand of twee op papier hebt. Vul het [migraineplan](/relief/migraine-action-plan/) in op een goede dag, en de [pagina voor je arts](/relief/migraine-doctor-appointment/) op de avond voor je afspraak.",
+  "items": {
+   "migraine-diary": [
+    "Migrainedagboek",
+    "Een maandoverzicht en een blad voor notities per aanval."
+   ],
+   "migraine-log": [
+    "Aanvallenlogboek",
+    "Wat je door elke aanval niet kon doen, voor een specialist of je werk."
+   ],
+   "migraine-triggers": [
+    "Triggercheck",
+    "Tel de treffers en missers van je verdachten."
+   ],
+   "migraine-action-plan": [
+    "Migraineplan",
+    "Geschreven op een goede dag, voor de slechte."
+   ],
+   "doctor-visit": [
+    "Pagina voor je arts",
+    "Drie maanden op één pagina, met je vragen."
+   ]
+  }
+ },
+ "about": {
+  "title": "Over MigraCue en hoe we onze artikelen schrijven",
+  "desc": "Wie MigraCue maakt, hoe de artikelen over migraine op deze site worden geschreven en gecontroleerd, wat ze niet kunnen, en hoe je een fout meldt.",
+  "crumb": "Over ons",
+  "h1": "Over MigraCue",
+  "p1": "{app} is een onafhankelijk migrainedagboek voor de iPhone. Het idee is klein: op de dag dat je hoofd pijn doet, mag een dagboek één seconde kosten. De rest kan wachten.",
+  "h_how": "Hoe de artikelen tot stand komen",
+  "how_p": "Wij maken apps en zijn geen artsen. Deze pagina’s zijn ook niet door een arts nagekeken. Daarom houden we ons aan wat anderen al hebben uitgezocht:",
+  "how_li": [
+   "Bij medische uitspraken en uitspraken over het weer staat een klein cijfer dat naar de bron onderaan de pagina leidt: gezondheidsinstanties, medische verenigingen en gepubliceerde studies. De meeste bronnen zijn in het Engels.",
+   "Als studies elkaar tegenspreken, zeggen we dat. Was een studie klein, dan zeggen we dat ook.",
+   "De artikelen worden geschreven en vertaald met hulp van AI. Voordat een pagina online gaat, worden de uitspraken vergeleken met de tekst van de genoemde bronnen.",
+   "Deze Nederlandse versie is een bewerking van onze Engelse artikelen. Er heeft nog geen moedertaalspreker met een medische opleiding naar gekeken. Klinkt een zin niet goed, laat het ons dan weten.",
+   "We verzinnen geen ervaringsverhalen, beoordelingen of citaten. Een voorbeeld noemen we een voorbeeld."
+  ],
+  "h_cant": "Wat ze niet kunnen",
+  "cant_p": "Een webpagina kan je niet onderzoeken. De artikelen helpen je een doktersbezoek voor te bereiden, maar vervangen het niet. Bel 112 bij plotselinge, heftige hoofdpijn, of als je opeens krachtsverlies hebt, verward bent of moeite hebt met praten.",
+  "h_own": "Ons eigen belang",
+  "own_p": "Wij verdienen geld als mensen een abonnement op MigraCue nemen. Elk artikel moet ook zonder de app bruikbaar zijn, en er zijn [gratis bladen om te printen](/printables/) als je liever papier gebruikt.",
+  "h_data": "Wat deze site over je weet",
+  "data_p": "Wij verzamelen niets. Er zijn hier geen cookies, geen advertenties en geen statistieken. Dat je het licht hebt gedimd, wordt in je eigen browser onthouden. De site staat bij GitHub, dat de technische gegevens ziet die elke webserver ziet, zoals je IP-adres.",
+  "h_err": "Een fout gevonden?",
+  "err_p": "Schrijf naar {mail}. Laat gegevens over je gezondheid die je niet wilt delen graag weg."
+ },
+ "fig": {
+  "days": [
+   "ma",
+   "di",
+   "wo",
+   "do",
+   "vr",
+   "za",
+   "zo"
+  ],
+  "week_starts": "Mon",
+  "migraine": "migraine",
+  "headache": "hoofdpijn",
+  "clear": "klachtenvrij",
+  "medicine": "medicijn",
+  "h5": "5 u slaap",
+  "ache": "pijn",
+  "foggy": "wazig",
+  "one_attack": "één aanval",
+  "month_alt": "Kalender van de voorbeeldmaand met 6 migrainedagen, 3 andere hoofdpijndagen en 7 medicijndagen",
+  "month_cap": "De verzonnen maand als kalender. Vier van de vijf aanvallen begonnen na een nacht van 5 tot 5½ uur.",
+  "count_alt": "Een voorbeeldweek: 4 hoofdpijndagen, 2 migrainedagen, 3 medicijndagen",
+  "count_cap": "Dezelfde week, op vier manieren geteld. Het pilletje staat bij een dag met medicijnen. Vrijdag was er geen hoofdpijn, maar klachtenvrij was die dag ook niet.",
+  "noon": "12.00 uur",
+  "midnight": "middernacht",
+  "down": "daling",
+  "pres_alt": "Voorbeeldcurve: de luchtdruk daalt ongeveer 9 hPa tussen 12 uur ’s middags en middernacht",
+  "pres_cap": "Een verzonnen dag waarop een lagedrukgebied langstrekt. Het niveau zelf is heel gewoon. Wat opvalt is de daling tussen 12 uur ’s middags en middernacht.",
+  "std": "standaard op zeeniveau",
+  "small": "één kleine studie",
+  "gauge_alt": "Luchtdrukschaal in hPa: standaard op zeeniveau 1013, de meeste aanvallen in één kleine studie tussen 1003 en 1007",
+  "gauge_cap": "Alledaagse luchtdruk op zeeniveau op één schaal. De oranje strook is waar 34 patiënten in een kleine Japanse studie de meeste aanvallen noteerden. Het is geen bewezen gevarenzone.",
+  "late": "Late lunch, {n} dagen",
+  "ontime": "Lunch op tijd, {n} dagen",
+  "followed": "daarna een aanval",
+  "nothing": "er gebeurde niets",
+  "two_alt": "Late lunch: 5 aanvallen op 14 dagen, 36 procent. Lunch op tijd: 6 aanvallen op 42 dagen, 14 procent",
+  "two_cap": "De acht weken van Dana. Er volgden meer aanvallen op een lunch op tijd, maar het gaat om het aandeel, en dat is veel hoger na een late lunch.",
+  "phases": [
+   [
+    "Voorfase",
+    "uren tot een paar dagen ervoor",
+    "gapen, trek, stijve nek, moe"
+   ],
+   [
+    "Aura",
+    "5 tot 60 minuten",
+    "zigzags, blinde vlekken, tintelingen"
+   ],
+   [
+    "Hoofdpijn",
+    "4 tot 72 uur, onbehandeld",
+    "bonzen, misselijk, licht en geluid doen pijn"
+   ],
+   [
+    "Nafase",
+    "tot 48 uur",
+    "moe, wazig, gevoelig"
+   ]
+  ],
+  "ph_alt": "De vier fases van een migraineaanval met hoe lang ze meestal duren",
+  "ph_cap": "Niet op schaal. De meeste mensen krijgen geen aura, en fases kunnen overlappen, terugkomen of ontbreken.",
+  "aura": [
+   "begin",
+   "10 minuten",
+   "20 minuten",
+   "weg"
+  ],
+  "aura_alt": "Een visuele aura die als een klein vlekje begint, uitgroeit tot een boog van zigzags en dan vervaagt",
+  "aura_cap": "Een voorbeeld van hoe een visuele aura kan groeien. Het bouwt zich in minuten op en trekt dan weg. Een beroerte slaat meestal in één keer toe.",
+  "med": [
+   "Triptan",
+   "Enkelvoudige pijnstiller",
+   "Combinatie",
+   "Welk medicijn dan ook"
+  ],
+  "n_days": "{n} dagen",
+  "med_line": "De zwarte lijn: vanaf hier telt het als te veel.",
+  "med_alt": "Triptan 6 dagen, enkelvoudige pijnstiller 8 dagen, combinatie 3 dagen, samen 15 dagen met medicijnen",
+  "med_cap": "De verzonnen maand uit de tekst. Elk medicijn blijft onder zijn eigen grens. De dagen met welk medicijn dan ook samen niet."
+ },
+ "pdf": {
+  "foot1": "Gratis van {app}, {url}",
+  "foot2": "Voor je eigen notities. Geen medisch advies.",
+  "name": "Naam",
+  "month": "Maand en jaar",
+  "letters": "K H M",
+  "d_h": "Migrainedagboek",
+  "d_p": "Omcirkel elke avond één letter: K klachtenvrij, H hoofdpijn, M migraine. Kleur het rondje in als je iets tegen de pijn hebt genomen.",
+  "med": "med.",
+  "d_sum": [
+   "H + M, hoofdpijndagen",
+   "M, migrainedagen",
+   "Medicijndagen",
+   "K, klachtenvrije dagen"
+  ],
+  "n_h": "Notities per aanval",
+  "n_p": "Eén regel per aanval. Schrijf tijdens de aanval alleen de begintijd op en wat je hebt genomen. Maak de regel de volgende dag af.",
+  "n_th": [
+   "Datum",
+   "Begin en einde",
+   "Op z’n ergst",
+   "Ook (misselijk, licht, geluid, aura)",
+   "Genomen, en hoe laat",
+   "2 uur later",
+   "Anders die dag"
+  ],
+  "n_key": "Op z’n ergst: licht, je gaat gewoon door. Matig, je doet het rustiger aan. Heftig, je moet stoppen. Twee uur later: beter, hetzelfde of erger.",
+  "n_next": "Voor mijn volgende afspraak",
+  "l_h": "Aanvallenlogboek migraine",
+  "l_p": "Eén rij per aanval, dezelfde dag of de dag erna ingevuld. Precieze tijden en gewone feiten zijn meer waard dan grote woorden.",
+  "l_th": [
+   "Datum",
+   "Begin, einde",
+   "Tijd die het me kostte",
+   "Wat ik moest afbreken of missen (werk, autorijden, zorg)",
+   "Klachten",
+   "Medicijn, resultaat",
+   "Gezien door"
+  ],
+  "l_cell": [
+   "gelegen van ____ tot ____",
+   "werkuren gemist ____",
+   "ingevuld op _________"
+  ],
+  "l_sym": [
+   "misselijk, overgeven",
+   "licht, geluid",
+   "aura"
+  ],
+  "y_h": "Het jaar op één pagina",
+  "y_p": "Neem hier aan het eind van elke maand de totalen over. Laat een maand liever leeg dan dat je gokt.",
+  "y_th": [
+   "Maand",
+   "Migraineaanvallen",
+   "Aanvallen waarbij ik moest gaan liggen",
+   "Uren kwijt",
+   "Werkdagen gemist of ingekort",
+   "Medicijndagen"
+  ],
+  "months": [
+   "januari",
+   "februari",
+   "maart",
+   "april",
+   "mei",
+   "juni",
+   "juli",
+   "augustus",
+   "september",
+   "oktober",
+   "november",
+   "december"
+  ],
+  "y_own": "In mijn eigen woorden: wat een heftige aanval met mijn dag doet",
+  "y_doc": "Doktersbezoeken en behandelingen dit jaar (datum, plaats, wat er veranderde)",
+  "t_h": "Triggercheck",
+  "t_p": "Kies twee of drie verdachten, niet allemaal tegelijk. Tel minstens twee maanden, op goede én op slechte dagen.",
+  "t_th": [
+   "Verdachte",
+   "Dagen mét",
+   "… daarna migraine",
+   "Dagen zonder",
+   "… daarna migraine",
+   "Mijn oordeel"
+  ],
+  "t_rows": [
+   "Korte nacht, minder dan 6 uur",
+   "Uitgeslapen, meer dan 9 uur",
+   "Maaltijd overgeslagen of te laat",
+   "Stressvolle dag",
+   "Eerste vrije dag na stress",
+   "Dalende luchtdruk of onweer",
+   "Warme dag",
+   "Fel licht of schittering",
+   "Sterke geur",
+   "Minder water dan anders",
+   "Meer cafeïne dan anders",
+   "Minder cafeïne dan anders",
+   "Alcohol",
+   "Menstruatie, dag -2 tot +3",
+   "Zwaar gesport",
+   "Reis of tijdsverschil",
+   "Eten dat ik verdenk:",
+   "Iets anders:"
+  ],
+  "t_read": "Zo lees je het",
+  "t_r1": "Deel elk paar getallen op elkaar. Eindigden 4 van de 10 dagen mét in migraine (40 procent), maar slechts 5 van de 50 dagen zonder (10 procent), dan is het een nadere blik waard. Zijn beide getallen ongeveer gelijk, dan is de verdachte waarschijnlijk onschuldig, hoe schuldig hij ook voelt.",
+  "t_r2": "“Daarna” betekent dezelfde dag of de dag erna. Trek, gapen en een stijve nek kunnen de aanval zijn die al begint, en niet de oorzaak ervan.",
+  "p_h": "Mijn migraineplan",
+  "p_p": "Vul dit in op een goede dag, het deel over medicijnen samen met je arts of apotheker. Leg het waar je het met één oog open kunt vinden.",
+  "p_on": "Ingevuld op",
+  "p_box": [
+   "1. Mijn eerste signalen",
+   "2. Wat ik als eerste doe",
+   "3. Medicijnen, afgesproken met mijn arts",
+   "4. Wat het draaglijk maakt",
+   "5. Wie neemt het over",
+   "6. Mijn huisarts bellen als"
+  ],
+  "p_th": [
+   "Naam",
+   "Innemen als",
+   "Als het niet helpt",
+   "Max. dagen per maand"
+  ],
+  "p_bear": [
+   "donkere kamer",
+   "coldpack",
+   "water",
+   "oogmasker",
+   "stilte",
+   "iets kleins eten"
+  ],
+  "p_who": [
+   "Kinderen of huisdieren",
+   "Werk",
+   "Iemand die bij me komt kijken"
+  ],
+  "p_call": [
+   "het langer dan 72 uur duurt",
+   "ik geen drinken binnenhoud",
+   "de aanvallen vaker komen of veranderen"
+  ],
+  "p_phone": "Telefoon",
+  "p_911": "112 of de spoedeisende hulp",
+  "p_911p": "Plotselinge, explosieve hoofdpijn, of de ergste van mijn leven. Krachtsverlies, een doof gevoel, verwardheid, of moeite met praten of zien die nieuw is. Koorts met een stijve nek, of heftige hoofdpijn met koorts. Na een klap op het hoofd. Een epileptische aanval of flauwvallen.",
+  "v_h": "Voor mijn arts",
+  "v_p": "Eén pagina over mijn afgelopen drie maanden. Neem hem mee en geef hem aan het begin van de afspraak.",
+  "v_on": "Afspraak op",
+  "v_3": "Mijn afgelopen drie maanden",
+  "v_m": "Maand {n}",
+  "v_rows": [
+   "Migrainedagen",
+   "Andere hoofdpijndagen",
+   "Dagen met pijnstillers",
+   "Dagen gemist of ingekort"
+  ],
+  "v_typ": "Een typische aanval",
+  "v_typ_l": [
+   "Waar het pijn doet",
+   "Hoe lang het duurt",
+   "Wat erbij komt",
+   "Wat ik dan niet kan"
+  ],
+  "v_sus": "Wat volgens mij een aanval uitlokt",
+  "v_take": "Wat ik gebruik of heb geprobeerd",
+  "v_th": [
+   "Medicijn of behandeling",
+   "Hoe vaak",
+   "Hielp het?",
+   "Bijwerkingen"
+  ],
+  "v_q": "Vragen om te stellen",
+  "v_qs": [
+   "Passen mijn aanvallen bij migraine, of speelt er ook iets anders?",
+   "Op hoeveel dagen per maand kan ik veilig medicijnen nemen?",
+   "Is het tijd voor een preventieve behandeling?",
+   "Wat neem ik als eerste, en wat als dat niet werkt?",
+   "Bij welke bijwerkingen moet ik bellen?"
+  ],
+  "v_own": "Mijn eigen vragen"
+ },
+ "nf": {
+  "title": "Pagina niet gevonden | MigraCue",
+  "h1": "Deze pagina is er niet",
+  "p": "Probeer een van de onderwerpen hierboven, of ga [naar de homepage](/)."
+ },
+ "feed": "Heldere artikelen over migraine, het weer, triggers en dagboeken.",
+ "cta": {
+  "slide": [
+   "Leg een aanval vast met één veeg",
+   "Schuif naar rechts en de migraine is opgeslagen. Het scherm wordt donker en stil, zodat je kunt rusten. De details kunnen tot morgen wachten.",
+   "Het startscherm van MigraCue met een schuif: links voor een goede dag, rechts voor migraine"
+  ],
+  "pressure": [
+   "Zie de luchtdruk voor de komende uren",
+   "MigraCue laat zien wanneer de luchtdruk bij jou daalt en wanneer hij weer tot rust komt, naast je eigen migrainedagen.",
+   "De luchtdruk in MigraCue: een curve die daalt van 1009 naar 1003 hPa rond 18.00 uur"
+  ],
+  "triggers": [
+   "Laat je eigen dagen de verdachten aanwijzen",
+   "MigraCue telt welke triggers het vaakst in je dagboek staan, en kijkt ook naar tijdstip, weekdag en luchtdruk.",
+   "Het scherm Inzichten in MigraCue met stress, slecht slapen en het weer als meest genoteerde triggers"
+  ],
+  "doctor": [
+   "Eén pagina die je arts leest",
+   "Migrainedagen, medicijnen, wat hielp en je eigen vragen, klaar om te printen of te versturen.",
+   "De migrainesamenvatting van één pagina uit MigraCue met een kalender per dag"
+  ],
+  "voice": [
+   "Te veel pijn om te typen? Zeg het",
+   "Vertel in één zin wat er is gebeurd. MigraCue vult tijd, plek, klachten en medicijn in. Jij kijkt het na en slaat het op.",
+   "MigraCue laat zien wat er is gehoord: migraine, begonnen om 8 uur, heftig, linkerslaap"
+  ],
+  "rest": [
+   "Opslaan, en dan je telefoon weg",
+   "Eén veeg slaat de aanval op en maakt het scherm donker en stil. Je migraineplan staat klaar als je het nodig hebt.",
+   "Het donkere rustscherm in MigraCue: Opgeslagen. Rust maar even uit."
+  ],
+  "import": [
+   "Neem je oude dagboek mee",
+   "MigraCue leest de csv-export van Migraine Buddy en andere dagboekbestanden, en laat zien wat er is gevonden voordat er iets wordt toegevoegd.",
+   "Het importscherm in MigraCue: 472 migraines gevonden"
+  ],
+  "where": [
+   "Tik op de plek die pijn doet",
+   "Eén korte vraag tegelijk, en je kunt altijd stoppen. De aanval is al opgeslagen.",
+   "Het hoofd in MigraCue met een rode plek op de linkerslaap"
+  ],
+  "sleep": [
+   "Zie je nachten naast je migrainedagen",
+   "Als jij dat goedvindt, leest MigraCue je slaap uit Apple Gezondheid en laat het zien wat je dagboek over korte nachten te zeggen heeft.",
+   "Een notitie in MigraCue: korte slaap hangt samen met hoe heftig het is"
+  ],
+  "medicine": [
+   "Hielp het? Eén tik is genoeg",
+   "Na een medicijn vraagt MigraCue: beter, hetzelfde of erger. Na een tijdje zie je welk middel werkt, en hoe vaak.",
+   "MigraCue vraagt hoe een medicijn werkte: beter, hetzelfde of erger"
+  ]
+ }
+}

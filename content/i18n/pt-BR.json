@@ -1,0 +1,548 @@
+{
+ "paths": {
+  "weather": "clima",
+  "triggers": "gatilhos",
+  "diary": "diario",
+  "symptoms": "sintomas",
+  "relief": "alivio",
+  "printables": "para-imprimir",
+  "about": "sobre"
+ },
+ "app_name": "Diário de Enxaqueca - MigraCue",
+ "tagline": "Diário de Enxaqueca",
+ "price": "Grátis por 5 dias, depois {month} por mês ou {year} por ano.",
+ "bar": "5 dias grátis, depois assinatura",
+ "view": "Ver",
+ "close": "Fechar",
+ "skip": "Ir para o texto",
+ "guides": "Guias",
+ "printables": "Para imprimir",
+ "dim": "Diminuir a luz",
+ "lights_on": "Acender a luz",
+ "get_app": "Baixar o app",
+ "get_long": "Baixar o MigraCue para iPhone",
+ "ios": "iOS 18 ou mais recente.",
+ "foot_app": "{app} é um diário para iPhone feito para os dias ruins.",
+ "foot_med": "O MigraCue serve para bem-estar e informação. Não é um dispositivo médico e não diagnostica, trata, cura nem previne nenhuma doença.",
+ "foot_print": "Grátis para imprimir",
+ "foot_about": "Quem somos e como escrevemos",
+ "foot_privacy": "Política de privacidade (em inglês)",
+ "foot_terms": "Termos de uso (em inglês)",
+ "foot_contact": "Contato",
+ "language": "Idioma",
+ "hubs": {
+  "weather": {
+   "name": "Clima",
+   "title": "Clima e enxaqueca",
+   "h1": "Clima e enxaqueca",
+   "desc": "Pressão atmosférica, temporal, calor e altitude: o que os estudos realmente encontraram sobre clima e enxaqueca, e como conferir isso nos seus próprios dias.",
+   "intro": "Metade da internet jura que é o tempo, a outra metade diz que é lenda. Os estudos ficam no meio do caminho. Estes guias mostram o que se sabe, o que ainda não se sabe e como descobrir se a sua cabeça reage ao clima."
+  },
+  "triggers": {
+   "name": "Gatilhos",
+   "title": "Gatilhos da enxaqueca",
+   "h1": "Gatilhos da enxaqueca",
+   "desc": "Comida, sono, estresse, hormônios, luz e mais: quais gatilhos da enxaqueca têm evidência de verdade e como testar os seus sem abrir mão de tudo.",
+   "intro": "Quem segue à risca uma lista de gatilhos acaba proibido de viver. Comece por aqui para achar os dois ou três que contam no seu caso e inocentar o resto."
+  },
+  "diary": {
+   "name": "Diário",
+   "title": "Diário de enxaqueca",
+   "h1": "Como manter um diário de enxaqueca",
+   "desc": "Como fazer um diário de enxaqueca que o médico consiga usar: o que anotar, um PDF grátis para imprimir, um modelo preenchido e dicas para escolher um app.",
+   "intro": "Um diário só ajuda se você conseguir mantê-lo também nos dias ruins. Estes guias ficam com o que vale a pena escrever, no papel ou no celular."
+  },
+  "symptoms": {
+   "name": "Sintomas",
+   "title": "Sintomas da enxaqueca",
+   "h1": "Sintomas e fases da enxaqueca",
+   "desc": "O que acontece antes, durante e depois de uma crise de enxaqueca, quanto ela dura, como difere de outras dores de cabeça e quando ir ao pronto-socorro.",
+   "intro": "A crise começa antes da dor e termina depois dela. Conhecer essa ordem ajuda você a agir cedo e a reconhecer os poucos sinais que não são de enxaqueca."
+  },
+  "relief": {
+   "name": "Alívio",
+   "title": "Alívio da enxaqueca",
+   "h1": "Como atravessar a crise e conseguir ajuda",
+   "desc": "O que fazer durante a enxaqueca, como avaliar se o remédio funciona, como se preparar para a consulta e como falar sobre a enxaqueca no trabalho.",
+   "intro": "O que fazer nos primeiros dez minutos, como saber se um remédio funciona e como ter o médico, a chefia ou o RH do seu lado."
+  }
+ },
+ "home": {
+  "title": "{app}: app para iPhone",
+  "desc": "Diário de enxaqueca para iPhone: registre a crise com um deslize ou por voz, veja quando a pressão cai, ache seus gatilhos e leve uma página ao médico.",
+  "ld": "Diário de enxaqueca para iPhone: registro com um deslize ou por voz, pressão atmosférica das próximas horas, gatilhos tirados do seu próprio diário, uma página para o médico.",
+  "h1": "Fique [um passo à frente] da enxaqueca.",
+  "lead": "{app} é o diário para iPhone que dá para usar num dia ruim. Um deslize salva a crise. Os detalhes esperam até a cabeça sossegar.",
+  "qr": "Está no computador? Aponte a câmera do iPhone para cá.",
+  "qr_alt": "Código QR do MigraCue na App Store",
+  "art_alt": "Uma mulher ruiva e a nuvenzinha Nimbus sentadas em almofadas, de olhos fechados, tranquilas",
+  "try_h": "Como está sua cabeça hoje?",
+  "try_p": "É assim que se registra no MigraCue. Teste aqui: esquerda para um dia bom, direita para uma enxaqueca.",
+  "clear": "Bem",
+  "migraine": "Enxaqueca",
+  "try_aria": "Deslize para a esquerda se o dia está bom, para a direita se está com enxaqueca",
+  "demo": "É só uma demonstração. Esta página não salva nada.",
+  "severe": "Intensa",
+  "moderate": "Moderada",
+  "mild": "Leve",
+  "clearday": "Dia sem enxaqueca",
+  "letgo": "Solte para salvar",
+  "saved": "Salvo. Agora descanse.",
+  "whole": "O registro é só isso.",
+  "back": "Acender a luz de novo",
+  "clear1": "Um dia sem enxaqueca. Ele também conta.",
+  "clear2": "Os dias bons mostram como é o seu normal.",
+  "made": "Feito para a hora em que a cabeça dói",
+  "t1": [
+   "De olho no tempo",
+   "A pressão atmosférica das próximas horas, aí onde você está. Veja quando ela cai e quando se acalma.",
+   "O MigraCue mostra a queda da pressão atmosférica nas próximas horas"
+  ],
+  "t2": [
+   "Depois, é só deitar",
+   "Um deslize e a crise está salva. A tela fica escura e parada, com aquilo que ajuda você escrito nela.",
+   "A tela escura de descanso do MigraCue: Salvo. Agora descanse"
+  ],
+  "t3": [
+   "Dói demais para digitar? É só falar",
+   "Uma frase basta. Você confere o que o app entendeu e salva.",
+   "O MigraCue mostra o que entendeu de uma única frase falada"
+  ],
+  "t4": [
+   "Seus gatilhos, enfim às claras",
+   "Contados a partir dos seus dias, e não de uma lista da internet.",
+   "A tela Análises do MigraCue com os principais gatilhos"
+  ],
+  "t5": [
+   "Seu médico por dentro do assunto",
+   "Dias de enxaqueca, remédios, o que ajudou e suas perguntas em uma página.",
+   "O resumo da enxaqueca em uma página para o médico"
+  ],
+  "t6": [
+   "Sem anúncios. Sem login. Sem complicação.",
+   "Seu diário fica no seu iPhone. A voz vira texto no próprio aparelho e a gravação nunca é guardada. Nos dias grátis ou com assinatura, você pode exportar ou apagar tudo em Ajustes."
+  ],
+  "guides_h": "Guias que respeitam uma cabeça dolorida",
+  "guides_p": "A resposta vem primeiro, as fontes ficam no fim e dá para escurecer a página. {n} guias, escritos para o Brasil.",
+  "print_h": "Prefere papel? Imprima estes",
+  "faq_h": "Antes de instalar",
+  "faq": [
+   [
+    "Quanto custa o MigraCue?",
+    "Você usa tudo de graça por 5 dias, sem informar dados de pagamento. Depois disso, o MigraCue exige uma assinatura: {month} por mês ou {year} por ano no Brasil. Ela se renova até você cancelar na sua conta da App Store, pelo menos 24 horas antes do fim do período."
+   ],
+   [
+    "Ele prevê minha próxima enxaqueca?",
+    "Não, e desconfie de quem diz que consegue. O MigraCue mostra a pressão atmosférica das próximas horas e o que o seu próprio diário tem em comum com as crises passadas. Há também uma avaliação do dia feita por IA, opcional. Ela fica desligada até você ativar e é uma estimativa, não uma previsão médica."
+   ],
+   [
+    "Onde fica guardado o meu diário?",
+    "No seu iPhone. Não existe conta nem login, e nós não temos cópia do seu diário. O app conta o uso de forma anônima, nunca os detalhes dos seus registros, e você pode desligar isso."
+   ],
+   [
+    "Posso trazer meu diário antigo?",
+    "Sim, se o outro app exportar um arquivo CSV. O MigraCue lê a exportação do Migraine Buddy e outros arquivos de diário com linha de cabeçalho, e mostra o que encontrou antes de adicionar qualquer coisa."
+   ],
+   [
+    "Tem versão para Android ou Apple Watch?",
+    "Não. O MigraCue funciona no iPhone com iOS 18 ou mais recente. Se você precisa de outra coisa, nossa [lista para escolher um aplicativo](/diary/choose-a-migraine-tracker-app/) e as [folhas grátis para imprimir](/printables/) servem sem ele."
+   ]
+  ]
+ },
+ "art": {
+  "here": "Você está aqui",
+  "updated": "Atualizado em {date}",
+  "min": "{n} min de leitura",
+  "sources_n": "{n} fontes",
+  "toc": "Nesta página",
+  "questions": "Perguntas frequentes",
+  "short": "Resposta rápida",
+  "sources": "Fontes",
+  "source": "Fonte {n}",
+  "end": "Este guia traz informação geral, não é orientação médica e não tem como dizer o que você tem. Converse com um médico ou farmacêutico sobre o seu caso. Se surgir uma dor de cabeça súbita e intensa, ou fraqueza, confusão ou dificuldade para falar que você não tinha, ligue para o 192 (SAMU).",
+  "how": "Como escrevemos e conferimos nossos guias",
+  "next": "Leia em seguida",
+  "all": "Todos os guias: {topic}",
+  "print_t": "{name}, grátis para imprimir",
+  "print_1": "A4, uma página, sem cadastro.",
+  "print_n": "A4, {n} páginas, sem cadastro.",
+  "open_pdf": "Abrir o PDF",
+  "hub_title": "{topic}: {n} guias claros | MigraCue",
+  "preview": "Prévia da folha para imprimir: {name}"
+ },
+ "prints": {
+  "title": "Diário de enxaqueca e gatilhos: PDFs grátis para imprimir",
+  "desc": "Cinco folhas grátis em A4 para imprimir: diário mensal, registro de crises, teste de gatilhos, plano de ação e uma página para o médico. Sem cadastro.",
+  "h1": "Folhas grátis para imprimir",
+  "lead": "Cinco modelos em tamanho A4. Sem cadastro, sem e-mail. Imprima quantos quiser e passe adiante para quem precisar.",
+  "which": "De qual eu preciso?",
+  "which_p": "Se você nunca anotou nada, comece pelo [diário de cefaleia](/diary/migraine-diary-printable/). O registro de crises é para um especialista, o plano de saúde ou o trabalho, porque mostra o que cada crise impediu você de fazer. O [teste de gatilhos](/triggers/find-your-migraine-triggers/) vem depois, quando já houver um ou dois meses no papel. Preencha o [plano de ação](/relief/migraine-action-plan/) num dia bom e a [página para o médico](/relief/migraine-doctor-appointment/) na véspera da consulta.",
+  "items": {
+   "migraine-diary": [
+    "Diário de enxaqueca",
+    "Uma grade do mês e uma folha para anotar as crises."
+   ],
+   "migraine-log": [
+    "Registro de crises",
+    "O que cada crise impediu você de fazer, para um especialista ou o trabalho."
+   ],
+   "migraine-triggers": [
+    "Teste de gatilhos",
+    "Conte acertos e erros dos seus suspeitos."
+   ],
+   "migraine-action-plan": [
+    "Plano de ação",
+    "Escrito num dia bom, para usar no ruim."
+   ],
+   "doctor-visit": [
+    "Página para a consulta",
+    "Três meses em uma página, com perguntas."
+   ]
+  }
+ },
+ "about": {
+  "title": "Sobre o MigraCue e como escrevemos nossos guias",
+  "desc": "Quem faz o MigraCue, como os guias de enxaqueca deste site são escritos e conferidos, o que eles não conseguem fazer e como avisar sobre um erro.",
+  "crumb": "Sobre",
+  "h1": "Sobre o MigraCue",
+  "p1": "{app} é um diário independente para iPhone. A ideia é simples: no dia em que a cabeça dói, o diário deve tomar um segundo, e o resto pode esperar.",
+  "h_how": "Como os guias são escritos",
+  "how_p": "Fazemos aplicativos, não somos médicos, e nenhum médico revisou estas páginas. Por isso ficamos com o que outros já verificaram:",
+  "how_li": [
+   "Afirmações sobre saúde e clima levam um pequeno número que aponta para a fonte no fim da página: órgãos de saúde, sociedades médicas e estudos publicados. A maioria das fontes está em inglês.",
+   "Se os estudos discordam, nós dizemos. Se um estudo foi pequeno, dizemos também.",
+   "Os guias são redigidos e traduzidos com ajuda de IA. Antes de uma página ir ao ar, suas afirmações são comparadas com o texto das fontes citadas.",
+   "Esta versão foi adaptada dos nossos guias em inglês. Nenhum falante nativo com formação médica a revisou ainda. Se alguma frase soar errada, por favor, avise.",
+   "Não escrevemos histórias de usuários, avaliações nem citações que ninguém disse. Exemplos são chamados de exemplos."
+  ],
+  "h_cant": "O que eles não conseguem fazer",
+  "cant_p": "Uma página da internet não pode examinar você. Os guias ajudam a se preparar para a consulta, mas não a substituem. Se surgir uma dor de cabeça súbita e intensa, ou fraqueza, confusão ou dificuldade para falar que você não tinha, ligue para o 192 (SAMU).",
+  "h_own": "O que nós ganhamos com isso",
+  "own_p": "Ganhamos dinheiro quando alguém assina o MigraCue. Todos os guias são feitos para funcionar sem o app, e há [folhas grátis para imprimir](/printables/) para quem gosta mais de papel.",
+  "h_data": "O que este site sabe sobre você",
+  "data_p": "Nada que nós coletemos. Aqui não há cookies, anúncios nem ferramentas de análise. A sua escolha de diminuir a luz fica guardada no seu próprio navegador. O site está hospedado no GitHub, que vê os dados técnicos que todo servidor vê, como o seu endereço IP.",
+  "h_err": "Achou um erro?",
+  "err_p": "Escreva para {mail}. Por favor, deixe de fora detalhes de saúde que não queira compartilhar."
+ },
+ "fig": {
+  "days": [
+   "Dom",
+   "Seg",
+   "Ter",
+   "Qua",
+   "Qui",
+   "Sex",
+   "Sáb"
+  ],
+  "week_starts": "Sun",
+  "migraine": "enxaqueca",
+  "headache": "dor de cabeça",
+  "clear": "dia bom",
+  "medicine": "remédio",
+  "h5": "5 h de sono",
+  "ache": "dor",
+  "foggy": "lentidão",
+  "one_attack": "uma crise",
+  "month_alt": "Calendário do mês de exemplo com 6 dias de enxaqueca, 3 outros dias de dor de cabeça e 7 dias com remédio",
+  "month_cap": "O mês inventado em forma de calendário. Quatro das cinco crises começaram depois de uma noite de 5 a 5½ horas.",
+  "count_alt": "Uma semana de exemplo: 4 dias de dor de cabeça, 2 dias de enxaqueca, 3 dias com remédio",
+  "count_cap": "A mesma semana, contada de quatro jeitos. O comprimidinho marca um dia com remédio. Na sexta não houve dor de cabeça, mas também não foi um dia bom.",
+  "noon": "meio-dia",
+  "midnight": "meia-noite",
+  "down": "queda de",
+  "pres_alt": "Curva de exemplo: a pressão cai cerca de 9 hPa entre o meio-dia e a meia-noite",
+  "pres_cap": "Um dia inventado, com a passagem de uma área de baixa pressão. O valor em si é comum. O que chama a atenção é a queda entre o meio-dia e a meia-noite.",
+  "std": "padrão ao nível do mar",
+  "small": "um estudo pequeno",
+  "gauge_alt": "Escala de pressão em hPa: padrão ao nível do mar 1013, maioria das crises de um estudo pequeno entre 1003 e 1007",
+  "gauge_cap": "A pressão do dia a dia, ao nível do mar, em uma só escala. A faixa laranja é onde 34 pacientes de um pequeno estudo japonês anotaram a maioria das crises. Não é uma zona de perigo comprovada.",
+  "late": "Almoço atrasado, {n} dias",
+  "ontime": "Almoço na hora, {n} dias",
+  "followed": "veio uma crise",
+  "nothing": "não aconteceu nada",
+  "two_alt": "Almoço atrasado: 5 crises em 14 dias, 36%. Almoço na hora: 6 crises em 42 dias, 14%",
+  "two_cap": "As oito semanas de Dani. Mais crises vieram depois de almoços na hora, mas o que conta é a proporção, e ela é bem maior depois de um almoço atrasado.",
+  "phases": [
+   [
+    "Pródromo",
+    "de horas a alguns dias antes",
+    "bocejos, desejos, pescoço rígido, cansaço"
+   ],
+   [
+    "Aura",
+    "5 a 60 minutos",
+    "zigue-zagues, pontos cegos, formigamento"
+   ],
+   [
+    "Dor de cabeça",
+    "4 a 72 horas, sem tratamento",
+    "dor latejante, enjoo, luz e som incomodam"
+   ],
+   [
+    "Ressaca",
+    "até 48 horas",
+    "cansaço, mente lenta, dor residual"
+   ]
+  ],
+  "ph_alt": "As quatro fases de uma crise de enxaqueca com a duração habitual",
+  "ph_cap": "Fora de escala. A maioria das pessoas não tem aura, e as fases podem se sobrepor, se repetir ou faltar.",
+  "aura": [
+   "início",
+   "10 minutos",
+   "20 minutos",
+   "sumiu"
+  ],
+  "aura_alt": "Uma aura visual que começa como um pontinho, cresce em um arco em zigue-zague e desaparece",
+  "aura_cap": "Um exemplo de como a aura visual pode crescer. Ela se forma ao longo de minutos e depois some. O AVC costuma vir todo de uma vez.",
+  "med": [
+   "Triptano",
+   "Analgésico simples",
+   "Combinação",
+   "Qualquer remédio"
+  ],
+  "n_days": "{n} dias",
+  "med_line": "A linha preta: daqui em diante conta como uso excessivo.",
+  "med_alt": "Triptano 6 dias, analgésico simples 8 dias, combinação 3 dias, ao todo 15 dias com remédio",
+  "med_cap": "O mês inventado do texto. Cada remédio fica abaixo da própria linha. A soma dos dias com qualquer remédio, não."
+ },
+ "pdf": {
+  "foot1": "Grátis, de {app}, {url}",
+  "foot2": "Para suas anotações. Não é orientação médica.",
+  "name": "Nome",
+  "month": "Mês e ano",
+  "letters": "B D E",
+  "d_h": "Diário de enxaqueca",
+  "d_p": "Toda noite, circule uma letra: B dia bom (sem dor nem sintomas), D dor de cabeça, E enxaqueca. Pinte a bolinha se tomou algo para a dor.",
+  "med": "rem.",
+  "d_sum": [
+   "D + E, dias de dor de cabeça",
+   "E, dias de enxaqueca",
+   "Dias com remédio",
+   "B, dias bons"
+  ],
+  "n_h": "Anotações das crises",
+  "n_p": "Uma linha para cada crise. Durante a dor, escreva só a hora de início e o que tomou. Complete a linha no dia seguinte.",
+  "n_th": [
+   "Data",
+   "Início e fim",
+   "Pico da dor",
+   "Também (enjoo, luz, som, aura)",
+   "O que tomou e quando",
+   "2 horas depois",
+   "Diferente nesse dia"
+  ],
+  "n_key": "Pico da dor: leve, você segue o dia. Moderada, você diminui o ritmo. Intensa, você precisa parar. Duas horas depois: melhor, igual ou pior.",
+  "n_next": "Para a minha próxima consulta",
+  "l_h": "Registro de crises de enxaqueca",
+  "l_p": "Uma linha por crise, escrita no mesmo dia ou no seguinte. Horários exatos e fatos simples valem mais do que palavras fortes.",
+  "l_th": [
+   "Data",
+   "Início, fim",
+   "Tempo que perdi",
+   "O que precisei parar ou deixar de fazer (trabalho, dirigir, cuidar de alguém)",
+   "Sintomas",
+   "Remédio, resultado",
+   "Quem viu"
+  ],
+  "l_cell": [
+   "de cama das ____ às ____",
+   "horas de trabalho perdidas ____",
+   "escrito em _________"
+  ],
+  "l_sym": [
+   "enjoo, vômito",
+   "luz, som",
+   "aura"
+  ],
+  "y_h": "O ano em uma página",
+  "y_p": "Copie os totais para cá no fim de cada mês. Melhor deixar um mês em branco do que chutar.",
+  "y_th": [
+   "Mês",
+   "Crises de enxaqueca",
+   "Crises em que precisei me deitar",
+   "Horas perdidas",
+   "Dias de trabalho perdidos ou encurtados",
+   "Dias com remédio"
+  ],
+  "months": [
+   "Janeiro",
+   "Fevereiro",
+   "Março",
+   "Abril",
+   "Maio",
+   "Junho",
+   "Julho",
+   "Agosto",
+   "Setembro",
+   "Outubro",
+   "Novembro",
+   "Dezembro"
+  ],
+  "y_own": "Nas minhas palavras: o que uma crise intensa típica faz com o meu dia",
+  "y_doc": "Consultas e tratamentos deste ano (data, local, o que mudou)",
+  "t_h": "Teste de gatilhos",
+  "t_p": "Escolha dois ou três suspeitos, não todos. Conte por pelo menos dois meses, tanto nos dias bons quanto nos ruins.",
+  "t_th": [
+   "Suspeito",
+   "Dias com ele",
+   "… seguidos de enxaqueca",
+   "Dias sem ele",
+   "… seguidos de enxaqueca",
+   "Minha conclusão"
+  ],
+  "t_rows": [
+   "Noite curta, menos de 6 horas",
+   "Dormi demais, mais de 9 horas",
+   "Refeição pulada ou atrasada",
+   "Dia de estresse",
+   "Primeiro dia de folga após o estresse",
+   "Queda de pressão ou temporal",
+   "Dia quente",
+   "Luz forte ou reflexo",
+   "Cheiro forte",
+   "Menos água que o normal",
+   "Mais cafeína que o normal",
+   "Menos cafeína que o normal",
+   "Bebida alcoólica",
+   "Menstruação, dia -2 a +3",
+   "Treino pesado",
+   "Viagem ou mudança de fuso",
+   "Um alimento de que suspeito:",
+   "Outra coisa:"
+  ],
+  "t_read": "Como ler",
+  "t_r1": "Faça a divisão em cada par. Se 4 de 10 dias com o suspeito terminaram em enxaqueca (40%), mas só 5 de 50 dias sem ele (10%), vale olhar mais de perto. Se os dois números são quase iguais, ele provavelmente é inocente, por mais culpado que pareça.",
+  "t_r2": "“Seguidos de” quer dizer no mesmo dia ou no dia seguinte. Desejo de comer algo, bocejos e pescoço rígido podem ser a crise já começando, e não a causa dela.",
+  "p_h": "Meu plano para a enxaqueca",
+  "p_p": "Preencha num dia bom, com seu médico ou farmacêutico na parte dos remédios. Deixe onde dê para achar com um olho só aberto.",
+  "p_on": "Preenchido em",
+  "p_box": [
+   "1. Meus primeiros sinais",
+   "2. A primeira coisa que faço",
+   "3. Remédio combinado com meu médico",
+   "4. O que torna suportável",
+   "5. Quem assume por mim",
+   "6. Ligar para meu médico se"
+  ],
+  "p_th": [
+   "Nome",
+   "Tomar quando",
+   "Se não ajudar",
+   "Máximo de dias por mês"
+  ],
+  "p_bear": [
+   "quarto escuro",
+   "compressa fria",
+   "água",
+   "máscara de dormir",
+   "silêncio",
+   "comer algo leve"
+  ],
+  "p_who": [
+   "Crianças ou bichos",
+   "Trabalho",
+   "Quem vem ver como estou"
+  ],
+  "p_call": [
+   "durar mais de 72 horas",
+   "eu não conseguir segurar líquidos",
+   "as crises aumentarem ou mudarem"
+  ],
+  "p_phone": "Telefone",
+  "p_911": "192 (SAMU) ou pronto-socorro",
+  "p_911p": "Dor de cabeça súbita e explosiva, ou a pior da minha vida. Fraqueza, dormência, confusão, dificuldade para falar ou enxergar que eu não tinha. Febre com pescoço rígido, ou dor de cabeça intensa com febre. Depois de uma pancada na cabeça. Convulsão ou desmaio.",
+  "v_h": "Para meu médico",
+  "v_p": "Uma página sobre meus últimos três meses. Leve com você e entregue logo no começo.",
+  "v_on": "Consulta em",
+  "v_3": "Meus últimos três meses",
+  "v_m": "Mês {n}",
+  "v_rows": [
+   "Dias de enxaqueca",
+   "Outros dias de dor de cabeça",
+   "Dias com remédio para dor",
+   "Dias que perdi ou encurtei"
+  ],
+  "v_typ": "Uma crise típica",
+  "v_typ_l": [
+   "Onde dói",
+   "Quanto dura",
+   "O que vem junto",
+   "O que não consigo fazer"
+  ],
+  "v_sus": "O que eu acho que desencadeia",
+  "v_take": "O que tomo ou já tentei",
+  "v_th": [
+   "Remédio ou tratamento",
+   "Com que frequência",
+   "Ajudou?",
+   "Efeitos colaterais"
+  ],
+  "v_q": "Perguntas para fazer",
+  "v_qs": [
+   "Minhas crises combinam com enxaqueca ou também com outra coisa?",
+   "Quantos dias com remédio por mês são seguros para mim?",
+   "Está na hora de um tratamento preventivo?",
+   "O que tomo primeiro, e se não funcionar?",
+   "Com quais efeitos colaterais devo ligar para você?"
+  ],
+  "v_own": "Minhas próprias perguntas"
+ },
+ "nf": {
+  "title": "Página não encontrada | MigraCue",
+  "h1": "Esta página não está aqui",
+  "p": "Tente um dos temas acima ou volte para o [início](/)."
+ },
+ "feed": "Guias claros sobre enxaqueca, clima, gatilhos e diário.",
+ "cta": {
+  "slide": [
+   "Salve a crise com um deslize",
+   "Deslize para a direita e a enxaqueca está salva. A tela fica escura e parada para você descansar. Os detalhes podem esperar até amanhã.",
+   "A tela inicial do MigraCue com o controle deslizante: esquerda para um dia bom, direita para uma enxaqueca"
+  ],
+  "pressure": [
+   "Veja a pressão das próximas horas",
+   "O MigraCue mostra quando a pressão cai e quando se acalma aí onde você está, ao lado dos seus dias de enxaqueca.",
+   "A tela de pressão do MigraCue: uma curva que cai de 1009 para 1003 hPa até as 18h"
+  ],
+  "triggers": [
+   "Deixe os seus dias apontarem os suspeitos",
+   "O MigraCue conta os gatilhos que mais aparecem no seu diário, também por horário, dia da semana e pressão atmosférica.",
+   "A tela Análises do MigraCue com estresse, sono ruim e clima como principais gatilhos"
+  ],
+  "doctor": [
+   "Uma página que seu médico vai ler",
+   "Dias de enxaqueca, remédios, o que ajudou e as suas perguntas, pronta para imprimir ou enviar.",
+   "O resumo da enxaqueca do MigraCue em uma página, com calendário dia a dia"
+  ],
+  "voice": [
+   "Dói demais para digitar? É só falar",
+   "Conte em uma frase o que aconteceu. O MigraCue preenche a hora, o local, os sintomas e o remédio. Você confere e salva.",
+   "O MigraCue mostra o que entendeu: enxaqueca, início às 8h, intensa, têmpora esquerda"
+  ],
+  "rest": [
+   "Salve e largue o celular",
+   "Um deslize salva a crise e deixa a tela escura e parada. Seu plano de alívio está ali mesmo, se você precisar.",
+   "A tela escura de descanso do MigraCue: Salvo. Agora descanse"
+  ],
+  "import": [
+   "Traga o seu diário antigo",
+   "O MigraCue lê a exportação em CSV do Migraine Buddy e outros arquivos de diário, e mostra o que encontrou antes de adicionar qualquer coisa.",
+   "A tela de importação do MigraCue: 472 enxaquecas encontradas"
+  ],
+  "where": [
+   "Toque onde dói",
+   "Uma pergunta curta por vez, e você pode parar quando quiser. A crise já está salva.",
+   "A cabeça no MigraCue com um ponto vermelho na têmpora esquerda"
+  ],
+  "sleep": [
+   "Suas noites ao lado dos dias de enxaqueca",
+   "Se você permitir, o MigraCue lê o sono do app Saúde da Apple e mostra o que o seu diário tem a dizer sobre as noites curtas.",
+   "Um aviso no MigraCue: sono curto tem relação com a intensidade"
+  ],
+  "medicine": [
+   "Ajudou? Responda com um toque",
+   "Depois de um remédio, o MigraCue pergunta: melhor, igual ou pior. Com o tempo você vê qual funciona, e com que frequência.",
+   "O MigraCue pergunta como o remédio funcionou: melhor, igual ou pior"
+  ]
+ }
+}

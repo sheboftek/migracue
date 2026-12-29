@@ -1,0 +1,548 @@
+{
+ "paths": {
+  "weather": "vejr",
+  "triggers": "triggere",
+  "diary": "dagbog",
+  "symptoms": "symptomer",
+  "relief": "lindring",
+  "printables": "print",
+  "about": "om"
+ },
+ "app_name": "MigraCue",
+ "tagline": "Migræne- og hovedpinedagbog",
+ "price": "Gratis i 5 dage, derefter {month} om måneden eller {year} om året.",
+ "bar": "5 dage gratis, derefter abonnement",
+ "view": "Vis",
+ "close": "Luk",
+ "skip": "Gå til teksten",
+ "guides": "Guider",
+ "printables": "Til print",
+ "dim": "Dæmp lyset",
+ "lights_on": "Tænd lyset",
+ "get_app": "Hent appen",
+ "get_long": "Hent MigraCue til iPhone",
+ "ios": "iOS 18 eller nyere.",
+ "foot_app": "{app} er en migrænedagbog til iPhone, lavet til de dårlige dage.",
+ "foot_med": "MigraCue er til velvære og information. Appen er ikke medicinsk udstyr og kan ikke diagnosticere, behandle, helbrede eller forebygge nogen sygdom.",
+ "foot_print": "Gratis til print",
+ "foot_about": "Om os, og hvordan vi skriver",
+ "foot_privacy": "Privatlivspolitik (på engelsk)",
+ "foot_terms": "Vilkår for brug (på engelsk)",
+ "foot_contact": "Kontakt",
+ "language": "Sprog",
+ "hubs": {
+  "weather": {
+   "name": "Vejr",
+   "title": "Migræne og vejret",
+   "h1": "Migræne og vejret",
+   "desc": "Lufttryk, tordenvejr, varme og højde: hvad undersøgelser faktisk har fundet om vejret og migræne, og hvordan du holder det op mod dine egne dage.",
+   "intro": "Halvdelen af internettet sværger til barometeret, den anden halvdel kalder det overtro. Forskningen ligger et sted midt imellem. Her kan du læse, hvad man ved, hvad man ikke ved, og hvordan du finder ud af, om dit hoved reagerer på vejret."
+  },
+  "triggers": {
+   "name": "Triggere",
+   "title": "Migrænetriggere",
+   "h1": "Migrænetriggere",
+   "desc": "Mad, søvn, stress, hormoner, lys og andet: hvilke migrænetriggere der er belæg for, og hvordan du tester dine egne uden at give afkald på det hele.",
+   "intro": "De fleste lister over triggere er så lange, at de næsten forbyder livet selv. Begynd her, hvis du vil finde de to eller tre, der betyder noget for dig, og lade resten gå fri."
+  },
+  "diary": {
+   "name": "Dagbog",
+   "title": "Hovedpinedagbog og migrænedagbog",
+   "h1": "Hovedpinedagbog, når du har migræne",
+   "desc": "Sådan fører du en hovedpinedagbog, som lægen kan bruge: hvad du skal skrive ned, et gratis skema til print, et udfyldt eksempel og hjælp til at vælge app.",
+   "intro": "En dagbog hjælper kun, hvis du også kan føre den på de dårlige dage. Her er den skåret ned til det, der er værd at notere, på papir eller på telefonen."
+  },
+  "symptoms": {
+   "name": "Symptomer",
+   "title": "Symptomer på migræne",
+   "h1": "Migrænens symptomer og faser",
+   "desc": "Hvad der sker før, under og efter et migræneanfald, hvor længe det varer, hvordan det adskiller sig fra anden hovedpine, og hvornår det er akut.",
+   "intro": "Et anfald begynder før smerten og slutter efter den. Når du kender rækkefølgen, kan du reagere tidligt og lettere opdage de få tegn, der ikke er migræne."
+  },
+  "relief": {
+   "name": "Lindring",
+   "title": "Migræne: lindring og behandling",
+   "h1": "Kom igennem anfaldet, og få hjælp",
+   "desc": "Hvad du kan gøre under et migræneanfald, hvordan du vurderer din medicin, hvordan du forbereder et lægebesøg, og hvad der kan hjælpe på arbejdet.",
+   "intro": "Hvad du gør i de første ti minutter, hvordan du ser, om medicinen virker, og hvordan du får læge, chef og kolleger med på holdet."
+  }
+ },
+ "home": {
+  "title": "{app}: migræne-app og hovedpinedagbog til iPhone",
+  "desc": "Migræne-app til iPhone: gem et anfald med ét stryg eller med stemmen, se, hvornår lufttrykket falder, find dine triggere, og tag én side med til lægen.",
+  "ld": "Migrænedagbog til iPhone: registrer med ét stryg eller med stemmen, lufttryk for de kommende timer, triggere fra din egen dagbog, én side til lægen.",
+  "h1": "Vær [et skridt foran] din migræne.",
+  "lead": "{app} er migrænedagbogen til iPhone, som du også kan bruge på en dårlig dag. Ét stryg gemmer anfaldet. Detaljerne kan vente, til der er ro i hovedet.",
+  "qr": "Sidder du ved en computer? Ret iPhonens kamera mod koden.",
+  "qr_alt": "QR-kode til MigraCue i App Store",
+  "art_alt": "En kvinde med rødt hår og den lille sky Nimbus sidder roligt på puder med lukkede øjne",
+  "try_h": "Hvordan har dit hoved det i dag?",
+  "try_p": "Sådan registrerer du i MigraCue. Prøv her: til venstre for en dag uden migræne, til højre for migræne.",
+  "clear": "Migrænefri",
+  "migraine": "Migræne",
+  "try_aria": "Træk til venstre for en dag uden migræne, til højre for migræne",
+  "demo": "Kun en demo. Siden her gemmer ingenting.",
+  "severe": "Svær",
+  "moderate": "Moderat",
+  "mild": "Mild",
+  "clearday": "Dag uden migræne",
+  "letgo": "Slip for at gemme",
+  "saved": "Gemt. Du kan hvile nu.",
+  "whole": "Mere skal der ikke til.",
+  "back": "Tænd lyset igen",
+  "clear1": "En dag uden migræne. De tæller også.",
+  "clear2": "De gode dage viser, hvad der er normalt for dig.",
+  "made": "Lavet til det øjeblik, hvor hovedet gør ondt",
+  "t1": [
+   "Hold øje med vejret",
+   "Lufttrykket for de kommende timer, lige der, hvor du er. Se, hvornår det falder, og hvornår det bliver stabilt.",
+   "MigraCue viser, hvordan lufttrykket falder i de kommende timer"
+  ],
+  "t2": [
+   "Og læg dig så ned",
+   "Ét stryg, og anfaldet er gemt. Skærmen bliver mørk og stille, og der står, hvad der plejer at hjælpe dig.",
+   "Den mørke hvileskærm i MigraCue: Gemt. Du kan hvile nu."
+  ],
+  "t3": [
+   "For ondt til at skrive? Sig det bare",
+   "Én sætning er nok. Du tjekker, hvad appen har hørt, og gemmer.",
+   "MigraCue viser, hvad appen har hørt ud fra én talt sætning"
+  ],
+  "t4": [
+   "Dine triggere, endelig til at se",
+   "Talt op ud fra dine egne dage, ikke ud fra en liste på internettet.",
+   "Skærmen Indsigter i MigraCue med de hyppigste triggere"
+  ],
+  "t5": [
+   "En læge, der er med fra start",
+   "Migrænedage, medicin, hvad der hjalp, og dine spørgsmål på én side.",
+   "Migræneoversigten til lægen på én side"
+  ],
+  "t6": [
+   "Ingen reklamer. Intet login. Intet bøvl.",
+   "Din dagbog ligger på din iPhone. Din stemme bliver til tekst på selve telefonen, og optagelsen bliver aldrig gemt. I de gratis dage eller med et abonnement kan du eksportere eller slette alt under Indstillinger."
+  ],
+  "guides_h": "Guider, der tager hensyn til et ømt hoved",
+  "guides_p": "Svaret kommer først, kilderne står til sidst, og du kan dæmpe siden. {n} guider, skrevet til Danmark.",
+  "print_h": "Hellere papir? Print dem her",
+  "faq_h": "Før du henter appen",
+  "faq": [
+   [
+    "Hvad koster MigraCue?",
+    "Du kan bruge det hele gratis i 5 dage uden at oplyse betalingskort. Derefter kræver MigraCue et abonnement: {month} om måneden eller {year} om året i Danmark. Det fornyes, indtil du opsiger det på din App Store-konto, senest 24 timer før perioden udløber."
+   ],
+   [
+    "Kan appen forudsige mit næste migræneanfald?",
+    "Nej, og vær på vagt over for alt, der påstår, at det kan. MigraCue viser lufttrykket for de kommende timer, og hvad din egen dagbog har til fælles med tidligere anfald. Du kan også slå en AI-vurdering af dagen til. Den er slået fra, indtil du selv vælger den, og den er et skøn, ikke en medicinsk forudsigelse."
+   ],
+   [
+    "Hvor ligger min dagbog?",
+    "På din iPhone. Der er ingen konto og intet login, og vi har ingen kopi af din dagbog. Appen indsamler anonyme brugstal, men aldrig detaljer fra dine registreringer, og du kan slå det fra."
+   ],
+   [
+    "Kan jeg få min gamle dagbog med?",
+    "Ja, hvis den anden app kan eksportere en CSV-fil. MigraCue læser eksporten fra Migraine Buddy og andre dagbogsfiler med en overskriftsrække, og du ser, hvad den har fundet, før noget bliver tilføjet."
+   ],
+   [
+    "Findes appen til Android eller Apple Watch?",
+    "Nej. MigraCue kører på iPhone med iOS 18 eller nyere. Har du brug for noget andet, kan du sagtens bruge vores [tjekliste til valg af migræne-app](/diary/choose-a-migraine-tracker-app/) og de [gratis skemaer til print](/printables/) uden appen."
+   ]
+  ]
+ },
+ "art": {
+  "here": "Du er her",
+  "updated": "Opdateret {date}",
+  "min": "{n} minutters læsning",
+  "sources_n": "{n} kilder",
+  "toc": "På denne side",
+  "questions": "Det spørger mange om",
+  "short": "Det korte svar",
+  "sources": "Kilder",
+  "source": "Kilde {n}",
+  "end": "Guiden er generel information, ikke lægelig rådgivning, og den kan ikke fortælle, hvad du fejler. Tal med din læge eller apoteket om din egen situation. Får du en pludselig, voldsom hovedpine eller nyopstået kraftnedsættelse, forvirring eller besvær med at tale, så ring 112.",
+  "how": "Sådan skriver og tjekker vi vores guider",
+  "next": "Læs videre",
+  "all": "Alle guider: {topic}",
+  "print_t": "{name}, gratis til print",
+  "print_1": "A4, én side, ingen tilmelding.",
+  "print_n": "A4, {n} sider, ingen tilmelding.",
+  "open_pdf": "Åbn PDF",
+  "hub_title": "{topic}: {n} guider i klart sprog | MigraCue",
+  "preview": "Sådan ser skemaet ud: {name}"
+ },
+ "prints": {
+  "title": "Hovedpinedagbog og migræneskemaer til print (gratis PDF)",
+  "desc": "Fem gratis migræneskemaer i A4: hovedpinedagbog til en måned, anfaldsskema, triggertjek, migræneplan og en side til lægen. Uden tilmelding.",
+  "h1": "Gratis migræneskemaer til print",
+  "lead": "Fem ark i A4. Ingen tilmelding, ingen mailadresse. Print lige så mange, du vil, og giv dem videre til andre, der kan bruge dem.",
+  "which": "Hvilket skema skal jeg bruge?",
+  "which_p": "Begynd med [hovedpinedagbogen](/diary/migraine-diary-printable/), hvis du aldrig har ført dagbog før. Anfaldsskemaet er til en speciallæge, forsikringen eller arbejdspladsen, for det viser, hvad hvert anfald har forhindret dig i. [Triggertjekket](/triggers/find-your-migraine-triggers/) kommer senere, når du har en måned eller to på papir. [Migræneplanen](/relief/migraine-action-plan/) udfylder du på en god dag, og [siden til lægen](/relief/migraine-doctor-appointment/) aftenen før besøget.",
+  "items": {
+   "migraine-diary": [
+    "Hovedpinedagbog",
+    "En måned i felter og et ark til noter om anfaldene."
+   ],
+   "migraine-log": [
+    "Anfaldsskema",
+    "Hvad hvert anfald forhindrede dig i, til speciallægen eller arbejdspladsen."
+   ],
+   "migraine-triggers": [
+    "Triggertjek",
+    "Tæl, hvor tit dine mistænkte rammer, og hvor tit de ikke gør."
+   ],
+   "migraine-action-plan": [
+    "Migræneplan",
+    "Skrevet på en god dag, til den dårlige."
+   ],
+   "doctor-visit": [
+    "Side til lægen",
+    "Tre måneder på én side, med spørgsmål."
+   ]
+  }
+ },
+ "about": {
+  "title": "Om MigraCue, og hvordan vi skriver vores guider",
+  "desc": "Hvem der står bag MigraCue, hvordan guiderne om migræne bliver skrevet og tjekket, hvad de ikke kan, og hvordan du melder en fejl.",
+  "crumb": "Om",
+  "h1": "Om MigraCue",
+  "p1": "{app} er en uafhængig migrænedagbog til iPhone. Ideen er enkel: Den dag, hovedet gør ondt, skal en dagbog tage ét sekund. Resten kan vente.",
+  "h_how": "Sådan bliver guiderne skrevet",
+  "how_p": "Vi laver apps og er ikke læger, og ingen læge har gennemgået siderne her. Derfor holder vi os til det, andre allerede har undersøgt:",
+  "how_li": [
+   "Udsagn om sygdom og vejr har et lille tal, der fører til kilden nederst på siden: sundhedsmyndigheder, lægefaglige selskaber og publicerede undersøgelser. De fleste kilder er på engelsk.",
+   "Er forskningen uenig, siger vi det. Var en undersøgelse lille, siger vi også det.",
+   "Guiderne bliver skrevet og oversat med hjælp fra AI. Før en side kommer online, bliver dens udsagn sammenlignet med teksten i de kilder, den henviser til.",
+   "Den danske udgave bygger på vores engelske guider. Ingen med dansk som modersmål og sundhedsfaglig uddannelse har gennemgået den endnu. Lyder en sætning forkert, så skriv endelig til os.",
+   "Vi skriver ikke brugerhistorier, anmeldelser eller citater, som ingen har sagt. Eksempler bliver kaldt eksempler."
+  ],
+  "h_cant": "Det kan guiderne ikke",
+  "cant_p": "En hjemmeside kan ikke undersøge dig. Guiderne kan hjælpe dig med at forberede et lægebesøg, men ikke erstatte det. Får du en pludselig, voldsom hovedpine eller nyopstået kraftnedsættelse, forvirring eller besvær med at tale, så ring 112.",
+  "h_own": "Vores egen interesse",
+  "own_p": "Vi tjener penge, når folk abonnerer på MigraCue. Alle guider skal kunne bruges uden appen, og der er [gratis skemaer til print](/printables/), hvis du hellere vil have papir.",
+  "h_data": "Hvad siden ved om dig",
+  "data_p": "Vi indsamler ingenting. Her er ingen cookies, ingen reklamer og ingen statistikværktøjer. Hvis du dæmper lyset, husker din egen browser det. Siden ligger hos GitHub, som ser de tekniske oplysninger, alle webservere ser, for eksempel din IP-adresse.",
+  "h_err": "Har du fundet en fejl?",
+  "err_p": "Skriv til {mail}. Lad være med at sende helbredsoplysninger, du helst vil holde for dig selv."
+ },
+ "fig": {
+  "days": [
+   "man",
+   "tir",
+   "ons",
+   "tor",
+   "fre",
+   "lør",
+   "søn"
+  ],
+  "week_starts": "Mon",
+  "migraine": "migræne",
+  "headache": "hovedpine",
+  "clear": "fri",
+  "medicine": "medicin",
+  "h5": "5 t. søvn",
+  "ache": "ondt",
+  "foggy": "tåget",
+  "one_attack": "ét anfald",
+  "month_alt": "Kalender for eksempelmåneden med 6 migrænedage, 3 andre hovedpinedage og 7 medicindage",
+  "month_cap": "Den opdigtede måned som kalender. Fire af de fem anfald begyndte efter en nat med 5 til 5½ timers søvn.",
+  "count_alt": "En uge som eksempel: 4 hovedpinedage, 2 migrænedage, 3 medicindage",
+  "count_cap": "Den samme uge, talt op på fire måder. Den lille pille markerer en dag med medicin. Fredag var uden hovedpine, men det var heller ikke en fri dag.",
+  "noon": "kl. 12",
+  "midnight": "midnat",
+  "down": "fald",
+  "pres_alt": "Eksempel på en kurve: Lufttrykket falder med cirka 9 hPa mellem kl. 12 og midnat",
+  "pres_cap": "En opdigtet dag, hvor et lavtryk passerer. Selve niveauet er helt almindeligt. Det er faldet mellem kl. 12 og midnat, der skiller sig ud.",
+  "std": "standard ved havoverfladen",
+  "small": "én lille undersøgelse",
+  "gauge_alt": "Skala for lufttryk i hPa: standard ved havoverfladen er 1013, de fleste anfald i én lille undersøgelse kom mellem 1003 og 1007",
+  "gauge_cap": "Almindeligt lufttryk ved havoverfladen på én skala. Den orange stribe viser, hvor 34 patienter i en lille japansk undersøgelse noterede de fleste af deres anfald. Den er ikke en bevist farezone.",
+  "late": "Sen frokost, {n} dage",
+  "ontime": "Frokost til tiden, {n} dage",
+  "followed": "et anfald fulgte",
+  "nothing": "der skete ikke noget",
+  "two_alt": "Sen frokost: 5 anfald på 14 dage, 36 procent. Frokost til tiden: 6 anfald på 42 dage, 14 procent",
+  "two_cap": "Mettes otte uger. Der fulgte flere anfald efter frokost til tiden, men det er andelen, der tæller, og den er meget højere efter en sen frokost.",
+  "phases": [
+   [
+    "Forvarsler",
+    "timer til få dage før",
+    "gaben, trang til bestemt mad, stiv nakke, træthed"
+   ],
+   [
+    "Aura",
+    "5 til 60 minutter",
+    "zigzaglinjer, blinde pletter, prikken"
+   ],
+   [
+    "Hovedpine",
+    "4 til 72 timer uden behandling",
+    "dunkende smerte, kvalme, lys og lyd gør ondt"
+   ],
+   [
+    "Tømmermænd",
+    "op til 48 timer",
+    "træt, tåget, øm"
+   ]
+  ],
+  "ph_alt": "De fire faser i et migræneanfald og deres sædvanlige længde",
+  "ph_cap": "Ikke tegnet i rigtigt forhold. De fleste får ikke aura, og faserne kan overlappe, gentage sig eller mangle.",
+  "aura": [
+   "start",
+   "10 minutter",
+   "20 minutter",
+   "væk"
+  ],
+  "aura_alt": "En synsaura, der begynder som en lille plet, vokser til en zigzagbue og forsvinder",
+  "aura_cap": "Et eksempel på, hvordan en synsaura kan vokse. Den bygger sig op over flere minutter og klinger så af. Et slagtilfælde rammer som regel på én gang.",
+  "med": [
+   "Triptan",
+   "Ét smertestillende stof",
+   "Kombinationspræparat",
+   "Medicin i alt"
+  ],
+  "n_days": "{n} dage",
+  "med_line": "Den sorte streg: Herfra regnes det for overforbrug.",
+  "med_alt": "Triptan 6 dage, ét smertestillende stof 8 dage, kombinationspræparat 3 dage, i alt 15 dage med medicin",
+  "med_cap": "Den opdigtede måned fra teksten. Hver medicin holder sig under sin egen streg. Men lagt sammen når medicindagene helt op til grænsen."
+ },
+ "pdf": {
+  "foot1": "Gratis fra {app}, {url}",
+  "foot2": "Til dine egne noter. Ikke lægelig rådgivning.",
+  "name": "Navn",
+  "month": "Måned og år",
+  "letters": "F H M",
+  "d_h": "Hovedpinedagbog",
+  "d_p": "Sæt ring om ét bogstav hver aften: F fri for hovedpine, H hovedpine, M migræne. Udfyld den lille cirkel, hvis du tog noget mod smerterne.",
+  "med": "med.",
+  "d_sum": [
+   "H + M, hovedpinedage",
+   "M, migrænedage",
+   "Medicindage",
+   "F, hovedpinefri dage"
+  ],
+  "n_h": "Noter om anfald",
+  "n_p": "Én linje til hvert anfald. Skriv kun starttidspunktet, og hvad du tog, mens det står på. Udfyld resten dagen efter.",
+  "n_th": [
+   "Dato",
+   "Start til slut",
+   "Værst",
+   "Også (kvalme, lys, lyd, aura)",
+   "Taget, og hvornår",
+   "2 timer senere",
+   "Anderledes den dag"
+  ],
+  "n_key": "Værst: mild, du fortsætter. Moderat, du sætter farten ned. Svær, du må stoppe. To timer senere: bedre, det samme eller værre.",
+  "n_next": "Til næste lægebesøg",
+  "l_h": "Anfaldsskema for migræne",
+  "l_p": "Én række pr. anfald, skrevet samme dag eller dagen efter. Præcise tidspunkter og nøgterne oplysninger er mere værd end store ord.",
+  "l_th": [
+   "Dato",
+   "Start, slut",
+   "Tid, det kostede mig",
+   "Det måtte jeg stoppe eller droppe (arbejde, bilkørsel, omsorg)",
+   "Symptomer",
+   "Medicin, virkning",
+   "Set af"
+  ],
+  "l_cell": [
+   "lå ned ____ til ____",
+   "tabte arbejdstimer ____",
+   "skrevet den _________"
+  ],
+  "l_sym": [
+   "kvalme, opkast",
+   "lys, lyd",
+   "aura"
+  ],
+  "y_h": "Året på én side",
+  "y_p": "Skriv månedens tal ind her, når måneden er slut. Lad hellere en måned stå tom end at gætte.",
+  "y_th": [
+   "Måned",
+   "Migræneanfald",
+   "Anfald, hvor jeg måtte ligge ned",
+   "Tabte timer",
+   "Arbejdsdage, jeg mistede eller afkortede",
+   "Medicindage"
+  ],
+  "months": [
+   "Januar",
+   "Februar",
+   "Marts",
+   "April",
+   "Maj",
+   "Juni",
+   "Juli",
+   "August",
+   "September",
+   "Oktober",
+   "November",
+   "December"
+  ],
+  "y_own": "Med mine egne ord: hvad et typisk svært anfald gør ved min dag",
+  "y_doc": "Lægebesøg og behandlinger i år (dato, sted, hvad der blev ændret)",
+  "t_h": "Triggertjek",
+  "t_p": "Vælg to eller tre mistænkte, ikke dem alle. Tæl i mindst to måneder, både på gode og dårlige dage.",
+  "t_th": [
+   "Mistænkt",
+   "Dage med",
+   "… efterfulgt af migræne",
+   "Dage uden",
+   "… efterfulgt af migræne",
+   "Min dom"
+  ],
+  "t_rows": [
+   "Kort nat, under 6 timer",
+   "Sovet længe, over 9 timer",
+   "Sent eller oversprunget måltid",
+   "Stresset dag",
+   "Første fridag efter stress",
+   "Fald i lufttryk eller uvejr",
+   "Varm dag",
+   "Skarpt lys eller genskin",
+   "Stærk lugt",
+   "Mindre vand end normalt",
+   "Mere koffein end normalt",
+   "Mindre koffein end normalt",
+   "Alkohol",
+   "Menstruation, dag -2 til +3",
+   "Hård træning",
+   "Rejse eller tidsforskel",
+   "En fødevare, jeg mistænker:",
+   "Noget andet:"
+  ],
+  "t_read": "Sådan læser du tallene",
+  "t_r1": "Divider hvert par. Hvis 4 af 10 dage med det mistænkte endte med migræne (40 procent), men kun 5 af 50 dage uden (10 procent), er det værd at se nærmere på. Er de to tal nogenlunde ens, er det nok uskyldigt, uanset hvor skyldigt det føles.",
+  "t_r2": "»Efterfulgt af« betyder samme dag eller dagen efter. Trang til bestemt mad, gaben og stiv nakke kan være anfaldet, der allerede er i gang, og ikke årsagen til det.",
+  "p_h": "Min migræneplan",
+  "p_p": "Udfyld den på en god dag, og få lægen eller apoteket til at hjælpe med medicinen. Læg den et sted, hvor du kan finde den med ét øje åbent.",
+  "p_on": "Udfyldt den",
+  "p_box": [
+   "1. Mine tidlige tegn",
+   "2. Det gør jeg først",
+   "3. Medicin aftalt med min læge",
+   "4. Det gør det til at holde ud",
+   "5. Hvem tager over",
+   "6. Jeg ringer til min læge, hvis"
+  ],
+  "p_th": [
+   "Navn",
+   "Tag den, når",
+   "Hvis den ikke hjælper",
+   "Højst antal dage pr. måned"
+  ],
+  "p_bear": [
+   "mørkt rum",
+   "kold pakning",
+   "vand",
+   "sovemaske",
+   "ro",
+   "lidt at spise"
+  ],
+  "p_who": [
+   "Børn eller kæledyr",
+   "Arbejde",
+   "En, der ser til mig"
+  ],
+  "p_call": [
+   "det varer mere end 72 timer",
+   "jeg ikke kan holde væske i mig",
+   "anfaldene kommer oftere eller ændrer sig"
+  ],
+  "p_phone": "Telefon",
+  "p_911": "Ring 112",
+  "p_911p": "Pludselig, eksplosiv hovedpine eller den værste i mit liv. Nyopstået lammelse eller kraftnedsættelse, følelsesløshed, forvirring, besvær med at tale eller se. Feber med stiv nakke eller svær hovedpine med feber. Efter et slag mod hovedet. Krampeanfald eller besvimelse.",
+  "v_h": "Til min læge",
+  "v_p": "Én side om mine sidste tre måneder. Tag den med, og giv den til lægen, når samtalen begynder.",
+  "v_on": "Besøg den",
+  "v_3": "Mine sidste tre måneder",
+  "v_m": "Måned {n}",
+  "v_rows": [
+   "Migrænedage",
+   "Andre hovedpinedage",
+   "Dage med smertestillende medicin",
+   "Dage, jeg gik glip af eller afkortede"
+  ],
+  "v_typ": "Et typisk anfald",
+  "v_typ_l": [
+   "Hvor det gør ondt",
+   "Hvor længe det varer",
+   "Hvad der følger med",
+   "Hvad jeg ikke kan"
+  ],
+  "v_sus": "Det tror jeg udløser det",
+  "v_take": "Det tager jeg eller har prøvet",
+  "v_th": [
+   "Medicin eller behandling",
+   "Hvor tit",
+   "Hjalp det?",
+   "Bivirkninger"
+  ],
+  "v_q": "Spørgsmål til lægen",
+  "v_qs": [
+   "Passer mine anfald med migræne eller også med noget andet?",
+   "Hvor mange medicindage om måneden er sikkert for mig?",
+   "Er det tid til forebyggende behandling?",
+   "Hvad tager jeg først, og hvad gør jeg, hvis det ikke virker?",
+   "Hvilke bivirkninger skal få mig til at ringe til jer?"
+  ],
+  "v_own": "Mine egne spørgsmål"
+ },
+ "nf": {
+  "title": "Siden findes ikke | MigraCue",
+  "h1": "Siden er her ikke",
+  "p": "Prøv et af emnerne ovenfor, eller gå til [forsiden](/)."
+ },
+ "feed": "Guider i klart sprog om migræne, vejr, triggere og hovedpinedagbog.",
+ "cta": {
+  "slide": [
+   "Gem et anfald med ét stryg",
+   "Træk til højre, og migrænen er gemt. Skærmen bliver mørk og stille, så du kan hvile. Detaljerne kan vente til i morgen.",
+   "Startskærmen i MigraCue med en skyder: til venstre for en dag uden migræne, til højre for migræne"
+  ],
+  "pressure": [
+   "Se lufttrykket for de kommende timer",
+   "MigraCue viser, hvornår lufttrykket falder, og hvornår det bliver stabilt, der hvor du er, ved siden af dine egne migrænedage.",
+   "Lufttrykket i MigraCue: en kurve, der falder fra 1009 til 1003 hPa frem mod kl. 18"
+  ],
+  "triggers": [
+   "Lad dine egne dage udpege de mistænkte",
+   "MigraCue tæller de triggere, der går igen i din dagbog, og viser mønstre efter tidspunkt, ugedag og lufttryk.",
+   "Skærmen Indsigter i MigraCue med stress, dårlig søvn og vejr øverst"
+  ],
+  "doctor": [
+   "Én side, din læge kan overskue",
+   "Migrænedage, medicin, hvad der hjalp, og dine egne spørgsmål, klar til at printe eller sende.",
+   "Migræneoversigten fra MigraCue på én side med kalender dag for dag"
+  ],
+  "voice": [
+   "For ondt til at skrive? Sig det bare",
+   "Fortæl med én sætning, hvad der er sket. MigraCue udfylder tidspunkt, sted, symptomer og medicin. Du tjekker det og gemmer.",
+   "MigraCue viser, hvad appen har hørt: migræne, begyndt kl. 8, svær, venstre tinding"
+  ],
+  "rest": [
+   "Gem det, og læg telefonen fra dig",
+   "Ét stryg gemmer anfaldet og gør skærmen mørk og stille. Din lindringsplan er lige ved hånden, hvis du får brug for den.",
+   "Den mørke hvileskærm i MigraCue: Gemt. Du kan hvile nu."
+  ],
+  "import": [
+   "Tag din gamle dagbog med",
+   "MigraCue læser CSV-eksporten fra Migraine Buddy og andre dagbogsfiler og viser, hvad den har fundet, før noget bliver tilføjet.",
+   "Importskærmen i MigraCue: 472 migræner fundet"
+  ],
+  "where": [
+   "Tryk der, hvor det gør ondt",
+   "Ét kort spørgsmål ad gangen, og du kan stoppe når som helst. Anfaldet er allerede gemt.",
+   "Hovedet i MigraCue med en rød plet på venstre tinding"
+  ],
+  "sleep": [
+   "Se dine nætter ved siden af dine migrænedage",
+   "Hvis du giver lov, læser MigraCue din søvn fra Apple Health og viser, hvad din dagbog siger om de korte nætter.",
+   "En besked i MigraCue: Kort søvn hænger sammen med sværere anfald"
+  ],
+  "medicine": [
+   "Hjalp det? Svar med ét tryk",
+   "Efter medicin spørger MigraCue: bedre, det samme eller værre. Med tiden kan du se, hvad der virker, og hvor tit.",
+   "MigraCue spørger, hvordan medicinen virkede: bedre, det samme eller værre"
+  ]
+ }
+}

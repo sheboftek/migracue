@@ -1,0 +1,548 @@
+{
+ "paths": {
+  "weather": "wetter",
+  "triggers": "ausloeser",
+  "diary": "tagebuch",
+  "symptoms": "symptome",
+  "relief": "hilfe",
+  "printables": "vorlagen",
+  "about": "ueber-uns"
+ },
+ "app_name": "Migräne App - MigraCue",
+ "tagline": "Migräne-App",
+ "price": "5 Tage kostenlos, danach {month} im Monat oder {year} im Jahr.",
+ "bar": "5 Tage kostenlos, danach Abo",
+ "view": "Ansehen",
+ "close": "Schließen",
+ "skip": "Zum Text springen",
+ "guides": "Ratgeber",
+ "printables": "Vorlagen",
+ "dim": "Licht dimmen",
+ "lights_on": "Licht an",
+ "get_app": "App laden",
+ "get_long": "MigraCue fürs iPhone laden",
+ "ios": "Ab iOS 18.",
+ "foot_app": "{app} ist ein Migräne-Tagebuch fürs iPhone, gemacht für die schlechten Tage.",
+ "foot_med": "MigraCue dient dem Wohlbefinden und der Information. Die App ist kein Medizinprodukt. Sie stellt keine Diagnosen und kann keine Krankheit behandeln, heilen oder verhindern.",
+ "foot_print": "Kostenlos zum Ausdrucken",
+ "foot_about": "Über uns und wie wir schreiben",
+ "foot_privacy": "Datenschutz (auf Englisch)",
+ "foot_terms": "Nutzungsbedingungen (auf Englisch)",
+ "foot_contact": "Kontakt",
+ "language": "Sprache",
+ "hubs": {
+  "weather": {
+   "name": "Wetter",
+   "title": "Wetter und Migräne",
+   "h1": "Wetter und Migräne",
+   "desc": "Luftdruck, Gewitter, Hitze und Höhe: was Studien über Wetter und Migräne wirklich gefunden haben und wie du es an deinen eigenen Tagen überprüfst.",
+   "intro": "Die einen schwören auf das Barometer, die anderen halten es für Aberglauben. Die Studien liegen irgendwo dazwischen. Hier steht, was man weiß, was man nicht weiß und wie du herausfindest, ob dein Kopf auf Wetter reagiert."
+  },
+  "triggers": {
+   "name": "Auslöser",
+   "title": "Migräne-Auslöser",
+   "h1": "Auslöser von Migräne",
+   "desc": "Essen, Schlaf, Stress, Hormone, Licht und mehr: welche Migräne-Auslöser gut belegt sind und wie du deine eigenen prüfst, ohne auf alles zu verzichten.",
+   "intro": "Die meisten Listen mit Auslösern sind so lang, dass man gleich das ganze Leben verbieten könnte. Hier findest du die zwei oder drei, auf die es bei dir ankommt, und kannst die unschuldigen laufen lassen."
+  },
+  "diary": {
+   "name": "Tagebuch",
+   "title": "Migräne-Tagebuch",
+   "h1": "Ein Migräne-Tagebuch führen",
+   "desc": "Wie du ein Migräne-Tagebuch führst, mit dem auch die Arztpraxis etwas anfangen kann: was hineingehört, eine Vorlage zum Ausdrucken, ein Beispiel, die App-Wahl.",
+   "intro": "Ein Tagebuch hilft nur, wenn du es auch an schlechten Tagen schaffst. Diese Ratgeber kürzen es auf das, was sich aufzuschreiben lohnt, auf Papier oder am Handy."
+  },
+  "symptoms": {
+   "name": "Symptome",
+   "title": "Migräne-Symptome",
+   "h1": "Symptome und Phasen der Migräne",
+   "desc": "Was vor, während und nach einer Migräneattacke passiert, wie lange sie dauert, was sie von anderen Kopfschmerzen unterscheidet und was ein Notfall ist.",
+   "intro": "Eine Attacke beginnt vor dem Schmerz und endet nach ihm. Wer die Reihenfolge kennt, kann früher handeln und bemerkt eher die wenigen Zeichen, die nicht zur Migräne gehören."
+  },
+  "relief": {
+   "name": "Hilfe",
+   "title": "Hilfe bei Migräne",
+   "h1": "Die Attacke überstehen und Hilfe bekommen",
+   "desc": "Was du bei Migräne tun kannst, woran du merkst, ob dein Medikament wirkt, wie du dich auf den Arzttermin vorbereitest und was bei der Arbeit hilft.",
+   "intro": "Was in den ersten zehn Minuten zählt, woran du erkennst, ob ein Medikament wirkt, und wie du Arztpraxis und Arbeitgeber auf deine Seite holst."
+  }
+ },
+ "home": {
+  "title": "{app}: Tagebuch fürs iPhone",
+  "desc": "Migräne-Tagebuch fürs iPhone: Attacke mit einem Wisch oder per Sprache eintragen, Luftdruck im Blick, Auslöser finden und eine Seite für den Arzttermin.",
+  "ld": "Migräne-Tagebuch fürs iPhone: eintragen mit einem Wisch oder per Sprache, Luftdruck für die nächsten Stunden, Auslöser aus dem eigenen Tagebuch, eine Seite für den Arzttermin.",
+  "h1": "Deiner Migräne einen Schritt [voraus].",
+  "lead": "{app} ist das Migräne-Tagebuch fürs iPhone, das auch an schlechten Tagen geht. Ein Wisch, und die Attacke ist gespeichert. Die Einzelheiten haben Zeit, bis im Kopf wieder Ruhe ist.",
+  "qr": "Gerade am Computer? Halte die Kamera deines iPhones hierauf.",
+  "qr_alt": "QR-Code zu MigraCue im App Store",
+  "art_alt": "Eine Frau mit roten Haaren und die kleine Wolke Nimbus sitzen mit geschlossenen Augen ruhig auf Kissen",
+  "try_h": "Wie geht es deinem Kopf heute?",
+  "try_p": "So trägst du in MigraCue ein. Probier es gleich hier: nach links, wenn alles gut ist, nach rechts bei Migräne.",
+  "clear": "Alles gut",
+  "migraine": "Migräne",
+  "try_aria": "Nach links für einen Tag ohne Migräne, nach rechts für eine Migräne",
+  "demo": "Nur zum Ausprobieren. Diese Seite speichert nichts.",
+  "severe": "Schwer",
+  "moderate": "Mäßig",
+  "mild": "Leicht",
+  "clearday": "Tag ohne Migräne",
+  "letgo": "Loslassen zum Speichern",
+  "saved": "Gespeichert. Ruh dich jetzt aus.",
+  "whole": "Das war schon der ganze Eintrag.",
+  "back": "Licht wieder anmachen",
+  "clear1": "Ein Tag ohne Migräne. Der zählt auch.",
+  "clear2": "Gute Tage zeigen, was bei dir normal ist.",
+  "made": "Gemacht für den Moment, in dem der Kopf wehtut",
+  "t1": [
+   "Dem Wetter voraus",
+   "Der Luftdruck für die nächsten Stunden, genau dort, wo du bist. Du siehst, wann er fällt und wann er sich beruhigt.",
+   "MigraCue zeigt, wie der Luftdruck in den nächsten Stunden fällt"
+  ],
+  "t2": [
+   "Und dann hinlegen",
+   "Ein Wisch, und die Attacke ist gespeichert. Der Bildschirm wird dunkel und ruhig, und darauf steht, was dir hilft.",
+   "Der dunkle Ruhebildschirm von MigraCue: Gespeichert. Ruh dich jetzt aus."
+  ],
+  "t3": [
+   "Zu viel Schmerz zum Tippen? Sag es einfach",
+   "Ein Satz genügt. Du prüfst, was die App verstanden hat, und speicherst.",
+   "MigraCue zeigt, was die App aus einem gesprochenen Satz verstanden hat"
+  ],
+  "t4": [
+   "Endlich Klarheit über deine Auslöser",
+   "Gezählt aus deinen eigenen Tagen, nicht aus einer Liste im Internet.",
+   "Die Ansicht „Einblicke“ in MigraCue mit den häufigsten Auslösern"
+  ],
+  "t5": [
+   "In der Praxis sofort im Bild",
+   "Migränetage, Medikamente, was geholfen hat und deine Fragen auf einer Seite.",
+   "Die Migräne-Zusammenfassung auf einer Seite für den Arzttermin"
+  ],
+  "t6": [
+   "Keine Werbung. Kein Login. Kein Theater.",
+   "Dein Tagebuch liegt auf deinem iPhone. Gesprochenes wird auf dem Gerät in Text umgewandelt, die Aufnahme wird nie behalten. In den kostenlosen Tagen oder mit Abo kannst du in den Einstellungen alles exportieren oder löschen."
+  ],
+  "guides_h": "Ratgeber, die auf einen müden Kopf Rücksicht nehmen",
+  "guides_p": "Die Antwort steht oben, die Quellen stehen am Ende, und die Seite lässt sich dimmen. {n} Ratgeber für Leserinnen und Leser in Deutschland.",
+  "print_h": "Lieber auf Papier? Zum Ausdrucken",
+  "faq_h": "Bevor du die App lädst",
+  "faq": [
+   [
+    "Was kostet MigraCue?",
+    "5 Tage lang kannst du alles kostenlos nutzen, ohne Zahlungsdaten anzugeben. Danach braucht MigraCue ein Abo: {month} im Monat oder {year} im Jahr in Deutschland. Es verlängert sich, bis du es in deinem App-Store-Konto kündigst, spätestens 24 Stunden vor Ende des Zeitraums."
+   ],
+   [
+    "Sagt die App meine nächste Migräne voraus?",
+    "Nein, und sei vorsichtig bei allem, was das verspricht. MigraCue zeigt den Luftdruck für die nächsten Stunden und was dein eigenes Tagebuch über frühere Attacken verrät. Auf Wunsch gibt es auch eine KI-Prognose für den Tag. Sie bleibt aus, bis du sie einschaltest, und ist eine Schätzung, keine medizinische Vorhersage."
+   ],
+   [
+    "Wo liegt mein Tagebuch?",
+    "Auf deinem iPhone. Es gibt kein Konto und keinen Login, und wir haben keine Kopie davon. Die App zählt anonym, wie sie genutzt wird, aber nie, was in deinen Einträgen steht. Auch das kannst du abschalten."
+   ],
+   [
+    "Kann ich mein altes Tagebuch mitnehmen?",
+    "Ja, wenn die andere App eine CSV-Datei exportieren kann. MigraCue liest den Export von Migraine Buddy und andere Tagebuchdateien mit Kopfzeile und zeigt dir, was gefunden wurde, bevor etwas übernommen wird."
+   ],
+   [
+    "Gibt es MigraCue für Android oder die Apple Watch?",
+    "Nein. MigraCue läuft auf dem iPhone ab iOS 18. Wenn du etwas anderes brauchst: Unsere [Checkliste für die App-Wahl](/diary/choose-a-migraine-tracker-app/) und die [kostenlosen Vorlagen](/printables/) funktionieren auch ohne."
+   ]
+  ]
+ },
+ "art": {
+  "here": "Du bist hier",
+  "updated": "Aktualisiert am {date}",
+  "min": "{n} Minuten Lesezeit",
+  "sources_n": "{n} Quellen",
+  "toc": "Auf dieser Seite",
+  "questions": "Häufige Fragen",
+  "short": "Kurz gesagt",
+  "sources": "Quellen",
+  "source": "Quelle {n}",
+  "end": "Dieser Ratgeber informiert allgemein. Er ersetzt keinen ärztlichen Rat und kann dir nicht sagen, was du hast. Sprich über deine Situation mit deiner Arztpraxis oder Apotheke. Bei plötzlichen, heftigen Kopfschmerzen oder neu aufgetretener Schwäche, Verwirrtheit oder Sprachstörung ruf die 112.",
+  "how": "So schreiben und prüfen wir unsere Ratgeber",
+  "next": "Weiterlesen",
+  "all": "Alle Ratgeber: {topic}",
+  "print_t": "{name}, kostenlos zum Ausdrucken",
+  "print_1": "A4, eine Seite, ohne Anmeldung.",
+  "print_n": "A4, {n} Seiten, ohne Anmeldung.",
+  "open_pdf": "PDF öffnen",
+  "hub_title": "{topic}: {n} verständliche Ratgeber | MigraCue",
+  "preview": "Vorschau der Druckvorlage: {name}"
+ },
+ "prints": {
+  "title": "Migräne-Vorlagen als PDF: Tagebuch, Protokoll, Auslöser",
+  "desc": "Fünf kostenlose Migräne-Vorlagen in A4: Monatstagebuch, Attackenprotokoll, Auslöser-Check, Notfallplan und eine Seite für den Arzttermin. Ohne Anmeldung.",
+  "h1": "Kostenlose Migräne-Vorlagen",
+  "lead": "Fünf Vorlagen in A4. Ohne Anmeldung, ohne E-Mail-Adresse. Druck so viele aus, wie du magst, und gib sie gern weiter.",
+  "which": "Welche brauche ich?",
+  "which_p": "Fang mit dem [Migräne-Tagebuch](/diary/migraine-diary-printable/) an, wenn du noch nie etwas aufgeschrieben hast. Das Attackenprotokoll passt für die Fachpraxis, die Versicherung oder den Arbeitgeber, weil es festhält, was dir jede Attacke unmöglich gemacht hat. Der [Auslöser-Check](/triggers/find-your-migraine-triggers/) kommt später, wenn du ein oder zwei Monate auf Papier hast. Den [Notfallplan](/relief/migraine-action-plan/) füllst du an einem guten Tag aus und die [Seite für den Arzttermin](/relief/migraine-doctor-appointment/) am Abend davor.",
+  "items": {
+   "migraine-diary": [
+    "Migräne-Tagebuch",
+    "Ein Monatsraster und ein Blatt für Notizen zu den Attacken."
+   ],
+   "migraine-log": [
+    "Attackenprotokoll",
+    "Was dir jede Attacke unmöglich gemacht hat, für Fachpraxis oder Arbeitgeber."
+   ],
+   "migraine-triggers": [
+    "Auslöser-Check",
+    "Zähl Treffer und Fehlalarme bei deinen Verdächtigen."
+   ],
+   "migraine-action-plan": [
+    "Notfallplan",
+    "An einem guten Tag geschrieben, für den schlechten."
+   ],
+   "doctor-visit": [
+    "Seite für den Arzttermin",
+    "Drei Monate auf einer Seite, mit Fragen."
+   ]
+  }
+ },
+ "about": {
+  "title": "Über MigraCue und wie unsere Ratgeber entstehen",
+  "desc": "Wer hinter MigraCue steht, wie die Migräne-Ratgeber auf dieser Seite geschrieben und geprüft werden, was sie nicht können und wie du Fehler meldest.",
+  "crumb": "Über uns",
+  "h1": "Über MigraCue",
+  "p1": "{app} ist ein unabhängiges Migräne-Tagebuch fürs iPhone. Die Idee ist einfach: An dem Tag, an dem der Kopf wehtut, sollte ein Tagebuch eine Sekunde dauern. Der Rest kann warten.",
+  "h_how": "Wie die Ratgeber entstehen",
+  "how_p": "Wir entwickeln Apps. Wir sind keine Ärztinnen oder Ärzte, und ärztlich geprüft sind diese Seiten auch nicht. Deshalb halten wir uns an das, was andere schon geprüft haben:",
+  "how_li": [
+   "Aussagen zu Medizin und Wetter tragen eine kleine Zahl. Sie führt zur Quelle am Ende der Seite: Gesundheitsbehörden, Fachgesellschaften und veröffentlichte Studien. Die meisten Quellen sind auf Englisch.",
+   "Wenn Studien sich widersprechen, sagen wir das. Wenn eine Studie klein war, auch.",
+   "Die Ratgeber werden mit Hilfe von KI entworfen und übersetzt. Bevor eine Seite online geht, werden ihre Aussagen mit dem Text der genannten Quellen verglichen.",
+   "Diese deutsche Fassung beruht auf unseren englischen Ratgebern. Bisher hat sie niemand geprüft, der Deutsch als Muttersprache spricht und medizinisch ausgebildet ist. Wenn ein Satz falsch klingt, sag uns bitte Bescheid.",
+   "Wir erfinden keine Nutzergeschichten, Bewertungen oder Zitate. Beispiele nennen wir Beispiele."
+  ],
+  "h_cant": "Was sie nicht können",
+  "cant_p": "Eine Webseite kann dich nicht untersuchen. Die Ratgeber können dir helfen, einen Arzttermin vorzubereiten, aber sie ersetzen ihn nicht. Bei plötzlichen, heftigen Kopfschmerzen oder neu aufgetretener Schwäche, Verwirrtheit oder Sprachstörung ruf die 112.",
+  "h_own": "Unser eigenes Interesse",
+  "own_p": "Wir verdienen Geld, wenn jemand MigraCue abonniert. Jeder Ratgeber soll auch ohne die App nützen, und wenn du Papier lieber magst, gibt es [kostenlose Vorlagen](/printables/).",
+  "h_data": "Was diese Website über dich weiß",
+  "data_p": "Wir sammeln nichts. Hier gibt es keine Cookies, keine Werbung und keine Besucherstatistik. Ob du das Licht gedimmt hast, merkt sich nur dein eigener Browser. Die Website liegt bei GitHub. Dort fallen die technischen Daten an, die jeder Webserver sieht, zum Beispiel deine IP-Adresse.",
+  "h_err": "Fehler gefunden?",
+  "err_p": "Schreib an {mail}. Lass bitte Angaben zu deiner Gesundheit weg, die du nicht teilen möchtest."
+ },
+ "fig": {
+  "days": [
+   "Mo",
+   "Di",
+   "Mi",
+   "Do",
+   "Fr",
+   "Sa",
+   "So"
+  ],
+  "week_starts": "Mon",
+  "migraine": "Migräne",
+  "headache": "Kopfschmerz",
+  "clear": "frei",
+  "medicine": "Medikament",
+  "h5": "5 Std. Schlaf",
+  "ache": "Kopfweh",
+  "foggy": "matt",
+  "one_attack": "eine Attacke",
+  "month_alt": "Kalender des Beispielmonats mit 6 Migränetagen, 3 weiteren Kopfschmerztagen und 7 Medikamententagen",
+  "month_cap": "Der erfundene Monat als Kalender. Vier der fünf Attacken begannen nach einer Nacht mit 5 bis 5½ Stunden Schlaf.",
+  "count_alt": "Eine Beispielwoche: 4 Kopfschmerztage, 2 Migränetage, 3 Medikamententage",
+  "count_cap": "Dieselbe Woche, auf vier Arten gezählt. Die kleine Tablette steht für einen Tag mit Medikament. Am Freitag tat der Kopf nicht weh, beschwerdefrei war der Tag trotzdem nicht.",
+  "noon": "12 Uhr",
+  "midnight": "0 Uhr",
+  "down": "minus",
+  "pres_alt": "Beispielkurve: Der Luftdruck fällt zwischen Mittag und Mitternacht um etwa 9 hPa",
+  "pres_cap": "Ein erfundener Tag, an dem ein Tief durchzieht. Der Wert selbst ist ganz normal. Auffällig ist, wie weit er zwischen Mittag und Mitternacht fällt.",
+  "std": "Normwert auf Meereshöhe",
+  "small": "eine kleine Studie",
+  "gauge_alt": "Luftdruckskala in hPa: Normwert auf Meereshöhe 1013, die meisten Attacken in einer kleinen Studie zwischen 1003 und 1007",
+  "gauge_cap": "Alltägliche Luftdruckwerte auf Meereshöhe. Im orangen Streifen begannen bei 34 Teilnehmenden einer kleinen japanischen Studie die meisten Attacken. Eine bewiesene Gefahrenzone ist das nicht.",
+  "late": "Spätes Mittagessen, {n} Tage",
+  "ontime": "Pünktliches Mittagessen, {n} Tage",
+  "followed": "danach eine Attacke",
+  "nothing": "nichts passiert",
+  "two_alt": "Spätes Mittagessen: 5 Attacken an 14 Tagen, 36 Prozent. Pünktliches Mittagessen: 6 Attacken an 42 Tagen, 14 Prozent",
+  "two_cap": "Danas acht Wochen. Nach pünktlichem Mittagessen gab es zwar mehr Attacken, aber es zählt der Anteil, und der ist nach spätem Mittagessen viel höher.",
+  "phases": [
+   [
+    "Vorboten",
+    "Stunden bis wenige Tage vorher",
+    "Gähnen, Heißhunger, steifer Nacken, Müdigkeit"
+   ],
+   [
+    "Aura",
+    "5 bis 60 Minuten",
+    "Zickzacklinien, blinde Flecken, Kribbeln"
+   ],
+   [
+    "Kopfschmerz",
+    "4 bis 72 Stunden, unbehandelt",
+    "Pochen, Übelkeit, Licht und Lärm tun weh"
+   ],
+   [
+    "Nachphase",
+    "bis zu 48 Stunden",
+    "müde, benommen, empfindlich"
+   ]
+  ],
+  "ph_alt": "Die vier Phasen einer Migräneattacke mit ihrer üblichen Dauer",
+  "ph_cap": "Nicht maßstabsgetreu. Die meisten bekommen keine Aura, und Phasen können sich überschneiden, wiederholen oder fehlen.",
+  "aura": [
+   "Beginn",
+   "10 Minuten",
+   "20 Minuten",
+   "vorbei"
+  ],
+  "aura_alt": "Eine visuelle Aura, die als kleiner Fleck beginnt, zu einem Zickzackbogen wächst und verblasst",
+  "aura_cap": "Ein Beispiel dafür, wie sich eine visuelle Aura ausbreiten kann. Sie baut sich über Minuten auf und verschwindet wieder. Ein Schlaganfall kommt meist schlagartig.",
+  "med": [
+   "Triptan",
+   "Einfaches Schmerzmittel",
+   "Kombimittel",
+   "Irgendein Mittel"
+  ],
+  "n_days": "{n} Tage",
+  "med_line": "Die schwarze Linie: Ab hier gilt es als Übergebrauch.",
+  "med_alt": "Triptan 6 Tage, einfaches Schmerzmittel 8 Tage, Kombimittel 3 Tage, zusammen 15 Tage mit Medikament",
+  "med_cap": "Der erfundene Monat aus dem Text. Jedes Mittel für sich bleibt unter seiner Grenze. Alle Tage mit irgendeinem Mittel zusammen nicht."
+ },
+ "pdf": {
+  "foot1": "Kostenlos von {app}, {url}",
+  "foot2": "Für deine eigenen Notizen. Kein ärztlicher Rat.",
+  "name": "Name",
+  "month": "Monat und Jahr",
+  "letters": "F K M",
+  "d_h": "Migräne-Tagebuch",
+  "d_p": "Kreise jeden Abend einen Buchstaben ein: F beschwerdefrei, K Kopfschmerzen, M Migräne. Mal den kleinen Kreis aus, wenn du etwas gegen den Schmerz genommen hast.",
+  "med": "Med.",
+  "d_sum": [
+   "K + M, Kopfschmerztage",
+   "M, Migränetage",
+   "Medikamententage",
+   "F, beschwerdefreie Tage"
+  ],
+  "n_h": "Notizen zu den Attacken",
+  "n_p": "Eine Zeile pro Attacke. Währenddessen schreibst du nur auf, wann sie begann und was du genommen hast. Den Rest der Zeile füllst du am nächsten Tag aus.",
+  "n_th": [
+   "Datum",
+   "Beginn bis Ende",
+   "Höchste Stärke",
+   "Außerdem (Übelkeit, Licht, Lärm, Aura)",
+   "Mittel und Uhrzeit",
+   "2 Stunden später",
+   "Was war anders?"
+  ],
+  "n_key": "Höchste Stärke: leicht, du machst weiter. Mäßig, du wirst langsamer. Schwer, du musst aufhören. Zwei Stunden später: besser, gleich oder schlimmer.",
+  "n_next": "Für meinen nächsten Termin",
+  "l_h": "Protokoll der Migräneattacken",
+  "l_p": "Eine Zeile pro Attacke, am selben oder am nächsten Tag geschrieben. Genaue Uhrzeiten und schlichte Fakten sind mehr wert als starke Worte.",
+  "l_th": [
+   "Datum",
+   "Beginn, Ende",
+   "Verlorene Zeit",
+   "Was ich abbrechen oder absagen musste (Arbeit, Autofahren, Betreuung)",
+   "Symptome",
+   "Medikament, Wirkung",
+   "Gesehen von"
+  ],
+  "l_cell": [
+   "gelegen von ____ bis ____",
+   "Arbeitsstunden verloren ____",
+   "geschrieben am _________"
+  ],
+  "l_sym": [
+   "Übelkeit, Erbrechen",
+   "Licht, Lärm",
+   "Aura"
+  ],
+  "y_h": "Das Jahr auf einer Seite",
+  "y_p": "Übertrag am Ende jedes Monats die Summen hierher. Lass einen Monat lieber leer, als zu raten.",
+  "y_th": [
+   "Monat",
+   "Migräneattacken",
+   "Attacken, bei denen ich liegen musste",
+   "Verlorene Stunden",
+   "Arbeitstage ausgefallen oder verkürzt",
+   "Medikamententage"
+  ],
+  "months": [
+   "Januar",
+   "Februar",
+   "März",
+   "April",
+   "Mai",
+   "Juni",
+   "Juli",
+   "August",
+   "September",
+   "Oktober",
+   "November",
+   "Dezember"
+  ],
+  "y_own": "In meinen Worten: was eine typische schwere Attacke mit meinem Tag macht",
+  "y_doc": "Arzttermine und Behandlungen in diesem Jahr (Datum, Ort, was sich geändert hat)",
+  "t_h": "Auslöser-Check",
+  "t_p": "Such dir zwei oder drei Verdächtige aus, nicht alle. Zähl mindestens zwei Monate lang, an guten wie an schlechten Tagen.",
+  "t_th": [
+   "Verdacht",
+   "Tage damit",
+   "… danach Migräne",
+   "Tage ohne",
+   "… danach Migräne",
+   "Mein Urteil"
+  ],
+  "t_rows": [
+   "Kurze Nacht, unter 6 Stunden",
+   "Lange geschlafen, über 9 Stunden",
+   "Mahlzeit ausgelassen oder verspätet",
+   "Stressiger Tag",
+   "Erster freier Tag nach Stress",
+   "Druckabfall oder Gewitter",
+   "Heißer Tag",
+   "Helles oder blendendes Licht",
+   "Starker Geruch",
+   "Weniger getrunken als sonst",
+   "Mehr Koffein als sonst",
+   "Weniger Koffein als sonst",
+   "Alkohol",
+   "Periode, Tag -2 bis +3",
+   "Hartes Training",
+   "Reise oder Zeitumstellung",
+   "Ein Lebensmittel:",
+   "Etwas anderes:"
+  ],
+  "t_read": "So liest du das Ergebnis",
+  "t_r1": "Teile in jedem Paar die zweite Zahl durch die erste. Wenn nach 4 von 10 Tagen damit eine Migräne kam (40 Prozent), aber nur nach 5 von 50 Tagen ohne (10 Prozent), lohnt sich ein genauerer Blick. Sind beide Werte etwa gleich, ist der Verdächtige wohl unschuldig, auch wenn er noch so schuldig wirkt.",
+  "t_r2": "„Danach“ heißt: am selben oder am nächsten Tag. Heißhunger, Gähnen und ein steifer Nacken können schon der Anfang der Attacke sein, nicht ihre Ursache.",
+  "p_h": "Mein Notfallplan bei Migräne",
+  "p_p": "Füll ihn an einem guten Tag aus, den Teil mit den Medikamenten zusammen mit Arztpraxis oder Apotheke. Häng ihn dorthin, wo du ihn auch mit einem offenen Auge findest.",
+  "p_on": "Ausgefüllt am",
+  "p_box": [
+   "1. Meine frühen Anzeichen",
+   "2. Das mache ich zuerst",
+   "3. Medikamente, ärztlich abgesprochen",
+   "4. Was es erträglich macht",
+   "5. Wer übernimmt",
+   "6. In der Praxis anrufen, wenn"
+  ],
+  "p_th": [
+   "Name",
+   "Nehmen, wenn",
+   "Wenn es nicht hilft",
+   "Höchstens Tage im Monat"
+  ],
+  "p_bear": [
+   "dunkles Zimmer",
+   "Kühlpack",
+   "Wasser",
+   "Schlafmaske",
+   "Ruhe",
+   "eine Kleinigkeit essen"
+  ],
+  "p_who": [
+   "Kinder oder Haustiere",
+   "Arbeit",
+   "Wer nach mir schaut"
+  ],
+  "p_call": [
+   "es länger als 72 Stunden dauert",
+   "ich keine Flüssigkeit bei mir behalte",
+   "Attacken häufiger werden oder sich verändern"
+  ],
+  "p_phone": "Telefon",
+  "p_911": "112 oder Notaufnahme",
+  "p_911p": "Plötzliche, explosionsartige Kopfschmerzen oder die schlimmsten meines Lebens. Schwäche, Taubheit, Verwirrtheit, Sprach- oder Sehstörungen, die neu sind. Fieber mit steifem Nacken oder starke Kopfschmerzen mit Fieber. Nach einem Schlag auf den Kopf. Krampfanfall oder Ohnmacht.",
+  "v_h": "Für meinen Arzttermin",
+  "v_p": "Eine Seite über meine letzten drei Monate. Mitbringen und gleich zu Beginn übergeben.",
+  "v_on": "Termin am",
+  "v_3": "Meine letzten drei Monate",
+  "v_m": "Monat {n}",
+  "v_rows": [
+   "Migränetage",
+   "Andere Kopfschmerztage",
+   "Tage mit Schmerz- oder Migränemittel",
+   "Tage, die ausfielen oder kürzer wurden"
+  ],
+  "v_typ": "Eine typische Attacke",
+  "v_typ_l": [
+   "Wo es wehtut",
+   "Wie lange sie dauert",
+   "Was dazukommt",
+   "Was ich nicht kann"
+  ],
+  "v_sus": "Was ich als Auslöser vermute",
+  "v_take": "Was ich nehme oder probiert habe",
+  "v_th": [
+   "Medikament oder Behandlung",
+   "Wie oft",
+   "Hat es geholfen?",
+   "Nebenwirkungen"
+  ],
+  "v_q": "Fragen für den Termin",
+  "v_qs": [
+   "Passen meine Attacken zu Migräne oder auch zu etwas anderem?",
+   "An wie vielen Tagen im Monat sind Medikamente für mich unbedenklich?",
+   "Ist es Zeit für eine vorbeugende Behandlung?",
+   "Was nehme ich zuerst, und was tue ich, wenn es nicht wirkt?",
+   "Bei welchen Nebenwirkungen soll ich mich melden?"
+  ],
+  "v_own": "Meine eigenen Fragen"
+ },
+ "nf": {
+  "title": "Seite nicht gefunden | MigraCue",
+  "h1": "Diese Seite gibt es nicht",
+  "p": "Versuch es mit einem der Themen oben oder geh zurück zur [Startseite](/)."
+ },
+ "feed": "Verständliche Ratgeber zu Migräne, Wetter, Auslösern und Tagebuch.",
+ "cta": {
+  "slide": [
+   "Eine Attacke mit einem Wisch speichern",
+   "Nach rechts wischen, und die Migräne ist gespeichert. Der Bildschirm wird dunkel und ruhig, damit du dich ausruhen kannst. Einzelheiten haben bis morgen Zeit.",
+   "Der Startbildschirm von MigraCue mit einem Regler: links für einen Tag ohne Migräne, rechts für eine Migräne"
+  ],
+  "pressure": [
+   "Der Luftdruck für die nächsten Stunden",
+   "MigraCue zeigt, wann der Luftdruck an deinem Ort fällt und wann er sich beruhigt, direkt neben deinen eigenen Migränetagen.",
+   "Die Luftdruckansicht in MigraCue: eine Kurve, die bis 18 Uhr von 1009 auf 1003 hPa fällt"
+  ],
+  "triggers": [
+   "Lass deine eigenen Tage die Verdächtigen nennen",
+   "MigraCue zählt, welche Auslöser in deinem Tagebuch am häufigsten vorkommen, auch nach Tageszeit, Wochentag und Luftdruck.",
+   "Die Ansicht „Einblicke“ in MigraCue mit Stress, schlechtem Schlaf und Wetter als häufigsten Auslösern"
+  ],
+  "doctor": [
+   "Eine Seite, die in der Praxis gelesen wird",
+   "Migränetage, Medikamente, was geholfen hat und deine eigenen Fragen, fertig zum Drucken oder Verschicken.",
+   "Die Migräne-Zusammenfassung von MigraCue auf einer Seite, mit einem Kalender Tag für Tag"
+  ],
+  "voice": [
+   "Zu viel Schmerz zum Tippen? Sag es einfach",
+   "Sag in einem Satz, was los ist. MigraCue trägt Uhrzeit, Stelle, Symptome und Medikament ein. Du prüfst es und speicherst.",
+   "MigraCue zeigt, was die App verstanden hat: Migräne, Beginn 8 Uhr, schwer, linke Schläfe"
+  ],
+  "rest": [
+   "Speichern und das Handy weglegen",
+   "Ein Wisch speichert die Attacke und macht den Bildschirm dunkel und ruhig. Dein Plan bei Migräne steht gleich dabei, wenn du ihn brauchst.",
+   "Der dunkle Ruhebildschirm in MigraCue: Gespeichert. Ruh dich jetzt aus."
+  ],
+  "import": [
+   "Nimm dein altes Tagebuch mit",
+   "MigraCue liest den CSV-Export von Migraine Buddy und andere Tagebuchdateien und zeigt, was gefunden wurde, bevor etwas übernommen wird.",
+   "Der Import in MigraCue: 472 Migränen gefunden"
+  ],
+  "where": [
+   "Tipp an, wo es wehtut",
+   "Immer nur eine kurze Frage, und du kannst jederzeit aufhören. Die Attacke ist schon gespeichert.",
+   "Der Kopf in MigraCue mit einem roten Punkt an der linken Schläfe"
+  ],
+  "sleep": [
+   "Deine Nächte neben deinen Migränetagen",
+   "Wenn du es erlaubst, liest MigraCue deinen Schlaf aus Apple Health und zeigt, was dein Tagebuch über kurze Nächte verrät.",
+   "Ein Hinweis in MigraCue: Kurzer Schlaf hängt mit der Stärke zusammen"
+  ],
+  "medicine": [
+   "Hat es geholfen? Ein Tipp genügt",
+   "Nach einem Medikament fragt MigraCue: besser, gleich oder schlimmer. Mit der Zeit siehst du, welches wirkt und wie oft.",
+   "MigraCue fragt, wie ein Medikament gewirkt hat: besser, gleich oder schlimmer"
+  ]
+ }
+}

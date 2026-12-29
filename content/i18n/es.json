@@ -1,0 +1,548 @@
+{
+ "paths": {
+  "weather": "clima",
+  "triggers": "desencadenantes",
+  "diary": "diario",
+  "symptoms": "sintomas",
+  "relief": "alivio",
+  "printables": "para-imprimir",
+  "about": "acerca-de"
+ },
+ "app_name": "Migraña y Cefalea - MigraCue",
+ "tagline": "Migraña y Cefalea",
+ "price": "5 días gratis; después, {month} al mes o {year} al año (precio en España).",
+ "bar": "5 días gratis, luego suscripción",
+ "view": "Ver",
+ "close": "Cerrar",
+ "skip": "Ir al texto",
+ "guides": "Guías",
+ "printables": "Para imprimir",
+ "dim": "Bajar la luz",
+ "lights_on": "Subir la luz",
+ "get_app": "Descargar la app",
+ "get_long": "Descargar MigraCue para iPhone",
+ "ios": "iOS 18 o posterior.",
+ "foot_app": "{app} es un diario de migraña para iPhone, pensado para los días malos.",
+ "foot_med": "MigraCue sirve para el bienestar y la información. No es un dispositivo médico y no diagnostica, trata, cura ni previene ninguna enfermedad.",
+ "foot_print": "Gratis para imprimir",
+ "foot_about": "Quiénes somos y cómo escribimos",
+ "foot_privacy": "Política de privacidad (en inglés)",
+ "foot_terms": "Condiciones de uso (en inglés)",
+ "foot_contact": "Contacto",
+ "language": "Idioma",
+ "hubs": {
+  "weather": {
+   "name": "Clima",
+   "title": "Migraña y clima",
+   "h1": "Migraña, clima y presión atmosférica",
+   "desc": "Presión atmosférica, tormentas, calor y altitud: qué han visto de verdad los estudios sobre el clima y la migraña, y cómo comprobarlo con tus propios días.",
+   "intro": "Medio internet jura por el barómetro y el otro medio dice que es un mito. Los estudios quedan a medio camino. Estas guías cuentan lo que se sabe, lo que no, y cómo averiguar si tu cabeza reacciona al tiempo que hace."
+  },
+  "triggers": {
+   "name": "Desencadenantes",
+   "title": "Desencadenantes de la migraña",
+   "h1": "Qué desencadena la migraña",
+   "desc": "Comida, sueño, estrés, hormonas, luz y más: qué desencadenantes de la migraña tienen pruebas detrás y cómo poner a prueba los tuyos sin renunciar a todo.",
+   "intro": "Casi todas las listas de desencadenantes son tan largas que habría que prohibir la vida entera. Empieza aquí para encontrar los dos o tres que cuentan en tu caso y absolver a los inocentes."
+  },
+  "diary": {
+   "name": "Diario",
+   "title": "Diario de migraña",
+   "h1": "Llevar un diario de migraña",
+   "desc": "Cómo llevar un diario de migraña que le sirva a tu médico: qué anotar, hojas gratis para imprimir, un ejemplo explicado y cómo elegir una app.",
+   "intro": "Un diario solo ayuda si también puedes con él en los días malos. Estas guías lo reducen a lo que merece la pena apuntar, en papel o en el teléfono."
+  },
+  "symptoms": {
+   "name": "Síntomas",
+   "title": "Síntomas de la migraña",
+   "h1": "Síntomas y fases de la migraña",
+   "desc": "Qué pasa antes, durante y después de una crisis de migraña, cuánto dura, en qué se distingue de otros dolores de cabeza y qué señales son de urgencias.",
+   "intro": "Una crisis empieza antes del dolor y termina después. Conocer el orden te ayuda a actuar pronto y a reconocer las pocas señales que no son de migraña."
+  },
+  "relief": {
+   "name": "Alivio",
+   "title": "Alivio de la migraña",
+   "h1": "Pasar la crisis y conseguir ayuda",
+   "desc": "Qué hacer durante una migraña, cómo saber si tu medicamento funciona, cómo preparar la consulta con el médico y cómo hablar de la migraña en el trabajo.",
+   "intro": "Qué hacer en los primeros diez minutos, cómo saber si un medicamento funciona y cómo tener de tu lado al médico, a tu jefe o a recursos humanos."
+  }
+ },
+ "home": {
+  "title": "{app}: diario para iPhone",
+  "desc": "Diario de migraña para iPhone: guarda una crisis con un gesto o con la voz, mira cuándo baja la presión, encuentra tus desencadenantes y lleva una hoja al médico.",
+  "ld": "Diario de migraña para iPhone: registro con un gesto o con la voz, presión del aire de las próximas horas, desencadenantes sacados de tu propio diario y una hoja para el médico.",
+  "h1": "Ve un paso [por delante] de tu migraña.",
+  "lead": "{app} es el diario de migraña para iPhone que puedes usar en un día malo. Un gesto guarda la crisis. Los detalles esperan a que se te calme la cabeza.",
+  "qr": "¿Nos lees en una pantalla grande? Apunta aquí con la cámara del iPhone.",
+  "qr_alt": "Código QR de MigraCue en el App Store",
+  "art_alt": "Una mujer pelirroja y la nubecita Nimbus, sentadas en cojines, con los ojos cerrados y en calma",
+  "try_h": "¿Cómo está hoy tu cabeza?",
+  "try_p": "Así se registra en MigraCue. Pruébalo aquí: a la izquierda, un día despejado; a la derecha, una migraña.",
+  "clear": "Bien",
+  "migraine": "Migraña",
+  "try_aria": "Desliza a la izquierda para un día despejado y a la derecha para una migraña",
+  "demo": "Es solo una demostración. Esta página no guarda nada.",
+  "severe": "Intensa",
+  "moderate": "Moderada",
+  "mild": "Leve",
+  "clearday": "Día despejado",
+  "letgo": "Suelta para guardar",
+  "saved": "Guardado. Ya puedes descansar.",
+  "whole": "Eso es todo el registro.",
+  "back": "Volver a subir la luz",
+  "clear1": "Un día despejado. También cuentan.",
+  "clear2": "Los días despejados muestran cómo es tu normalidad.",
+  "made": "Hecha para el momento en que te duele la cabeza",
+  "t1": [
+   "Que el tiempo no te tome por sorpresa",
+   "La presión del aire de las próximas horas, justo donde estás. Mira cuándo baja y cuándo se estabiliza.",
+   "MigraCue muestra cómo baja la presión del aire en las próximas horas"
+  ],
+  "t2": [
+   "Y después, acuéstate",
+   "Un gesto y la crisis queda guardada. La pantalla se queda oscura y quieta, con lo que a ti te ayuda escrito en ella.",
+   "La pantalla oscura de descanso de MigraCue: Guardado. Ya puedes descansar."
+  ],
+  "t3": [
+   "¿Te duele demasiado para escribir? Dilo",
+   "Basta una frase. Revisas lo que ha entendido y guardas.",
+   "MigraCue muestra lo que ha entendido de una sola frase hablada"
+  ],
+  "t4": [
+   "Tus desencadenantes, por fin claros",
+   "Contados a partir de tus propios días, no de una lista de internet.",
+   "La pantalla Estadísticas de MigraCue con los desencadenantes principales"
+  ],
+  "t5": [
+   "Tu médico, al día",
+   "Días de migraña, medicamentos, lo que te ayudó y tus preguntas, en una sola hoja.",
+   "El resumen de migraña de una página para el médico"
+  ],
+  "t6": [
+   "Sin anuncios. Sin cuenta. Sin líos.",
+   "Tu diario se guarda en tu iPhone. Tu voz se convierte en texto en el propio teléfono y la grabación nunca se conserva. Durante los días gratis o con una suscripción puedes exportarlo o borrarlo todo en Ajustes."
+  ],
+  "guides_h": "Guías que se pueden leer con dolor de cabeza",
+  "guides_p": "La respuesta va primero, las fuentes van al final y puedes bajar la luz de la página. {n} guías, escritas para España y Latinoamérica.",
+  "print_h": "¿Prefieres el papel? Imprime estas hojas",
+  "faq_h": "Antes de instalarla",
+  "faq": [
+   [
+    "¿Cuánto cuesta MigraCue?",
+    "Puedes usarlo todo gratis durante 5 días, sin dar datos de pago. Después MigraCue necesita una suscripción: {month} al mes o {year} al año en España; en otros países, el App Store te muestra el precio. Se renueva hasta que la canceles en tu cuenta del App Store, al menos 24 horas antes de que termine el periodo."
+   ],
+   [
+    "¿Predice mi próxima migraña?",
+    "No, y desconfía de cualquier cosa que diga que puede. MigraCue muestra la presión del aire de las próximas horas y lo que tu propio diario tiene en común con crisis anteriores. También hay una previsión del día con IA, opcional. Está apagada hasta que tú la activas, y es una estimación, no una predicción médica."
+   ],
+   [
+    "¿Dónde se guarda mi diario?",
+    "En tu iPhone. No hay cuenta ni inicio de sesión, y nosotros no tenemos ninguna copia de tu diario. La app cuenta el uso de forma anónima, nunca los detalles de tus registros, y puedes desactivarlo."
+   ],
+   [
+    "¿Puedo traer mi diario anterior?",
+    "Sí, si la otra app puede exportar un archivo CSV. MigraCue lee la exportación de Migraine Buddy y otros archivos de diario con una fila de encabezados, y te enseña lo que ha encontrado antes de añadir nada."
+   ],
+   [
+    "¿Hay versión para Android o Apple Watch?",
+    "No. MigraCue funciona en iPhone con iOS 18 o posterior. Si necesitas otra cosa, nuestra [lista para elegir una app de migraña](/diary/choose-a-migraine-tracker-app/) y las [hojas gratis para imprimir](/printables/) sirven sin ella."
+   ]
+  ]
+ },
+ "art": {
+  "here": "Estás aquí",
+  "updated": "Actualizado: {date}",
+  "min": "{n} min de lectura",
+  "sources_n": "{n} fuentes",
+  "toc": "En esta página",
+  "questions": "Preguntas frecuentes",
+  "short": "La respuesta corta",
+  "sources": "Fuentes",
+  "source": "Fuente {n}",
+  "end": "Esta guía es información general, no consejo médico, y no puede decirte qué tienes. Habla de tu caso con un médico o en la farmacia. Si tienes un dolor de cabeza repentino e intenso, o debilidad, confusión o dificultad para hablar que no tenías, llama al 112 en España, al 911 en México, o al número de emergencias de tu país.",
+  "how": "Cómo escribimos y comprobamos nuestras guías",
+  "next": "Sigue leyendo",
+  "all": "Todas las guías: {topic}",
+  "print_t": "{name}, gratis para imprimir",
+  "print_1": "A4, una página, sin registro.",
+  "print_n": "A4, {n} páginas, sin registro.",
+  "open_pdf": "Abrir el PDF",
+  "hub_title": "{topic}: {n} guías claras | MigraCue",
+  "preview": "Vista previa de la hoja para imprimir: {name}"
+ },
+ "prints": {
+  "title": "Diario de migraña para imprimir y otras hojas gratis (PDF)",
+  "desc": "Cinco hojas gratis sobre la migraña en A4: diario mensual, registro de crisis, prueba de desencadenantes, plan de acción y hoja para el médico. Sin registro.",
+  "h1": "Hojas gratis sobre la migraña para imprimir",
+  "lead": "Cinco hojas en tamaño A4. Sin registro y sin dar tu correo. Imprime las que quieras y compártelas con quien las necesite.",
+  "which": "¿Cuál necesito?",
+  "which_p": "Empieza por el [diario de migraña](/diary/migraine-diary-printable/) si nunca has llevado uno. El registro de crisis es para un especialista, una aseguradora o tu trabajo, porque recoge lo que cada crisis te impidió hacer. La [prueba de desencadenantes](/triggers/find-your-migraine-triggers/) viene más tarde, cuando ya tengas uno o dos meses en papel. Rellena el [plan de acción](/relief/migraine-action-plan/) en un día bueno, y la [hoja para el médico](/relief/migraine-doctor-appointment/) la noche antes de la consulta.",
+  "items": {
+   "migraine-diary": [
+    "Diario de migraña",
+    "Un calendario mensual y una hoja para anotar las crisis."
+   ],
+   "migraine-log": [
+    "Registro de crisis",
+    "Lo que cada crisis te impidió hacer, para un especialista o para tu trabajo."
+   ],
+   "migraine-triggers": [
+    "Prueba de desencadenantes",
+    "Cuenta aciertos y fallos de tus sospechosos."
+   ],
+   "migraine-action-plan": [
+    "Plan de acción",
+    "Se escribe en un día bueno, para el malo."
+   ],
+   "doctor-visit": [
+    "Hoja para el médico",
+    "Tres meses en una página, con preguntas."
+   ]
+  }
+ },
+ "about": {
+  "title": "Acerca de MigraCue y de cómo escribimos las guías",
+  "desc": "Quién hace MigraCue, cómo se escriben y comprueban las guías sobre migraña de este sitio, qué no pueden hacer y cómo avisarnos de un error.",
+  "crumb": "Acerca de",
+  "h1": "Acerca de MigraCue",
+  "p1": "{app} es un diario de migraña independiente para iPhone. La idea es pequeña: el día que te duele la cabeza, un diario debería llevarte un segundo, y el resto puede esperar.",
+  "h_how": "Cómo se escriben las guías",
+  "how_p": "Hacemos apps, no somos médicos, y ningún médico ha revisado estas páginas. Por eso nos ceñimos a lo que otros ya han comprobado:",
+  "how_li": [
+   "Las afirmaciones médicas y meteorológicas llevan un número pequeño que conduce a la fuente, al final de la página: organismos de salud, sociedades médicas y estudios publicados. La mayoría de las fuentes están en inglés.",
+   "Si los estudios no coinciden, lo decimos. Si un estudio era pequeño, también.",
+   "Las guías se redactan y se traducen con ayuda de IA. Antes de publicar una página, comparamos sus afirmaciones con el texto de las fuentes que cita.",
+   "Esta versión en español es una adaptación de nuestras guías en inglés. Todavía no la ha revisado ningún hablante nativo con formación médica. Si una frase te suena mal, dínoslo.",
+   "No escribimos historias de usuarios, valoraciones ni citas que nadie ha dicho. Los ejemplos se presentan como ejemplos."
+  ],
+  "h_cant": "Lo que no pueden hacer",
+  "cant_p": "Una página web no puede explorarte. Las guías pueden ayudarte a preparar una consulta médica, no sustituirla. Si tienes un dolor de cabeza repentino e intenso, o debilidad, confusión o dificultad para hablar que no tenías, llama al 112 en España, al 911 en México, o al número de emergencias de tu país.",
+  "h_own": "Nuestro propio interés",
+  "own_p": "Ganamos dinero cuando alguien se suscribe a MigraCue. Todas las guías están pensadas para servir sin la app, y hay [hojas gratis para imprimir](/printables/) si prefieres el papel.",
+  "h_data": "Lo que este sitio sabe de ti",
+  "data_p": "Nada que recojamos nosotros. Aquí no hay cookies, ni anuncios, ni herramientas de análisis. Si bajas la luz de la página, esa elección se recuerda en tu propio navegador. El sitio está alojado en GitHub, que ve los datos técnicos que ve cualquier servidor web, como tu dirección IP.",
+  "h_err": "¿Has encontrado un error?",
+  "err_p": "Escribe a {mail}. No incluyas datos de salud que no quieras compartir."
+ },
+ "fig": {
+  "days": [
+   "Lun",
+   "Mar",
+   "Mié",
+   "Jue",
+   "Vie",
+   "Sáb",
+   "Dom"
+  ],
+  "week_starts": "Mon",
+  "migraine": "migraña",
+  "headache": "dolor",
+  "clear": "despejado",
+  "medicine": "medicamento",
+  "h5": "5 h de sueño",
+  "ache": "dolor",
+  "foggy": "embotado",
+  "one_attack": "una crisis",
+  "month_alt": "Calendario del mes de ejemplo con 6 días de migraña, otros 3 días de dolor de cabeza y 7 días con medicamento",
+  "month_cap": "El mes inventado, en forma de calendario. Cuatro de las cinco crisis empezaron tras una noche de 5 a 5 horas y media de sueño.",
+  "count_alt": "Una semana de ejemplo: 4 días de dolor de cabeza, 2 días de migraña, 3 días con medicamento",
+  "count_cap": "La misma semana, contada de cuatro maneras. La pastilla pequeña marca un día con medicamento. El viernes no hubo dolor de cabeza, pero tampoco fue un día despejado.",
+  "noon": "mediodía",
+  "midnight": "medianoche",
+  "down": "baja",
+  "pres_alt": "Curva de ejemplo: la presión baja unos 9 hPa entre el mediodía y la medianoche",
+  "pres_cap": "Un día inventado en el que pasa una borrasca (un centro de bajas presiones). El valor en sí es corriente. Lo que llama la atención es la caída entre el mediodía y la medianoche.",
+  "std": "estándar a nivel del mar",
+  "small": "un estudio pequeño",
+  "gauge_alt": "Escala de presión en hPa: estándar a nivel del mar, 1013; la mayoría de las crisis de un estudio pequeño, entre 1003 y 1007",
+  "gauge_cap": "La presión de todos los días a nivel del mar, en una sola escala. La franja naranja es donde 34 pacientes de un estudio japonés pequeño anotaron la mayoría de sus crisis. No es una zona de peligro demostrada.",
+  "late": "Comida tarde, {n} días",
+  "ontime": "Comida a su hora, {n} días",
+  "followed": "después hubo crisis",
+  "nothing": "no pasó nada",
+  "two_alt": "Comida tarde: 5 crisis en 14 días, 36 por ciento. Comida a su hora: 6 crisis en 42 días, 14 por ciento",
+  "two_cap": "Las ocho semanas de Dana. Hubo más crisis tras las comidas a su hora, pero lo que cuenta es la proporción, y es mucho más alta cuando come tarde.",
+  "phases": [
+   [
+    "Pródromo",
+    "de horas a unos días antes",
+    "bostezos, antojos, cuello rígido, cansancio"
+   ],
+   [
+    "Aura",
+    "de 5 a 60 minutos",
+    "zigzags, puntos ciegos, hormigueo"
+   ],
+   [
+    "Dolor",
+    "de 4 a 72 horas, sin tratar",
+    "latidos, náuseas, molestan la luz y el ruido"
+   ],
+   [
+    "Resaca",
+    "hasta 48 horas",
+    "cansancio, mente espesa, cuerpo dolorido"
+   ]
+  ],
+  "ph_alt": "Las cuatro fases de una crisis de migraña con su duración habitual",
+  "ph_cap": "No está a escala. La mayoría de la gente no tiene aura, y las fases pueden solaparse, repetirse o faltar.",
+  "aura": [
+   "inicio",
+   "10 minutos",
+   "20 minutos",
+   "se va"
+  ],
+  "aura_alt": "Un aura visual que empieza como un punto pequeño, crece hasta formar un arco en zigzag y se desvanece",
+  "aura_cap": "Un ejemplo de cómo puede crecer un aura visual. Avanza durante unos minutos y luego se va. Un ictus (derrame cerebral) suele llegar de golpe.",
+  "med": [
+   "Triptán",
+   "Analgésico simple",
+   "Combinación",
+   "Cualquier medicamento"
+  ],
+  "n_days": "{n} días",
+  "med_line": "La línea negra: a partir de aquí se considera uso excesivo.",
+  "med_alt": "Triptán 6 días, analgésico simple 8 días, combinación 3 días; en total, 15 días con medicamento",
+  "med_cap": "El mes inventado del texto. Cada medicamento se queda por debajo de su línea. Los días con algún medicamento, sea cual sea, no."
+ },
+ "pdf": {
+  "foot1": "Gratis, de {app}, {url}",
+  "foot2": "Para tus propias notas. No es consejo médico.",
+  "name": "Nombre",
+  "month": "Mes y año",
+  "letters": "B D M",
+  "d_h": "Diario de migraña",
+  "d_p": "Cada noche, rodea una letra: B bien, día despejado; D dolor de cabeza; M migraña. Rellena el circulito si tomaste algo para el dolor.",
+  "med": "med.",
+  "d_sum": [
+   "D + M, días de dolor de cabeza",
+   "M, días de migraña",
+   "Días con medicamento",
+   "B, días despejados"
+  ],
+  "n_h": "Notas de las crisis",
+  "n_p": "Una línea por crisis. Mientras dura, escribe solo la hora de inicio y lo que has tomado. Completa la línea al día siguiente.",
+  "n_th": [
+   "Fecha",
+   "De qué hora a qué hora",
+   "Peor momento",
+   "Además (náuseas, luz, ruido, aura)",
+   "Qué tomé y a qué hora",
+   "2 horas después",
+   "Qué fue distinto ese día"
+  ],
+  "n_key": "Peor momento: leve, sigues con lo tuyo. Moderado, bajas el ritmo. Intenso, tienes que parar. Dos horas después: mejor, igual o peor.",
+  "n_next": "Para mi próxima consulta",
+  "l_h": "Registro de crisis de migraña",
+  "l_p": "Una fila por crisis, escrita el mismo día o al siguiente. Las horas exactas y los hechos sencillos valen más que las palabras fuertes.",
+  "l_th": [
+   "Fecha",
+   "Inicio, fin",
+   "Tiempo que me quitó",
+   "Qué tuve que dejar o me perdí (trabajo, conducir, cuidar de otros)",
+   "Síntomas",
+   "Medicamento, resultado",
+   "Quién lo vio"
+  ],
+  "l_cell": [
+   "en cama ____ a ____",
+   "horas sin trabajar ____",
+   "escrito el _________"
+  ],
+  "l_sym": [
+   "náuseas, vómitos",
+   "luz, ruido",
+   "aura"
+  ],
+  "y_h": "El año en una página",
+  "y_p": "Copia aquí los totales al final de cada mes. Mejor dejar un mes en blanco que inventarlo.",
+  "y_th": [
+   "Mes",
+   "Crisis de migraña",
+   "Crisis en las que tuve que acostarme",
+   "Horas perdidas",
+   "Días de trabajo perdidos o acortados",
+   "Días con medicamento"
+  ],
+  "months": [
+   "Enero",
+   "Febrero",
+   "Marzo",
+   "Abril",
+   "Mayo",
+   "Junio",
+   "Julio",
+   "Agosto",
+   "Septiembre",
+   "Octubre",
+   "Noviembre",
+   "Diciembre"
+  ],
+  "y_own": "Con mis palabras: qué le hace a mi día una crisis intensa típica",
+  "y_doc": "Consultas y tratamientos de este año (fecha, lugar, qué cambió)",
+  "t_h": "Prueba de desencadenantes",
+  "t_p": "Elige dos o tres sospechosos, no todos. Cuenta durante al menos dos meses, en los días buenos y en los malos.",
+  "t_th": [
+   "Sospechoso",
+   "Días con él",
+   "… y después migraña",
+   "Días sin él",
+   "… y después migraña",
+   "Mi veredicto"
+  ],
+  "t_rows": [
+   "Noche corta, menos de 6 horas",
+   "Dormir de más, más de 9 horas",
+   "Comida saltada o tarde",
+   "Día de estrés",
+   "Primer día libre tras el estrés",
+   "Bajada de presión o tormenta",
+   "Día de calor",
+   "Luz fuerte o reflejos",
+   "Olor fuerte",
+   "Menos agua de lo normal",
+   "Más cafeína de lo normal",
+   "Menos cafeína de lo normal",
+   "Alcohol",
+   "Menstruación, día -2 a +3",
+   "Ejercicio intenso",
+   "Viaje o cambio de hora",
+   "Un alimento del que sospecho:",
+   "Otra cosa:"
+  ],
+  "t_read": "Cómo leerla",
+  "t_r1": "Divide cada pareja. Si 4 de 10 días con el sospechoso acabaron en migraña (40 por ciento), pero solo 5 de 50 días sin él (10 por ciento), merece una segunda mirada. Si los dos números son parecidos, seguramente es inocente, por mucha cara de culpable que tenga.",
+  "t_r2": "«Después» significa el mismo día o el siguiente. Los antojos, los bostezos y el cuello rígido pueden ser la crisis que ya empieza, no su causa.",
+  "p_h": "Mi plan para la migraña",
+  "p_p": "Rellénalo en un día bueno; la parte de los medicamentos, con tu médico o farmacéutico. Ponlo donde lo encuentres con un solo ojo abierto.",
+  "p_on": "Rellenado el",
+  "p_box": [
+   "1. Mis primeras señales",
+   "2. Lo primero que hago",
+   "3. Medicamentos acordados con mi médico",
+   "4. Lo que lo hace llevadero",
+   "5. Quién se hace cargo",
+   "6. Llamar a mi médico si"
+  ],
+  "p_th": [
+   "Nombre",
+   "Cuándo lo tomo",
+   "Si no me ayuda",
+   "Máximo de días al mes"
+  ],
+  "p_bear": [
+   "habitación oscura",
+   "compresa fría",
+   "agua",
+   "antifaz",
+   "silencio",
+   "algo pequeño de comer"
+  ],
+  "p_who": [
+   "Niños o mascotas",
+   "Trabajo",
+   "Alguien que esté pendiente de mí"
+  ],
+  "p_call": [
+   "dura más de 72 horas",
+   "no logro retener líquidos",
+   "las crisis son más frecuentes o cambian"
+  ],
+  "p_phone": "Teléfono",
+  "p_911": "Emergencias (112 en España, 911 en México, o mi número local) o urgencias",
+  "p_911p": "Dolor de cabeza repentino y explosivo, o el peor de mi vida. Debilidad, entumecimiento, confusión, o dificultad para hablar o ver que no tenía antes. Fiebre con rigidez de cuello, o un dolor de cabeza intenso con fiebre. Después de un golpe en la cabeza. Convulsiones o desmayo.",
+  "v_h": "Para mi médico",
+  "v_p": "Una página sobre mis últimos tres meses. Llévala contigo y entrégala al empezar.",
+  "v_on": "Consulta del",
+  "v_3": "Mis últimos tres meses",
+  "v_m": "Mes {n}",
+  "v_rows": [
+   "Días de migraña",
+   "Otros días de dolor de cabeza",
+   "Días con medicamentos para el dolor",
+   "Días que perdí o tuve que acortar"
+  ],
+  "v_typ": "Una crisis típica",
+  "v_typ_l": [
+   "Dónde me duele",
+   "Cuánto dura",
+   "Qué más noto",
+   "Qué no puedo hacer"
+  ],
+  "v_sus": "Qué sospecho que la desencadena",
+  "v_take": "Qué tomo o he probado",
+  "v_th": [
+   "Medicamento o tratamiento",
+   "Con qué frecuencia",
+   "¿Ayudó?",
+   "Efectos secundarios"
+  ],
+  "v_q": "Preguntas para la consulta",
+  "v_qs": [
+   "¿Mis crisis encajan con la migraña, o también con otra cosa?",
+   "¿Cuántos días de medicamento al mes son seguros para mí?",
+   "¿Ha llegado el momento de un tratamiento preventivo?",
+   "¿Qué tomo primero, y qué hago si no funciona?",
+   "¿Qué efectos secundarios son motivo para llamar a la consulta?"
+  ],
+  "v_own": "Mis propias preguntas"
+ },
+ "nf": {
+  "title": "Página no encontrada | MigraCue",
+  "h1": "Esta página no está aquí",
+  "p": "Prueba con uno de los temas de arriba o vuelve al [inicio](/)."
+ },
+ "feed": "Guías claras sobre migraña, clima, desencadenantes y diarios.",
+ "cta": {
+  "slide": [
+   "Guarda una crisis con un gesto",
+   "Desliza a la derecha y la migraña queda guardada. La pantalla se queda oscura y quieta para que descanses. Los detalles pueden esperar a mañana.",
+   "La pantalla de inicio de MigraCue con un control deslizante: a la izquierda, un día despejado; a la derecha, una migraña"
+  ],
+  "pressure": [
+   "Mira la presión de las próximas horas",
+   "MigraCue muestra cuándo baja la presión y cuándo se estabiliza donde estás, junto a tus propios días de migraña.",
+   "La vista de presión de MigraCue: una curva que baja de 1009 a 1003 hPa a las 18:00"
+  ],
+  "triggers": [
+   "Que tus propios días señalen a los sospechosos",
+   "MigraCue cuenta los desencadenantes que más aparecen en tu diario, también por hora del día, día de la semana y presión del aire.",
+   "La pantalla Estadísticas de MigraCue con el estrés, dormir mal y el tiempo como desencadenantes principales"
+  ],
+  "doctor": [
+   "Una sola hoja que tu médico sí leerá",
+   "Días de migraña, medicamentos, lo que te ayudó y tus propias preguntas, todo listo para imprimir o enviar.",
+   "El resumen de migraña de una página de MigraCue, con un calendario día por día"
+  ],
+  "voice": [
+   "¿Te duele demasiado para escribir? Dilo",
+   "Cuenta lo que pasó en una frase. MigraCue rellena la hora, el lugar del dolor, los síntomas y el medicamento. Tú lo revisas y lo guardas.",
+   "MigraCue muestra lo que ha entendido: migraña, desde las 8:00, intensa, sien izquierda"
+  ],
+  "rest": [
+   "Guárdala y suelta el teléfono",
+   "Un gesto guarda la crisis y deja la pantalla oscura y quieta. Tu plan de alivio está ahí mismo si lo necesitas.",
+   "La pantalla oscura de descanso de MigraCue: Guardado. Ya puedes descansar."
+  ],
+  "import": [
+   "Trae tu diario anterior",
+   "MigraCue lee la exportación CSV de Migraine Buddy y otros archivos de diario, y te enseña lo que ha encontrado antes de añadir nada.",
+   "La pantalla de importación de MigraCue: 472 migrañas encontradas"
+  ],
+  "where": [
+   "Toca donde te duele",
+   "Una pregunta corta cada vez, y puedes parar cuando quieras. La crisis ya está guardada.",
+   "La cabeza de MigraCue con un punto rojo en la sien izquierda"
+  ],
+  "sleep": [
+   "Mira tus noches junto a tus días de migraña",
+   "Si le das permiso, MigraCue lee tu sueño de la app Salud de Apple y muestra lo que tu diario cuenta sobre las noches cortas.",
+   "Una nota en MigraCue: dormir poco se relaciona con la intensidad"
+  ],
+  "medicine": [
+   "¿Ayudó? Responde con un toque",
+   "Después de un medicamento, MigraCue pregunta: mejor, igual o peor. Con el tiempo ves cuál funciona y con qué frecuencia.",
+   "MigraCue pregunta qué tal funcionó un medicamento: mejor, igual o peor"
+  ]
+ }
+}

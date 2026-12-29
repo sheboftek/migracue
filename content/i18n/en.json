@@ -1,0 +1,547 @@
+{
+ "paths": {
+  "weather": "weather",
+  "triggers": "triggers",
+  "diary": "diary",
+  "symptoms": "symptoms",
+  "relief": "relief",
+  "printables": "printables",
+  "about": "about"
+ },
+ "app_name": "Migraine Tracker - MigraCue",
+ "tagline": "Migraine Tracker",
+ "price": "Free for 5 days, then {month} a month or {year} a year.",
+ "bar": "5 days free, then a subscription",
+ "view": "View",
+ "close": "Close",
+ "skip": "Skip to the text",
+ "guides": "Guides",
+ "printables": "Printables",
+ "dim": "Dim the lights",
+ "lights_on": "Lights on",
+ "get_app": "Get the app",
+ "get_long": "Get MigraCue for iPhone",
+ "ios": "iOS 18 or later.",
+ "foot_app": "{app} is an iPhone migraine diary for the bad days.",
+ "foot_med": "MigraCue is for wellness and information. It is not a medical device and does not diagnose, treat, cure or prevent any condition.",
+ "foot_print": "Free to print",
+ "foot_about": "About and how we write",
+ "foot_privacy": "Privacy policy",
+ "foot_terms": "Terms of use",
+ "foot_contact": "Contact",
+ "language": "Language",
+ "hubs": {
+  "weather": {
+   "name": "Weather",
+   "title": "Weather and migraine",
+   "h1": "Weather and migraine",
+   "desc": "Barometric pressure, storms, heat and altitude: what studies really found about weather and migraine, and how to check it against your own days.",
+   "intro": "Half the internet swears by the barometer, the other half calls it a myth. The studies sit in between. These guides show what is known, what isn't, and how to find out if your head reacts to weather."
+  },
+  "triggers": {
+   "name": "Triggers",
+   "title": "Migraine triggers",
+   "h1": "Migraine triggers",
+   "desc": "Food, sleep, stress, hormones, light and more: which migraine triggers have real evidence behind them, and how to test yours without giving up everything.",
+   "intro": "Most trigger lists are long enough to ban life itself. Start here to find the two or three that matter for you, and to let the innocent ones go."
+  },
+  "diary": {
+   "name": "Diary",
+   "title": "Migraine diary",
+   "h1": "Keeping a migraine diary",
+   "desc": "How to keep a migraine diary that a doctor can use: what to write down, a free printable, a worked example, logs for VA claims and choosing an app.",
+   "intro": "A diary only helps if you can keep it on the bad days too. These guides cut it down to what is worth writing, on paper or on a phone."
+  },
+  "symptoms": {
+   "name": "Symptoms",
+   "title": "Migraine symptoms",
+   "h1": "Migraine symptoms and phases",
+   "desc": "What happens before, during and after a migraine attack, how long it lasts, how it differs from other headaches, and which signs need an emergency room.",
+   "intro": "An attack starts before the pain and ends after it. Knowing the order helps you act early, and helps you spot the few signs that are not migraine."
+  },
+  "relief": {
+   "name": "Relief",
+   "title": "Migraine relief",
+   "h1": "Getting through it, and getting help",
+   "desc": "What to do during a migraine, how to judge your medicine, how to prepare a doctor's visit, and your rights at work in the US: FMLA and the ADA.",
+   "intro": "What to do in the first ten minutes, how to tell whether a medicine works, and how to get a doctor, a boss or HR on your side."
+  }
+ },
+ "home": {
+  "title": "{app}: Diary App for iPhone",
+  "desc": "Migraine tracker for iPhone: save a migraine with one slide or by voice, see when the pressure drops, find your triggers and bring one page to your doctor.",
+  "ld": "iPhone migraine diary: log with one slide or by voice, air pressure for the hours ahead, triggers from your own diary, one page for the doctor.",
+  "h1": "Stay [ahead] of your migraine.",
+  "lead": "{app} is the iPhone migraine diary you can use on a bad day. One slide saves the attack. The details can wait until your head is quiet.",
+  "qr": "On a computer? Point your iPhone camera here.",
+  "qr_alt": "QR code for MigraCue on the App Store",
+  "art_alt": "A woman with red hair and the little cloud Nimbus sit on cushions, eyes closed, calm",
+  "try_h": "How's your head today?",
+  "try_p": "This is how you log in MigraCue. Try it here: left for a clear day, right for a migraine.",
+  "clear": "Clear",
+  "migraine": "Migraine",
+  "try_aria": "Slide left for a clear day, right for a migraine",
+  "demo": "Only a demo. This page saves nothing.",
+  "severe": "Severe",
+  "moderate": "Moderate",
+  "mild": "Mild",
+  "clearday": "Clear day",
+  "letgo": "Let go to save",
+  "saved": "Saved. You can rest now.",
+  "whole": "That is the whole log.",
+  "back": "Turn the lights back on",
+  "clear1": "A clear day. Those count too.",
+  "clear2": "Clear days show what your normal looks like.",
+  "made": "Made for the moment your head hurts",
+  "t1": [
+   "Outsmart the weather",
+   "Air pressure for the hours ahead, right where you are. See when it falls and when it settles.",
+   "MigraCue shows the pressure falling from 1009 to 1003 hPa by 6 PM"
+  ],
+  "t2": [
+   "Then lie down",
+   "One slide and the attack is saved. The screen goes dark and still, with what helps you written on it.",
+   "The dark resting screen of MigraCue: Saved. You can rest now."
+  ],
+  "t3": [
+   "Too sore to type? Just say it",
+   "One sentence is enough. You check what it heard, then save.",
+   "MigraCue shows what it heard from one spoken sentence"
+  ],
+  "t4": [
+   "Your triggers, finally clear",
+   "Counted from your own days, not from a list on the internet.",
+   "The Insights screen in MigraCue with the top triggers"
+  ],
+  "t5": [
+   "Your doctor, up to speed",
+   "Migraine days, medicines, what helped and your questions on one page.",
+   "The one-page migraine summary for a doctor"
+  ],
+  "t6": [
+   "No ads. No login. No fuss.",
+   "Your diary is kept on your iPhone. Your voice is turned into text on the phone and the recording is never kept. During the free days or with a subscription you can export or delete everything in Settings."
+  ],
+  "guides_h": "Guides that respect a sore head",
+  "guides_p": "The answer comes first, the sources are at the end, and you can dim the page. {n} guides, written for the US.",
+  "print_h": "Prefer paper? Print these",
+  "faq_h": "Before you install",
+  "faq": [
+   [
+    "What does MigraCue cost?",
+    "You can use everything free for 5 days, without entering payment details. After that MigraCue needs a subscription: {month} a month or {year} a year in the US. It renews until you cancel in your App Store account, at least 24 hours before the period ends."
+   ],
+   [
+    "Does it predict my next migraine?",
+    "No, and be careful with anything that says it can. MigraCue shows the air pressure for the hours ahead and what your own diary has in common with past attacks. There is also an optional AI outlook for the day. It stays off until you turn it on, and it is an estimate, not a medical prediction."
+   ],
+   [
+    "Where is my diary kept?",
+    "On your iPhone. There is no account and no login, and we have no copy of your diary. The app counts anonymous usage, never the details of your entries, and you can switch that off."
+   ],
+   [
+    "Can I bring my old diary?",
+    "Yes, if the other app can export a CSV file. MigraCue reads the export of Migraine Buddy and other diary files with a header row, and shows what it found before anything is added."
+   ],
+   [
+    "Is there an Android or Apple Watch version?",
+    "No. MigraCue runs on iPhone with iOS 18 or later. If you need something else, our [checklist for choosing a tracker](/diary/choose-a-migraine-tracker-app/) and the [free printables](/printables/) work without it."
+   ]
+  ]
+ },
+ "art": {
+  "here": "You are here",
+  "updated": "Updated {date}",
+  "min": "{n} minute read",
+  "sources_n": "{n} sources",
+  "toc": "On this page",
+  "questions": "Common questions",
+  "short": "The short answer",
+  "sources": "Sources",
+  "source": "Source {n}",
+  "end": "This guide is general information, not medical advice, and it can't tell you what you have. Talk to a doctor or pharmacist about your own case. For a sudden, severe headache or new weakness, confusion or trouble speaking, call 911.",
+  "how": "How we write and check our guides",
+  "next": "Read next",
+  "all": "All guides: {topic}",
+  "print_t": "{name}, free to print",
+  "print_1": "US Letter, one page, no sign-up.",
+  "print_n": "US Letter, {n} pages, no sign-up.",
+  "open_pdf": "Open the PDF",
+  "hub_title": "{topic}: {n} plain guides | MigraCue",
+  "preview": "Preview of the printable: {name}"
+ },
+ "prints": {
+  "title": "Free Migraine Printables: Diary, Log, Triggers (PDF)",
+  "desc": "Five free migraine printables in US Letter: a monthly diary, an attack log, a trigger check, an action plan and a page for your doctor. No sign-up.",
+  "h1": "Free migraine printables",
+  "lead": "Five sheets in US Letter size. No sign-up, no email. Print as many as you like and share them with whoever needs one.",
+  "which": "Which one do I need?",
+  "which_p": "Start with the [migraine diary](/diary/migraine-diary-printable/) if you have never tracked before. Veterans and people with FMLA papers usually need the [attack log](/diary/migraine-log-for-va-claim/), because it records what each attack stopped you from doing. The [trigger check](/triggers/find-your-migraine-triggers/) comes later, once you have a month or two on paper. Fill in the [action plan](/relief/migraine-action-plan/) on a good day, and the [doctor page](/relief/migraine-doctor-appointment/) the evening before your visit.",
+  "items": {
+   "migraine-diary": [
+    "Migraine diary",
+    "A month grid and a sheet for attack notes."
+   ],
+   "migraine-log": [
+    "Attack log",
+    "For a VA claim, FMLA papers or a specialist."
+   ],
+   "migraine-triggers": [
+    "Trigger check",
+    "Count hits and misses for your suspects."
+   ],
+   "migraine-action-plan": [
+    "Action plan",
+    "Written on a good day, for the bad one."
+   ],
+   "doctor-visit": [
+    "Doctor visit page",
+    "Three months on one page, with questions."
+   ]
+  }
+ },
+ "about": {
+  "title": "About MigraCue and How We Write Our Guides",
+  "desc": "Who makes MigraCue, how the migraine guides on this site are written and checked, what they can't do, and how to report a mistake.",
+  "crumb": "About",
+  "h1": "About MigraCue",
+  "p1": "{app} is an independent iPhone migraine diary. The idea is small: on the day your head hurts, a diary should take one second, and the rest can wait.",
+  "h_how": "How the guides are written",
+  "how_p": "We are app makers, not doctors, and no doctor has reviewed these pages. So we stick to what others have already checked:",
+  "how_li": [
+   "Medical, legal and weather statements carry a small number that leads to the source at the end of the page: health agencies, medical societies, federal regulations and published studies.",
+   "If studies disagree, we say so. If a study was small, we say that too.",
+   "Guides are drafted with the help of AI. Before a page goes online, its statements are compared with the text of the sources it names.",
+   "We do not write user stories, ratings or quotes that nobody said. Examples are called examples."
+  ],
+  "h_cant": "What they can't do",
+  "cant_p": "A web page can't examine you. The guides can help you prepare for a doctor's visit, not replace it. For a sudden, severe headache or new weakness, confusion or trouble speaking, call 911.",
+  "h_own": "Our own interest",
+  "own_p": "We earn money when people subscribe to MigraCue. Every guide is meant to work without the app, and there are [free printables](/printables/) if you like paper better.",
+  "h_data": "What this site knows about you",
+  "data_p": "Nothing we collect. There are no cookies, no ads and no analytics here. Your choice to dim the lights is remembered in your own browser. The site is hosted by GitHub, which sees the technical data every web server sees, such as your IP address.",
+  "h_err": "Found a mistake?",
+  "err_p": "Write to {mail}. Please leave out health details you don't want to share."
+ },
+ "fig": {
+  "days": [
+   "Sun",
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat"
+  ],
+  "week_starts": "Sun (use Mon where the market's calendars start on Monday)",
+  "migraine": "migraine",
+  "headache": "headache",
+  "clear": "clear",
+  "medicine": "medicine",
+  "h5": "5 h sleep",
+  "ache": "ache",
+  "foggy": "foggy",
+  "one_attack": "one attack",
+  "month_alt": "Calendar of the example month with 6 migraine days, 3 other headache days and 7 medicine days",
+  "month_cap": "The invented month as a calendar. Four of the five attacks began after a night of 5 to 5½ hours.",
+  "count_alt": "One example week: 4 headache days, 2 migraine days, 3 medicine days",
+  "count_cap": "The same week, counted four ways. The small pill marks a day with medicine. Friday had no headache, but it wasn't a clear day either.",
+  "noon": "noon",
+  "midnight": "midnight",
+  "down": "down",
+  "pres_alt": "Example curve: pressure falls by about 9 hPa between noon and midnight",
+  "pres_cap": "An invented day with a passing low. The level itself is ordinary. What stands out is the fall between noon and midnight.",
+  "std": "sea-level standard",
+  "small": "one small study",
+  "gauge_alt": "Pressure scale from 29 to 30.75 inHg: standard at sea level 29.92, most attacks in one small study between 29.62 and 29.74",
+  "gauge_cap": "Everyday sea-level pressure on one scale. The orange strip is where 34 patients in a small Japanese study noted most of their attacks. It isn't a proven danger zone.",
+  "late": "Late lunch, {n} days",
+  "ontime": "Lunch on time, {n} days",
+  "followed": "an attack followed",
+  "nothing": "nothing happened",
+  "two_alt": "Late lunch: 5 attacks on 14 days, 36 percent. Lunch on time: 6 attacks on 42 days, 14 percent",
+  "two_cap": "Dana's eight weeks. More attacks followed lunches on time, but the share is what counts, and it is much higher after a late lunch.",
+  "phases": [
+   [
+    "Prodrome",
+    "hours to a few days before",
+    "yawning, cravings, stiff neck, tired"
+   ],
+   [
+    "Aura",
+    "5 to 60 minutes",
+    "zigzags, blind spots, tingling"
+   ],
+   [
+    "Headache",
+    "4 to 72 hours, untreated",
+    "throbbing, nausea, light and sound hurt"
+   ],
+   [
+    "Postdrome",
+    "up to 48 hours",
+    "tired, foggy, sore"
+   ]
+  ],
+  "ph_alt": "The four phases of a migraine attack with their usual length",
+  "ph_cap": "Not drawn to scale. Most people don't get an aura, and phases can overlap, repeat or be missing.",
+  "aura": [
+   "start",
+   "10 minutes",
+   "20 minutes",
+   "gone"
+  ],
+  "aura_alt": "A visual aura that starts as a small spot, grows into a zigzag arc and fades",
+  "aura_cap": "One example of how a visual aura can grow. It builds over minutes and then clears. A stroke usually hits all at once.",
+  "med": [
+   "Triptan",
+   "Single painkiller",
+   "Combination",
+   "Any medicine at all"
+  ],
+  "n_days": "{n} days",
+  "med_line": "The black line: from here on it counts as overuse.",
+  "med_alt": "Triptan 6 days, single painkiller 8 days, combination 3 days, together 15 days with medicine",
+  "med_cap": "The made-up month from the text. Each medicine stays under its own line. The days with any medicine at all do not."
+ },
+ "pdf": {
+  "foot1": "Free from {app}, {url}",
+  "foot2": "For your own notes. Not medical advice.",
+  "name": "Name",
+  "month": "Month and year",
+  "letters": "C H M (three letters or signs: clear day, headache, migraine; e.g. in Latin scripts the first letters if they differ)",
+  "d_h": "Migraine diary",
+  "d_p": "Every evening, circle one letter: C clear day, H headache, M migraine. Fill the small circle if you took something for the pain.",
+  "med": "med",
+  "d_sum": [
+   "H + M, headache days",
+   "M, migraine days",
+   "Medicine days",
+   "C, clear days"
+  ],
+  "n_h": "Attack notes",
+  "n_p": "One line for each attack. During it, write only the start time and what you took. Finish the line the next day.",
+  "n_th": [
+   "Date",
+   "Start to end",
+   "Strongest",
+   "Also (nausea, light, sound, aura)",
+   "Took, and when",
+   "2 hours later",
+   "Different that day"
+  ],
+  "n_key": "Strongest: mild, you carry on. Moderate, you slow down. Severe, you have to stop. Two hours later: better, same or worse.",
+  "n_next": "For my next appointment",
+  "l_h": "Migraine attack log",
+  "l_p": "One row per attack, written the same day or the next. Exact times and plain facts are worth more than strong words.",
+  "l_th": [
+   "Date",
+   "Start, end",
+   "Time it took from me",
+   "What I had to stop or miss (work, driving, care)",
+   "Symptoms",
+   "Medicine, result",
+   "Seen by"
+  ],
+  "l_cell": [
+   "lay down ____ to ____",
+   "work hours lost ____",
+   "written on _________"
+  ],
+  "l_sym": [
+   "nausea, vomiting",
+   "light, sound",
+   "aura"
+  ],
+  "y_h": "The year on one page",
+  "y_p": "Copy the totals here at the end of each month. Leave a month blank rather than guess it.",
+  "y_th": [
+   "Month",
+   "Migraine attacks",
+   "Attacks where I had to lie down",
+   "Hours lost",
+   "Work days missed or cut short",
+   "Medicine days"
+  ],
+  "months": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "y_own": "In my own words: what a typical severe attack does to my day",
+  "y_doc": "Doctor visits and treatments this year (date, place, what changed)",
+  "t_h": "Trigger check",
+  "t_p": "Pick two or three suspects, not all of them. Count for at least two months, on good days and bad days alike.",
+  "t_th": [
+   "Suspect",
+   "Days with it",
+   "… followed by a migraine",
+   "Days without it",
+   "… followed by a migraine",
+   "My verdict"
+  ],
+  "t_rows": [
+   "Short night, under 6 hours",
+   "Slept in, over 9 hours",
+   "Skipped or late meal",
+   "Stressful day",
+   "First day off after stress",
+   "Pressure drop or storm",
+   "Hot day",
+   "Bright light or glare",
+   "Strong smell",
+   "Less water than usual",
+   "More caffeine than usual",
+   "Less caffeine than usual",
+   "Alcohol",
+   "Period, day -2 to +3",
+   "Hard workout",
+   "Travel or time change",
+   "A food I suspect:",
+   "Something else:"
+  ],
+  "t_read": "How to read it",
+  "t_r1": "Divide each pair. If 4 of 10 days with it ended in a migraine (40 percent) but only 5 of 50 days without it (10 percent), it is worth a closer look. If both numbers are about the same, it is probably innocent, however guilty it feels.",
+  "t_r2": "“Followed by” means the same day or the next day. Cravings, yawning and a stiff neck can be the attack already starting, not its cause.",
+  "p_h": "My migraine plan",
+  "p_p": "Fill it in on a good day, with your doctor or pharmacist for the medicine part. Put it where you can find it with one eye open.",
+  "p_on": "Filled in on",
+  "p_box": [
+   "1. My early signs",
+   "2. First thing I do",
+   "3. Medicine agreed with my doctor",
+   "4. What makes it bearable",
+   "5. Who takes over",
+   "6. Call my doctor if"
+  ],
+  "p_th": [
+   "Name",
+   "Take it when",
+   "If it does not help",
+   "Most days a month"
+  ],
+  "p_bear": [
+   "dark room",
+   "cold pack",
+   "water",
+   "eye mask",
+   "quiet",
+   "something small to eat"
+  ],
+  "p_who": [
+   "Children or pets",
+   "Work",
+   "Someone who checks on me"
+  ],
+  "p_call": [
+   "it lasts longer than 72 hours",
+   "I cannot keep fluids down",
+   "attacks come more often or change"
+  ],
+  "p_phone": "Phone",
+  "p_911": "911 or the emergency room",
+  "p_911p": "A sudden, explosive headache, or the worst of my life. Weakness, numbness, confusion, trouble speaking or seeing that is new. Fever with a stiff neck, or a severe headache with a fever. After a blow to the head. A seizure or fainting.",
+  "v_h": "For my doctor",
+  "v_p": "One page about my last three months. Bring it with you and hand it over at the start.",
+  "v_on": "Visit on",
+  "v_3": "My last three months",
+  "v_m": "Month {n}",
+  "v_rows": [
+   "Migraine days",
+   "Other headache days",
+   "Days with pain medicine",
+   "Days I missed or cut short"
+  ],
+  "v_typ": "A typical attack",
+  "v_typ_l": [
+   "Where it hurts",
+   "How long it lasts",
+   "What comes with it",
+   "What I cannot do"
+  ],
+  "v_sus": "What I suspect sets it off",
+  "v_take": "What I take or have tried",
+  "v_th": [
+   "Medicine or treatment",
+   "How often",
+   "Did it help?",
+   "Side effects"
+  ],
+  "v_q": "Questions to ask",
+  "v_qs": [
+   "Do my attacks fit migraine, or something else as well?",
+   "How many medicine days a month are safe for me?",
+   "Is it time for a preventive treatment?",
+   "What do I take first, and what if it does not work?",
+   "Which side effects should make me call you?"
+  ],
+  "v_own": "My own questions"
+ },
+ "nf": {
+  "title": "Page not found | MigraCue",
+  "h1": "This page isn't here",
+  "p": "Try one of the topics above, or go [home](/)."
+ },
+ "feed": "Plain guides about migraine, weather, triggers and diaries.",
+ "cta": {
+  "slide": [
+   "Save an attack with one slide",
+   "Slide right and the migraine is saved. The screen goes dark and still so you can rest. Details can wait until tomorrow.",
+   "The MigraCue home screen with a slider: left for a clear day, right for a migraine"
+  ],
+  "pressure": [
+   "See the pressure for the hours ahead",
+   "MigraCue shows when the pressure falls and when it settles where you are, next to your own migraine days.",
+   "The pressure view in MigraCue: a curve that drops from 1009 to 1003 hPa by 6 PM"
+  ],
+  "triggers": [
+   "Let your own days name the suspects",
+   "MigraCue counts the triggers that show up most in your diary, by time of day, weekday and air pressure too.",
+   "The Insights screen in MigraCue with stress, poor sleep and weather as top triggers"
+  ],
+  "doctor": [
+   "One page your doctor will read",
+   "Migraine days, medicines, what helped and your own questions, ready to print or send.",
+   "The one-page migraine summary from MigraCue with a day-by-day calendar"
+  ],
+  "voice": [
+   "Too sore to type? Just say it",
+   "Say what happened in one sentence. MigraCue fills in the time, place, symptoms and medicine. You check it, then save.",
+   "MigraCue shows what it heard: migraine, started 8 AM, severe, left temple"
+  ],
+  "rest": [
+   "Save it, then put the phone down",
+   "One slide saves the attack and turns the screen dark and still. Your relief plan is right there if you need it.",
+   "The dark resting screen in MigraCue: Saved. You can rest now."
+  ],
+  "import": [
+   "Bring your old diary with you",
+   "MigraCue reads the CSV export of Migraine Buddy and other diary files, and shows what it found before anything is added.",
+   "The import screen in MigraCue: 472 migraines found"
+  ],
+  "where": [
+   "Tap where it hurts",
+   "One short question at a time, and you can stop at any point. The attack is already saved.",
+   "The head in MigraCue with a red spot on the left temple"
+  ],
+  "sleep": [
+   "See your nights next to your migraine days",
+   "If you allow it, MigraCue reads your sleep from Apple Health and shows what your diary has to say about short nights.",
+   "A note in MigraCue: short sleep links to severity"
+  ],
+  "medicine": [
+   "Did it help? Answer with one tap",
+   "After a medicine MigraCue asks: better, same or worse. Over time you see which one works, and how often.",
+   "MigraCue asks how a medicine worked: better, same or worse"
+  ]
+ }
+}
