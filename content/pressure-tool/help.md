@@ -53,4 +53,4 @@ The MigraCue app uses Apple Weather, so its numbers can differ a little.
 - **"The weather service is not answering":** wait a few minutes and ask again.
 - Anything else: write to {{mail}}.
 
-What happens to your question is on the [privacy page of this tool](/pressure-tool/privacy/).
+What happens to your question is on the [privacy page of this tool](/pressure-tool/privacy/). There are also short [terms](/pressure-tool/terms/).
