@@ -25,7 +25,7 @@
   const leave = () => { if (since) secs += (Date.now() - since) / 1000; since = 0; if (done || secs < 1) return; done = true; send("page_read", { seconds: Math.min(3600, Math.round(secs)), read_percent: far, taps }); };
   document.addEventListener("visibilitychange", () => { if (document.hidden) leave(); else since = Date.now(); }); addEventListener("pagehide", leave);
 
-  const place = (e) => (e.closest(".bar") ? "iPhone banner" : e.closest("header") ? "Top of page" : e.closest("footer") ? "Footer" : e.closest(".cta") ? "Box in the guide" : e.closest(".hero") ? "First screen" : "Text");
+  const place = (e) => (e.closest(".bar") ? "iPhone banner" : e.closest("header") ? "Top of page" : e.closest("footer") ? "Footer" : e.closest(".pc") ? "Pressure card" : e.closest(".cta") ? "Box in the guide" : e.closest(".hero") ? "First screen" : "Text");
   addEventListener("click", (e) => {
     const a = e.target.closest && e.target.closest("a[href]"), b = e.target.closest && e.target.closest("button"); if (!a && !b) return; taps++;
     if (b) { if (b.classList.contains("lights")) send("lights_changed", { to: document.documentElement.dataset.lights === "dim" ? "on" : "dim" }); else if (b.closest(".bar")) send("banner_closed"); return; }
@@ -38,5 +38,6 @@
     else if (u.origin !== L.origin) send("outside_link_opened", { website: u.hostname.replace(/^www\./, "") });
   }, true);
   document.querySelectorAll(".faq details").forEach((d, i) => d.addEventListener("toggle", () => { if (d.open) send("question_opened", { number: i + 1, question: d.querySelector("summary").textContent.trim().slice(0, 100) }); }));
+  document.addEventListener("pressure", (e) => send("pressure_checked", { how: e.detail.how, result: e.detail.result })); // never which town
   if (document.prerendering) document.addEventListener("prerenderingchange", start, { once: true }); else start();
 })();

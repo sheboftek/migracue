@@ -57,7 +57,7 @@ As for how pressure could do it, scientists have ideas: irritated nerve cells in
 
 You don't need a lab. You need two months, a pressure source and a rule you set in advance.
 
-1. **Pick one source** and stay with it, for example the Weather app. Here's [how to check pressure on an iPhone](/weather/check-barometric-pressure-on-iphone/).
+1. **Pick one source** and stay with it, for example the Weather app or our page with [today's pressure in your town](/barometric-pressure-today/). Here's [how to check pressure on an iPhone](/weather/check-barometric-pressure-on-iphone/).
 2. **Set your rule now.** For example: a "drop day" is a day when pressure falls by 5 hPa (0.15 inHg) or more within 24 hours.
 3. **Log every day, clear days included.** Without clear days there's nothing to compare. A [printable diary](/diary/migraine-diary-printable/) works fine.
 4. **Write down your head first, then look up the weather.** That way the forecast can't color your notes.

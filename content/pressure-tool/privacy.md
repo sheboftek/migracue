@@ -18,6 +18,10 @@ This page is about the tool you add to a chat assistant such as Claude or ChatGP
 
 We do not receive your name, your email address, your chat or your device's location. Please don't put personal or health details in the name of a town.
 
+## On our website
+
+The page [Barometric pressure today](/barometric-pressure-today/) uses the same server. The town you type is sent to it, used once and not stored. If you choose "Use my location", your browser asks you first. Your position is rounded to about 10 km before it leaves your device, used once to find the nearest town, and not stored either. Our visitor counter notes that a town was looked up, never which one.
+
 ## Who else is involved
 
 - **Google Cloud and Firebase** run the tool for us and keep the technical data above.

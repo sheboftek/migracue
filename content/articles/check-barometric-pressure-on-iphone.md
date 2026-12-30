@@ -29,6 +29,8 @@ These steps follow Apple's own iPhone guide.[[apple_weather]] The look changes a
 
 There's a second place to look. Every location page also has detail sections, such as wind, UV index and visibility.[[apple_weather]] Scroll down and see if there's one for pressure. Apple's guide mentions pressure under the units but doesn't spell out where each version shows it, so go by the word **Pressure** on your screen if the taps don't match exactly.
 
+No app at hand? Our page with [the barometric pressure today](/barometric-pressure-today/) shows the next 12 hours for any town, in both units.
+
 ## Switch between inHg and hPa
 
 Most US weather reports use inches of mercury (inHg). Many migraine studies, and some apps, use hectopascals (hPa). To change the unit in the Weather app:[[apple_weather]]

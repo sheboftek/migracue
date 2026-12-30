@@ -31,7 +31,7 @@ Weather does carry some signal. When researchers pooled 31 studies, temperature 
 
 One large weather model comes from Japan. Built on 4,375 users of a headache app, it explained a bit over half of the ups and downs in the number of headaches per hour.[[pm_36853848]] That sounds impressive until you notice what was counted: headaches in a whole crowd. A model like that can say "more people than usual will hurt on Thursday". It can't say you'll be one of them.
 
-So a weather score works best as a heads-up for people who already know the weather matters to them. If you don't know yet, [the pressure guide](/weather/barometric-pressure-migraine/) has a simple 60-day test.
+So a weather score works best as a heads-up for people who already know the weather matters to them. If you don't know yet, [the pressure guide](/weather/barometric-pressure-migraine/) has a simple 60-day test, and you can look up [the pressure in your town for the next 12 hours](/barometric-pressure-today/).
 
 ## How good personal forecasts have been
 

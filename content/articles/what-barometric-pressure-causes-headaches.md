@@ -78,7 +78,7 @@ The same rule of thumb gives you a sense of scale. At 1 inHg per 1,000 feet, a 5
 
 ## How to find your own number
 
-1. Choose one source and one unit. [Checking pressure on an iPhone](/weather/check-barometric-pressure-on-iphone/) takes a few seconds, and paper is fine for the notes.
+1. Choose one source and one unit. [Checking pressure on an iPhone](/weather/check-barometric-pressure-on-iphone/) takes a few seconds, and so does looking up [today's pressure in your town](/barometric-pressure-today/). Paper is fine for the notes.
 2. At the same time each day, write the reading and the change since yesterday.
 3. Mark whether an attack started that day. Mark clear days too.
 4. After eight weeks, sort the days into three piles by size of the fall, and count.
