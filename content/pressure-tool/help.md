@@ -1,0 +1,56 @@
+---
+title: "Air Pressure Forecasts in Claude: MigraCue Pressure"
+desc: "Ask Claude when the air pressure drops where you are. MigraCue Pressure answers with the next 12 hours, the next days and a clear picture."
+crumb: MigraCue Pressure
+---
+# MigraCue Pressure
+
+Ask a question about the air pressure in your town and get the hour it starts to drop or climb, how much, and what the next days look like.
+
+{{card}}
+
+## What you can ask
+
+- When does the air pressure drop in London today?
+- Is the barometric pressure steady in Dubai tomorrow?
+- What does the pressure do in Denver over the next three days?
+
+Name a town or city. If several places share the name, add the country or state, as in "Portland, Oregon".
+
+## Add it to Claude
+
+1. Open [Connectors in Claude](https://claude.ai/customize/connectors).
+2. Choose **Add**, then **Add custom connector**.
+3. Paste this address: `https://tools.migracue.app/mcp`
+4. If Claude asks about signing in, choose **No sign-in**. There is no account and nothing to pay.
+5. In a chat, open **+**, then **Connectors**, and turn MigraCue Pressure on.
+
+To remove it, open the same Connectors page and delete it there.
+
+## How to read the answer
+
+- **Drops** or **climbs** means the pressure changes by 2 hPa or more within 6 hours. You see the biggest change of the next 12 hours, with its first and last hour.
+- **Steady** means it stays under that.
+- **hPa** is the usual unit for air pressure. The written answer also gives inches of mercury (inHg).
+- All times are local to the town you asked about.
+- The numbers are for sea level, as in weather reports, so towns on mountains can be compared with towns on the coast.
+
+## Where the numbers come from
+
+The forecast is from [MET Norway](https://api.met.no/), the Norwegian Meteorological Institute, under the [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/). We work out the drops and climbs from its hourly numbers. The list of towns is from [GeoNames](https://www.geonames.org/), also CC BY 4.0. MET Norway does not endorse this tool.
+
+The MigraCue app uses Apple Weather, so its numbers can differ a little.
+
+## What it can't do
+
+- It covers towns of about 5,000 people or more, not street addresses.
+- It looks two to three days ahead. Every forecast can be wrong.
+- It reports weather only. It does not know anything about you or your health, and it gives no medical advice.
+
+## If something goes wrong
+
+- **"I could not find that place":** try the nearest larger town or add the country.
+- **"The weather service is not answering":** wait a few minutes and ask again.
+- Anything else: write to {{mail}}.
+
+What happens to your question is on the [privacy page of this tool](/pressure-tool/privacy/).
