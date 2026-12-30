@@ -19,13 +19,13 @@ Name a town or city. If several places share the name, add the country or state,
 
 ## Add it to Claude
 
-1. Open [Connectors in Claude](https://claude.ai/customize/connectors).
-2. Choose **Add**, then **Add custom connector**.
-3. Paste this address: `https://tools.migracue.app/mcp`
-4. If Claude asks about signing in, choose **No sign-in**. There is no account and nothing to pay.
-5. In a chat, open **+**, then **Connectors**, and turn MigraCue Pressure on.
+1. Open [MigraCue Pressure in Claude's directory](https://claude.ai/directory/migracue-pressure) and add it from there. There is no account and nothing to pay.
+2. In a chat, open **+**, then **Connectors**, and check that MigraCue Pressure is on.
+3. Ask, for example, "When does the air pressure drop in London today?"
 
-To remove it, open the same Connectors page and delete it there.
+If the page doesn't open for you, go to [Connectors in Claude](https://claude.ai/customize/connectors), choose **Add custom connector** and paste this address: `https://tools.migracue.app/mcp`
+
+To remove it, open the Connectors page and delete it there.
 
 ## Add it to ChatGPT
 
