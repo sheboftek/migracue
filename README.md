@@ -1,6 +1,6 @@
 # MigraCue website
 
-Plain HTML, built by one script. No framework, no cookies, no tracking.
+Plain HTML, built by one script. No framework, no cookies. Visitor counter: `static/count.js` to Mixpanel, on when `COUNTER` (a GitHub secret) is set at build time.
 
 - `npm run check` builds into `out/` and checks links, pictures, titles and structured data. A push to `main` does the same and publishes.
 - `site.config.mjs`: address and fixed facts. All other words are in `content/i18n/<language>.json`; prices, store countries and addresses per language in `content/i18n/markets.json`. **Moving to another domain:** change `SITE` here and `static/CNAME`.
