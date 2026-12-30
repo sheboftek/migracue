@@ -43,6 +43,12 @@
  },
  {
   "hub": "diary",
+  "slug": "migraine-tracker-apps-compared",
+  "url": "/diary/migraine-tracker-apps-compared/",
+  "cta": "slide"
+ },
+ {
+  "hub": "diary",
   "slug": "move-migraine-buddy-diary",
   "url": "/diary/move-migraine-buddy-diary/",
   "cta": "import"

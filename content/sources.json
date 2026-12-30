@@ -149,6 +149,51 @@
   "title": "Workplace Accommodations for People Living With Migraine.",
   "from": "American Migraine Foundation."
  },
+ "app_cranium": {
+  "url": "https://apps.apple.com/us/app/id6443540431",
+  "title": "Cranium: Headache Diary.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_mig": {
+  "url": "https://apps.apple.com/us/app/id6446125528",
+  "title": "Migraine Tracker & Diary: MiG.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_migraine-buddy": {
+  "url": "https://apps.apple.com/us/app/id975074413",
+  "title": "Migraine Buddy: Track Headache.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_migraine-insight": {
+  "url": "https://apps.apple.com/us/app/id1364291643",
+  "title": "Migraine Insight: Tracker.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_migraine-monitor": {
+  "url": "https://apps.apple.com/us/app/id1098739519",
+  "title": "Migraine Monitor.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_migraine-tracker": {
+  "url": "https://apps.apple.com/us/app/id6443771327",
+  "title": "Migraine Tracker°.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_migraine-trail": {
+  "url": "https://apps.apple.com/us/app/id6757674360",
+  "title": "Migraine Trail: Voice Tracker.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_pressure-pal": {
+  "url": "https://apps.apple.com/us/app/id6463206739",
+  "title": "Migraine Tracker: Pressure Pal.",
+  "from": "US App Store page, read December 30, 2026."
+ },
+ "app_relief": {
+  "url": "https://apps.apple.com/us/app/id6744931427",
+  "title": "Relief - Migraine Tracker.",
+  "from": "US App Store page, read December 30, 2026."
+ },
  "apple_guide_weather2": {
   "url": "https://support.apple.com/en-us/105038",
   "title": "Feature availability and data sources in the Weather app.",
@@ -163,6 +208,11 @@
   "url": "https://support.apple.com/guide/iphone/change-display-colors-iph3e2e1fb0/ios",
   "title": "Change display colors on iPhone to make it easier to see what’s onscreen.",
   "from": "Apple Support."
+ },
+ "br_samu": {
+  "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+  "title": "SAMU 192.",
+  "from": "Ministério da Saúde."
  },
  "cfr1630_2": {
   "url": "https://www.law.cornell.edu/cfr/text/29/1630.2",
@@ -238,6 +288,21 @@
   "url": "https://www.law.cornell.edu/cfr/text/38/4.124a",
   "title": "38 CFR § 4.124a - neurological conditions and convulsive disorders.",
   "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "de_116117": {
+  "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+  "title": "Der ärztliche Bereitschaftsdienst.",
+  "from": "116117.de."
+ },
+ "de_dmkg": {
+  "url": "https://www.dmkg.de/patienten/",
+  "title": "Informationen für Patientinnen und Patienten.",
+  "from": "Deutsche Migräne- und Kopfschmerzgesellschaft (DMKG)."
+ },
+ "de_gesund": {
+  "url": "https://gesund.bund.de/migraene",
+  "title": "Migräne: Symptome, Ursachen und Verlauf.",
+  "from": "gesund.bund.de, Bundesministerium für Gesundheit."
  },
  "ecfr_4124a": {
   "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-4/subpart-B/subject-group-ECFRab3ca55f4548afe/section-4.124a",
@@ -328,6 +393,26 @@
   "url": "https://ichd-3.org/2-tension-type-headache/",
   "title": "2. Tension-type headache (TTH).",
   "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "it_112": {
+  "url": "https://112.gov.it/",
+  "title": "112, Numero unico di emergenza europeo.",
+  "from": "112.gov.it."
+ },
+ "it_iss": {
+  "url": "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/e/emicrania",
+  "title": "Emicrania.",
+  "from": "ISSalute, Istituto Superiore di Sanità."
+ },
+ "ja_119": {
+  "url": "https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate007.html",
+  "title": "救急安心センター事業（#7119）",
+  "from": "総務省消防庁"
+ },
+ "ja_jhs": {
+  "url": "https://www.jhsnet.net/ippan_zutu_kaisetu_02.html",
+  "title": "片頭痛",
+  "from": "日本頭痛学会"
  },
  "jan_migraine": {
   "url": "https://askjan.org/disabilities/Migraines.cfm",
@@ -468,6 +553,11 @@
   "url": "https://www.ninds.nih.gov/health-information/disorders/migraine",
   "title": "Migraine.",
   "from": "National Institute of Neurological Disorders and Stroke."
+ },
+ "nl_thuisarts": {
+  "url": "https://www.thuisarts.nl/migraine",
+  "title": "Migraine.",
+  "from": "Thuisarts.nl."
  },
  "noaa_barometer": {
   "url": "https://www.weather.gov/bou/pressure_definitions",
@@ -1183,50 +1273,5 @@
   "url": "https://womenshealth.gov/a-z-topics/migraine",
   "title": "Migraine.",
   "from": "Office on Women's Health, US Department of Health and Human Services."
- },
- "br_samu": {
-  "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
-  "title": "SAMU 192.",
-  "from": "Ministério da Saúde."
- },
- "de_116117": {
-  "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
-  "title": "Der ärztliche Bereitschaftsdienst.",
-  "from": "116117.de."
- },
- "de_dmkg": {
-  "url": "https://www.dmkg.de/patienten/",
-  "title": "Informationen für Patientinnen und Patienten.",
-  "from": "Deutsche Migräne- und Kopfschmerzgesellschaft (DMKG)."
- },
- "de_gesund": {
-  "url": "https://gesund.bund.de/migraene",
-  "title": "Migräne: Symptome, Ursachen und Verlauf.",
-  "from": "gesund.bund.de, Bundesministerium für Gesundheit."
- },
- "it_112": {
-  "url": "https://112.gov.it/",
-  "title": "112, Numero unico di emergenza europeo.",
-  "from": "112.gov.it."
- },
- "it_iss": {
-  "url": "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/e/emicrania",
-  "title": "Emicrania.",
-  "from": "ISSalute, Istituto Superiore di Sanità."
- },
- "ja_119": {
-  "url": "https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate007.html",
-  "title": "救急安心センター事業（#7119）",
-  "from": "総務省消防庁"
- },
- "ja_jhs": {
-  "url": "https://www.jhsnet.net/ippan_zutu_kaisetu_02.html",
-  "title": "片頭痛",
-  "from": "日本頭痛学会"
- },
- "nl_thuisarts": {
-  "url": "https://www.thuisarts.nl/migraine",
-  "title": "Migraine.",
-  "from": "Thuisarts.nl."
  }
 }

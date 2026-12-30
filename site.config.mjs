@@ -10,4 +10,4 @@ export const COUNTER = process.env.COUNTER ?? "";
 export const PUBLISHED = "2026-12-29";
 export const PILLAR = { weather: "barometric-pressure-migraine", triggers: "migraine-triggers-list", diary: "how-to-keep-a-migraine-diary", symptoms: "migraine-phases", relief: "what-to-do-during-a-migraine" };
 export const PRINTS = [["migraine-diary", 2], ["migraine-log", 2], ["migraine-triggers", 1], ["migraine-action-plan", 1], ["doctor-visit", 1]];
-export const US_ONLY = ["migraine-log-for-va-claim", "fmla-for-migraine"]; // about US law, English only
+export const US_ONLY = ["migraine-log-for-va-claim", "fmla-for-migraine", "migraine-tracker-apps-compared"]; // English only: two about US law, one with US App Store prices
