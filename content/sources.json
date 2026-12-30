@@ -149,11 +149,6 @@
   "title": "Workplace Accommodations for People Living With Migraine.",
   "from": "American Migraine Foundation."
  },
- "app_cranium": {
-  "url": "https://apps.apple.com/us/app/id6443540431",
-  "title": "Cranium: Headache Diary.",
-  "from": "US App Store page, read December 30, 2026."
- },
  "app_mig": {
   "url": "https://apps.apple.com/us/app/id6446125528",
   "title": "Migraine Tracker & Diary: MiG.",
@@ -164,34 +159,9 @@
   "title": "Migraine Buddy: Track Headache.",
   "from": "US App Store page, read December 30, 2026."
  },
- "app_migraine-insight": {
-  "url": "https://apps.apple.com/us/app/id1364291643",
-  "title": "Migraine Insight: Tracker.",
-  "from": "US App Store page, read December 30, 2026."
- },
- "app_migraine-monitor": {
-  "url": "https://apps.apple.com/us/app/id1098739519",
-  "title": "Migraine Monitor.",
-  "from": "US App Store page, read December 30, 2026."
- },
- "app_migraine-tracker": {
-  "url": "https://apps.apple.com/us/app/id6443771327",
-  "title": "Migraine Tracker°.",
-  "from": "US App Store page, read December 30, 2026."
- },
- "app_migraine-trail": {
-  "url": "https://apps.apple.com/us/app/id6757674360",
-  "title": "Migraine Trail: Voice Tracker.",
-  "from": "US App Store page, read December 30, 2026."
- },
  "app_pressure-pal": {
   "url": "https://apps.apple.com/us/app/id6463206739",
   "title": "Migraine Tracker: Pressure Pal.",
-  "from": "US App Store page, read December 30, 2026."
- },
- "app_relief": {
-  "url": "https://apps.apple.com/us/app/id6744931427",
-  "title": "Relief - Migraine Tracker.",
   "from": "US App Store page, read December 30, 2026."
  },
  "apple_guide_weather2": {
