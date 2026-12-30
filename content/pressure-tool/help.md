@@ -1,6 +1,6 @@
 ---
-title: "Air Pressure Forecasts in Claude: MigraCue Pressure"
-desc: "Ask Claude when the air pressure drops where you are. MigraCue Pressure answers with the next 12 hours, the next days and a clear picture."
+title: "Air Pressure in Claude and ChatGPT: MigraCue Pressure"
+desc: "Ask Claude or ChatGPT when the air pressure drops where you are. MigraCue Pressure answers with the next 12 hours, the next days and a clear picture."
 crumb: MigraCue Pressure
 ---
 # MigraCue Pressure
@@ -27,6 +27,15 @@ Name a town or city. If several places share the name, add the country or state,
 
 To remove it, open the same Connectors page and delete it there.
 
+## Add it to ChatGPT
+
+1. Open [Plugins in ChatGPT](https://chatgpt.com/plugins). Your plan needs to allow custom MCP servers.
+2. Choose **Add**, then **Add custom MCP server**.
+3. Enter the name `MigraCue Pressure` and the address `https://tools.migracue.app/mcp`.
+4. Under **Authentication**, choose **No authentication**. Then create and connect it.
+
+To remove it, open it in the plugin settings and choose **Disconnect**.
+
 ## How to read the answer
 
 - **Drops** or **climbs** means the pressure changes by 2 hPa or more within 6 hours. You see the biggest change of the next 12 hours, with its first and last hour.
@@ -39,7 +48,9 @@ To remove it, open the same Connectors page and delete it there.
 
 The forecast is from [MET Norway](https://api.met.no/), the Norwegian Meteorological Institute, under the [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/). We work out the drops and climbs from its hourly numbers. The list of towns is from [GeoNames](https://www.geonames.org/), also CC BY 4.0. MET Norway does not endorse this tool.
 
-The MigraCue app uses Apple Weather, so its numbers can differ a little.
+## The MigraCue app
+
+A button on the card opens MigraCue in the App Store. MigraCue is the migraine diary for iPhone by the makers of this tool. It shows the air pressure for the hours ahead at your place, also as a widget. You don't need the app to use the tool. The app uses Apple Weather, so its numbers can differ a little.
 
 ## What it can't do
 

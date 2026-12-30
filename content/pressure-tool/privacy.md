@@ -7,7 +7,7 @@ crumb: Privacy
 
 Last updated: December 30, 2026
 
-This page is about the tool you add to a chat assistant such as Claude. The MigraCue iPhone app has [its own privacy policy](https://sheboftek.github.io/migrainepal/privacy.html). The two are not connected: the tool never sees your diary, and the app never sees your chats.
+This page is about the tool you add to a chat assistant such as Claude or ChatGPT. The MigraCue iPhone app has [its own privacy policy](https://sheboftek.github.io/migrainepal/privacy.html). The two are not connected: the tool never sees your diary, and the app never sees your chats.
 
 **In short:** the tool receives the name of a town, answers with the weather, and forgets the question. No account, no cookies, no ads, no health data.
 
@@ -22,7 +22,9 @@ We do not receive your name, your email address, your chat or your device's loca
 
 - **Google Cloud and Firebase** run the tool for us and keep the technical data above.
 - **MET Norway** gives the forecast. Our server sends it the position of the town, rounded to about one kilometer. It sees our server's address, not yours.
-- **Your chat assistant**, such as Claude, handles your conversation under its own privacy policy.
+- **Your chat assistant**, such as Claude or ChatGPT, handles your conversation under its own privacy policy.
+
+The card has a button to the MigraCue app in the App Store. Nothing opens unless you press it, and the link contains nothing about you or your question. Apple's privacy policy applies there.
 
 We do not sell data, share it for advertising or use it to train AI models.
 
